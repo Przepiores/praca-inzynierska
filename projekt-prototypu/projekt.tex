@@ -65,8 +65,8 @@ trwały NdFeB umieszczony pod emiterem.
     \fill[green!45!black!35] (2.6,4.4) rectangle (5.4,4.55);
     \draw (2.6,4.4) rectangle (5.4,4.55);
     % bramka z aperturą
-    \fill[si] (0,2.9) rectangle (3.7,3.4);
-    \fill[si] (4.3,2.9) rectangle (8,3.4);
+    \fill[si] (0,2.9) -- (3.75,2.9) -- (3.4,3.4) -- (0,3.4) -- cycle;
+    \fill[si] (4.25,2.9) -- (8,2.9) -- (8,3.4) -- (4.6,3.4) -- cycle;
     % szkło 1 z otworem
     \fill[gl] (0,1.9) rectangle (3,2.9);
     \fill[gl] (5,1.9) rectangle (8,2.9);
@@ -80,9 +80,10 @@ trwały NdFeB umieszczony pod emiterem.
     \fill[orange!40] (3.2,0.6) rectangle (4.8,1.1);
     \draw (3.2,0.6) rectangle (4.8,1.1);
     % obrysy
-    \foreach \y in {1.1,2.9,3.4} {\draw[gray] (0,\y) -- (8,\y);}
+    \draw[gray] (0,1.1) -- (8,1.1) (0,2.9) -- (3.75,2.9) (4.25,2.9) -- (8,2.9)
+      (0,3.4) -- (3.4,3.4) (4.6,3.4) -- (8,3.4);
     \draw (0,1.1) -- (0,3.4) (8,1.1) -- (8,3.4);
-    \draw (3.7,2.9) -- (3.7,3.4) (4.3,2.9) -- (4.3,3.4);
+    \draw (3.75,2.9) -- (3.4,3.4) (4.25,2.9) -- (4.6,3.4);
     % wiązka
     \draw[-{Stealth[length=2.5mm]}, blue!70!black, thick, dashed]
       (4,2.0) -- (4,4.38);
@@ -140,7 +141,7 @@ i~bramki przedstawiono na \rysref{fig:bramka-wymiary}.
   \caption{Rysunek wykonawczy elektrod krzemowych (rzut z~góry i~przekrój,
     skala 3:1, wymiary w~milimetrach): a)~emiter (E) z~wnęką, na której
     dnie formowane jest ostrze CNT, b)~bramka (B) z~otworem na wiązkę;
-    ściany wnęki są nachylone pod kątem \ang{54.7} do powierzchni
+    ściany wnęki i~otworu są nachylone pod kątem \ang{54.7} do powierzchni
     płytki, co wynika z~anizotropowego trawienia krzemu (100) w~KOH}
   \label{fig:bramka-wymiary}
 \end{figure}
