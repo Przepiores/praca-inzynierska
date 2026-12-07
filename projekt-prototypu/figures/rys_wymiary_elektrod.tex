@@ -1,0 +1,130 @@
+% Rys. 3.2 — rysunek wykonawczy emitera i bramki (rzut z góry + przekrój).
+% Zasady (PN-EN ISO 128, PN-EN ISO 129-1): skala 3:1 (x = y = 3 mm na 1 mm),
+% linie grube 0,35 mm (kontur), cienkie 0,18 mm (wymiarowe, pomocnicze,
+% kreskowanie), osie i ślady płaszczyzn przekroju linią punktową,
+% liczby wymiarowe w mm bez jednostki, nad linią wymiarową, czytane
+% od dołu lub od prawej; kreskowanie przekroju pod kątem 45°.
+% Ściany wnęki emitera nachylone pod kątem 54,7° (płaszczyzny {111},
+% trawienie anizotropowe Si(100) w KOH): przesunięcie 0,43/tan54,7° = 0,30 mm.
+% symbol kwadratu przed liczbą wymiarową (PN-EN ISO 129-1), wys. ≈ cyfr małych
+\providecommand*\symKwadrat{\tikz[baseline=0pt]\draw[line width=0.18mm]
+  (0,0) rectangle (0.62em,0.62em);\,}
+\newcommand*\wypSzer{2.5}% szerokość wypustek kontaktowych [mm] — do potwierdzenia
+\begin{tikzpicture}[x=3mm, y=3mm, font=\small,
+    kontur/.style={line width=0.35mm, line join=miter},
+    cienka/.style={line width=0.18mm},
+    os/.style={line width=0.18mm, dash pattern=on 4.5mm off 0.8mm on 0.4mm off 0.8mm},
+    slad/.style={line width=0.18mm, dash pattern=on 4.5mm off 0.8mm on 0.4mm off 0.8mm},
+    sladkonc/.style={line width=0.45mm},
+    grot/.tip={Triangle[length=2.4mm, width=0.85mm]},
+    wym/.style={cienka, grot-grot},
+    wymjed/.style={cienka, -grot},
+    kresk/.style={pattern={Lines[angle=45, distance=1.1mm, line width=0.18mm]}},
+  ]
+  % --------------------------------------------------------------------
+  % a) EMITER — rzut z góry
+  % --------------------------------------------------------------------
+  \begin{scope}
+    \pgfmathsetmacro\w{\wypSzer}
+    % kontur z wypustką w prawym górnym rogu
+    \draw[kontur] (0,0) -- (14,0) -- (14,17) -- ({14-\w},17) -- ({14-\w},14)
+      -- (0,14) -- cycle;
+    % wnęka: krawędź górna 6 x 6, dno 5,39 x 5,39, krawędzie naroży
+    \draw[kontur] (4,4) rectangle (10,10);
+    \draw[kontur] (4.3,4.3) rectangle (9.7,9.7);
+    \draw[kontur] (4,4) -- (4.3,4.3) (10,4) -- (9.7,4.3)
+      (10,10) -- (9.7,9.7) (4,10) -- (4.3,9.7);
+    % osie symetrii
+    \draw[os] (7,-0.8) -- (7,14.8);
+    % ślad płaszczyzny przekroju A--A (pokrywa się z osią poziomą)
+    \draw[slad] (-0.8,7) -- (14.8,7);
+    \draw[sladkonc] (-2.2,7) -- (-0.8,7) (14.8,7) -- (16.2,7);
+    \draw[wymjed, line width=0.18mm] (-1.5,7) -- (-1.5,9.2);
+    \draw[wymjed, line width=0.18mm] (15.5,7) -- (15.5,9.2);
+    \node[anchor=south] at (-1.5,9.2) {A};
+    \node[anchor=south] at (15.5,9.2) {A};
+    % linie pomocnicze
+    \draw[cienka] (0,-0.25) -- (0,-3.1) (14,-0.25) -- (14,-3.1);
+    \draw[cienka] (-0.25,0) -- (-3.1,0) (-0.25,14) -- (-3.1,14);
+    \draw[cienka] ({14-\w},17.25) -- ({14-\w},20.1) (14,17.25) -- (14,20.1);
+    \draw[cienka] (14.25,17) -- (17.1,17);
+    % wymiary
+    \draw[wym] (0,-2.5) -- node[above] {14} (14,-2.5);
+    \draw[wym] (-2.5,0) -- node[above, rotate=90] {14} (-2.5,14);
+    \draw[wym] (16.5,14) -- node[above, rotate=90] {3} (16.5,17);
+    \draw[cienka] (14.25,14) -- (17.1,14);
+    % szerokość wypustki: groty od zewnątrz
+    \draw[wymjed] ({14-\w-2.2},19.5) -- ({14-\w},19.5);
+    \draw[wymjed] (16.2,19.5) -- (14,19.5);
+    \draw[cienka] ({14-\w},19.5) -- (14,19.5);
+    \node[above] at ({14-\w/2},19.5) {2,5};
+  \end{scope}
+  % a) EMITER — przekrój A--A
+  \begin{scope}[yshift=-33mm]
+    \fill[kresk] (0,0) -- (14,0) -- (14,0.67) -- (10,0.67) -- (9.7,0.24)
+      -- (4.3,0.24) -- (4,0.67) -- (0,0.67) -- cycle;
+    \draw[kontur] (0,0) -- (14,0) -- (14,0.67) -- (10,0.67) -- (9.7,0.24)
+      -- (4.3,0.24) -- (4,0.67) -- (0,0.67) -- cycle;
+    \draw[os] (7,-0.8) -- (7,1.6);
+    \node at (7,6.6) {A--A};
+    % grubość 0,67
+    \draw[cienka] (-0.25,0) -- (-3.1,0) (-0.25,0.67) -- (-3.1,0.67);
+    \draw[wymjed] (-2.5,-2.2) -- (-2.5,0);
+    \draw[wymjed] (-2.5,2.87) -- (-2.5,0.67);
+    \node[above, rotate=90] at (-2.5,2.6) {0,67};
+    % grubość dna wnęki 0,24
+    \draw[wymjed] (8.9,-2.2) -- (8.9,0);
+    \draw[wymjed] (8.9,2.44) -- (8.9,0.24);
+    \node[above, rotate=90] at (8.9,-1.9) {0,24};
+    % wnęka (kwadrat) 6
+    \draw[cienka] (4,0.92) -- (4,3.4) (10,0.92) -- (10,3.4);
+    \draw[wym] (4,2.9) -- node[above] {\symKwadrat 6} (10,2.9);
+  \end{scope}
+  \node at (7,-16.5) {a)};
+  % --------------------------------------------------------------------
+  % b) BRAMKA — rzut z góry (wypustka w lewym górnym rogu)
+  % --------------------------------------------------------------------
+  \begin{scope}[xshift=81mm, yshift=3mm]
+    \pgfmathsetmacro\w{\wypSzer}
+    \draw[kontur] (0,0) -- (12,0) -- (12,12) -- (\w,12) -- (\w,15) -- (0,15)
+      -- cycle;
+    \draw[kontur] (5,5) rectangle (7,7);
+    \draw[os] (6,-0.8) -- (6,12.8);
+    \draw[slad] (-0.8,6) -- (12.8,6);
+    \draw[sladkonc] (-2.2,6) -- (-0.8,6) (12.8,6) -- (14.2,6);
+    \draw[wymjed] (-1.5,6) -- (-1.5,8.2);
+    \draw[wymjed] (13.5,6) -- (13.5,8.2);
+    \node[anchor=south] at (-1.5,8.2) {B};
+    \node[anchor=south] at (13.5,8.2) {B};
+    % linie pomocnicze
+    \draw[cienka] (0,-0.25) -- (0,-3.1) (12,-0.25) -- (12,-3.1);
+    \draw[cienka] (-0.25,0) -- (-3.1,0) (-0.25,15) -- (-3.1,15);
+    \draw[cienka] ({\w+0.25},15) -- ({\w+3.1},15);
+    \draw[cienka] (0,15.25) -- (0,18.1) (\w,15.25) -- (\w,18.1);
+    % wymiary
+    \draw[wym] (0,-2.5) -- node[above] {12} (12,-2.5);
+    \draw[wym] (-2.5,0) -- node[above, rotate=90] {15} (-2.5,15);
+    \draw[wym] ({\w+2.5},12) -- node[below, rotate=90] {3} ({\w+2.5},15);
+    \draw[wymjed] (-2.2,17.5) -- (0,17.5);
+    \draw[wymjed] ({\w+2.2},17.5) -- (\w,17.5);
+    \draw[cienka] (0,17.5) -- (\w,17.5);
+    \node[above] at ({\w/2},17.5) {2,5};
+  \end{scope}
+  % b) BRAMKA — przekrój B--B
+  \begin{scope}[xshift=81mm, yshift=-33mm]
+    \fill[kresk] (0,0) rectangle (5,0.44) (7,0) rectangle (12,0.44);
+    \draw[kontur] (0,0) rectangle (5,0.44) (7,0) rectangle (12,0.44);
+    \draw[os] (6,-0.8) -- (6,1.6);
+    \node at (6,6.6) {B--B};
+    \draw[cienka] (-0.25,0) -- (-3.1,0) (-0.25,0.44) -- (-3.1,0.44);
+    \draw[wymjed] (-2.5,-2.2) -- (-2.5,0);
+    \draw[wymjed] (-2.5,2.64) -- (-2.5,0.44);
+    \node[above, rotate=90] at (-2.5,2.4) {0,44};
+    \draw[cienka] (5,0.69) -- (5,3.4) (7,0.69) -- (7,3.4);
+    \draw[wymjed] (2.8,2.9) -- (5,2.9);
+    \draw[wymjed] (9.2,2.9) -- (7,2.9);
+    \draw[cienka] (5,2.9) -- (7,2.9);
+    \node[above] at (6,2.9) {\symKwadrat 2};
+  \end{scope}
+  \node at ({27+6},-16.5) {b)};
+\end{tikzpicture}
