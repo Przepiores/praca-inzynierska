@@ -9,7 +9,7 @@
 \paragraph{\zm{Widma próbek o~różnym składzie.}}
 \label{sec:widma-probki}
 
-Kolejne widma zarejestrowano 13.11.2026 dla czterech próbek: A~(miedź o~nieznanym
+Kolejne widma zarejestrowano dla czterech próbek: A~(miedź o~nieznanym
 składzie i~zanieczyszczonej powierzchni), B~(ołów), C~(złoto, chrom i~miedź) i~D~(aluminium).
 Dla próbek A--C wykonano po 6--10 serii o~czasie życia
 ok.~\SIrange{40}{250}{\second}, które zsumowano. Dla próbki~D wykorzystano serię
@@ -21,23 +21,19 @@ przy ok.~\SI{10}{\kilo\electronvolt} (granica Duane'a--Hunta) w~widmie próbki~C
 przy małej częstości zliczeń; w~pozostałych widmach powyżej tej energii występuje słabe tło
 od nakładania się impulsów. Energia elektronów wynosi więc $\Ezero\approx\SI{10}{\kilo\electronvolt}$.
 
-Skala energii zapisana przez program ProSpect (\num{8192} kanały,
-\SI{80}{\kilo\electronvolt}) wymagała korekcji: linia Cu~\Ka{} wypadała
-w~niej przy \SI{7.89}{\kilo\electronvolt} zamiast \SI{8.04}{\kilo\electronvolt}.
-Zależność liniową $E = a\,E_\mathrm{p} + b$ wyznaczono z~położeń pięciu linii
-o~jednoznacznej identyfikacji (Al~\Ka, Pb~M$\alpha$, Cr~\Ka, Fe~\Ka, Cu~\Ka).
-Otrzymano $a = \num{1.0216}$ i~$b = \SI{-18}{\electronvolt}$, a~odchyłki
-punktów kalibracyjnych nie przekraczają \SI{3}{\electronvolt}.
-Pozostałe linie po korekcji leżą w~odległości do \SI{12}{\electronvolt}
-od wartości tabelarycznych~\cite{goldstein2018sem}.
+Przed korektą skali energii (\pref{sec:rejestracja-widm}) linia Cu~\Ka{} wypadała
+przy \SI{7.89}{\kilo\electronvolt} zamiast \SI{8.04}{\kilo\electronvolt}. Do
+korekty użyto pięciu linii o~pewnej identyfikacji (Al~\Ka, Pb~M$\alpha$, Cr~\Ka,
+Fe~\Ka, Cu~\Ka). Po korekcie położenia wszystkich linii różnią się od wartości
+tabelarycznych~\cite{goldstein2018sem} najwyżej o~\SI{12}{\electronvolt}.
 
 \rysunek[0.95\linewidth]{widma-eds/widma_materialy.pdf}{Widma EDS próbek A, B i~C
-  (pomiary z~13.11.2026, skala logarytmiczna, zliczenia na sekundę czasu życia);
+  (skala logarytmiczna, zliczenia na sekundę czasu życia);
   szare pole -- zakres energii poza czułością toru pomiarowego, linia przerywana --
   położenie linii O~\Ka{}}{fig:widma-probki}
 
 \begin{table}[htbp]\centering\small
-  \caption{Linie zidentyfikowane w~widmach z~13.11.2026}\label{tab:widma-probki}
+  \caption{Linie zidentyfikowane w~widmach próbek A--D}\label{tab:widma-probki}
   \begin{tabular}{@{}llll@{}}\toprule
     Próbka & Pierwiastek & Linie i~energie po korekcji [\si{\kilo\electronvolt}] & Pochodzenie \\\midrule
     A & Cu       & L$\alpha$ 0,92; \Ka{} 8,04; \Kb{} 8,90 & materiał próbki \\
