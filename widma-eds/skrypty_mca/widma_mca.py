@@ -80,36 +80,43 @@ comma = tk.FuncFormatter(lambda v, p: f'{v:g}'.replace('.', ','))
 def pw10(ax):
     ax.yaxis.set_major_formatter(tk.FuncFormatter(lambda v, p: f'$10^{{{int(round(np.log10(v)))}}}$' if v > 0 else ''))
 
-LAB = {  # (E tabel., etykieta, przesunięcie pionowe w pkt)
- 'miedz': [(0.930,'Cu L$\\alpha$',4),(1.740,'Si',4),(2.013,'P',4),(2.307,'S',4),(2.622,'Cl',4),(3.313,'K',4),
-           (3.769,'Te L$\\alpha$',4),(4.029,'L$\\beta_1$',13),(4.302,'L$\\beta_2$',4),(1.487,'Al',4),(8.041,'Cu K$\\alpha$',4),(8.905,'Cu K$\\beta$',4)],
- 'olow': [(1.841,'Pb M$\\zeta$',4),(2.346,'Pb M$\\alpha$',4),(2.653,'Pb M$\\gamma$',14)],
- 'final': [(0.930,'Cu L$\\alpha$',4),(1.660,'Au M$\\zeta$',4),(2.123,'Au M$\\alpha$',4),(2.409,'Au M$\\gamma$',14),
-           (5.415,'Cr K$\\alpha$',4),(5.947,'Cr K$\\beta$',4),(8.041,'Cu K$\\alpha$',4)],
- 'aluminium': [(1.487,'Al K$\\alpha$',4),(2.973,'2·Al (sum.)',4),(4.46,'3·Al',4),(5.899,'Mn',14),(6.400,'Fe K$\\alpha$',4)]}
+LAB = {  # (E tabel., etykieta, przesunięcie poziome i pionowe w pkt; duże przesunięcie -> linia odniesienia)
+ 'miedz': [(0.930,'Cu L$\\alpha$',0,4),(1.487,'Al',-6,10),(1.740,'Si',2,10),(2.013,'P',2,16),(2.307,'S',0,5),(2.622,'Cl',4,12),
+           (3.313,'K',0,8),(3.769,'Te L$\\alpha$',-14,18),(4.029,'Te L$\\beta_1$',8,26),(4.302,'Te L$\\beta_2$',22,12),
+           (8.041,'Cu K$\\alpha$',0,4),(8.905,'Cu K$\\beta$',0,4)],
+ 'olow': [(1.841,'Pb M$\\zeta$',0,4),(2.346,'Pb M$\\alpha$',-6,4),(2.653,'Pb M$\\gamma$',26,8)],
+ 'final': [(0.930,'Cu L$\\alpha$',0,4),(1.660,'Au M$\\zeta$',-6,6),(2.123,'Au M$\\alpha$',-8,4),(2.409,'Au M$\\gamma$',26,8),
+           (5.415,'Cr K$\\alpha$',0,4),(5.947,'Cr K$\\beta$',6,8),(8.041,'Cu K$\\alpha$',0,4)],
+ 'aluminium': [(1.487,'Al K$\\alpha$',0,4),(2.973,'2·Al (sum.)',0,4),(5.899,'Mn',0,14),(6.400,'Fe K$\\alpha$',0,4)]}
 TIT = {'miedz': '(a) próbka A: Cu z zanieczyszczeniami', 'olow': '(b) próbka B: Pb',
        'final': '(c) próbka C: Au, Cr, Cu', 'aluminium': '(d) próbka D: Al'}
 
 PANELE = ['miedz', 'olow', 'final']   # próbkę Al opisano w tekście (widmo podobne do rys. 4 kV)
-fig, axs = plt.subplots(len(PANELE), 1, figsize=(6.3, 6.0), sharex=True)
+# 07.12 (kris): większa czytelność – wyższe panele, większe opisy, etykiety bez nakładania, węższy zakres osi Y
+fig, axs = plt.subplots(len(PANELE), 1, figsize=(6.3, 7.2), sharex=True)
 for ax, g in zip(axs, PANELE):
     y, lt = Y[g]; r = y/lt
-    ax.semilogy(E, np.where(r > 0, r, np.nan), color=C, lw=0.7)
+    rs = np.convolve(r, np.ones(9)/9, 'same')            # wygładzenie tylko do wyznaczenia zakresu osi
     top = np.nanmax(r[(E > 0.3) & (E < 10)])
-    ax.set_ylim(top*1e-4, top*6); ax.set_xlim(0.3, 10)
-    ax.axvspan(0.3, 0.65, color=GR, alpha=0.15, lw=0)
-    ax.axvline(0.525, color=R, ls='--', lw=0.8)
-    for e, t, dy in LAB[g]:
+    low = np.nanmin(rs[(E > 1.0) & (E < 9.8)])
+    ax.fill_between(E, np.where(r > 0, r, np.nan), low*1e-3, color=C, alpha=0.10, lw=0)
+    ax.semilogy(E, np.where(r > 0, r, np.nan), color=C, lw=0.9)
+    ax.set_ylim(low*0.4, top*5); ax.set_xlim(0.3, 10)
+    ax.axvspan(0.3, 0.65, color=GR, alpha=0.18, lw=0)
+    ax.axvline(0.525, color=R, ls='--', lw=0.9)
+    for e, t, dx, dy in LAB[g]:
         i = np.argmin(abs(E-e)); yy = r[max(i-4,0):i+5].max()
-        ax.annotate(t, (e, yy), xytext=(0, dy), textcoords='offset points', ha='center', fontsize=7)
-    ax.text(0.99, 0.92, TIT[g], transform=ax.transAxes, ha='right', va='top', fontsize=8)
+        arr = dict(arrowstyle='-', color='#444444', lw=0.5, shrinkA=0, shrinkB=1) if (abs(dx) > 8 or dy >= 10) else None
+        ax.annotate(t, (e, yy), xytext=(dx, dy), textcoords='offset points', ha='center', va='bottom', fontsize=8, arrowprops=arr)
+    ax.text(0.985, 0.93, TIT[g], transform=ax.transAxes, ha='right', va='top', fontsize=9,
+            bbox=dict(fc='white', ec='none', alpha=0.85, pad=1.5))
     ax.grid(alpha=0.25, which='major'); pw10(ax); ax.yaxis.set_minor_formatter(tk.NullFormatter())
-    ax.set_ylabel('zliczenia / (s·kanał)', fontsize=8)
-axs[1].text(0.40, 0.5, 'poza zakresem rejestracji', transform=axs[1].get_xaxis_transform(), fontsize=6.5, color='#555555', ha='center', va='center', rotation=90)
-axs[0].text(0.545, 0.45, 'O K$\\alpha$ 0,525 keV', color=R, fontsize=7, ha='left', rotation=90, transform=axs[0].get_xaxis_transform())
-axs[-1].set_xlabel('Energia fotonu $E$ [keV]'); axs[-1].xaxis.set_major_formatter(comma)
+    ax.tick_params(labelsize=9)
+    ax.set_ylabel('zliczenia / (s · kanał)', fontsize=9)
+axs[1].text(0.555, 0.97, 'O K$\\alpha$ 0,525 keV', color=R, fontsize=8, ha='left', va='top', rotation=90, transform=axs[1].get_xaxis_transform())
+axs[-1].set_xlabel('Energia fotonu $E$ [keV]', fontsize=10); axs[-1].xaxis.set_major_formatter(comma)
 axs[-1].set_xticks([0.5, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
-fig.tight_layout(h_pad=0.4)
+fig.tight_layout(h_pad=0.6)
 fig.savefig(f'{BASE}/widma_materialy.pdf'); fig.savefig(f'{BASE}/widma_materialy.png', dpi=200)
 
 # --- widmo 12.06 (Al, 4 kV) z natywnego pliku 4SERIA.mca (to samo co na zdjęciu: real 210,7 s, live 100,1 s) ---
