@@ -4,7 +4,7 @@
 % kreskowanie), osie i ślady płaszczyzn przekroju linią punktową,
 % liczby wymiarowe w mm bez jednostki, nad linią wymiarową, czytane
 % od dołu lub od prawej; kreskowanie przekroju pod kątem 45°.
-% Ściany wnęki emitera nachylone pod kątem 54,7° (płaszczyzny {111},
+% Ściany wnęki emitera i otworu bramki nachylone pod kątem 54,7° (płaszczyzny {111},
 % trawienie anizotropowe Si(100) w KOH): przesunięcie 0,43/tan54,7° = 0,30 mm.
 % symbol kwadratu przed liczbą wymiarową (PN-EN ISO 129-1), wys. ≈ cyfr małych
 \providecommand*\symKwadrat{\tikz[baseline=0pt]\draw[line width=0.18mm]
@@ -88,7 +88,12 @@
     \pgfmathsetmacro\w{\wypSzer}
     \draw[kontur] (0,0) -- (12,0) -- (12,12) -- (\w,12) -- (\w,15) -- (0,15)
       -- cycle;
+    % otwór trawiony w KOH od strony górnej: krawędź górna 2,62 x 2,62,
+    % wylot od strony emitera 2 x 2, krawędzie naroży
+    \draw[kontur] (4.69,4.69) rectangle (7.31,7.31);
     \draw[kontur] (5,5) rectangle (7,7);
+    \draw[kontur] (4.69,4.69) -- (5,5) (7.31,4.69) -- (7,5)
+      (7.31,7.31) -- (7,7) (4.69,7.31) -- (5,7);
     \draw[os] (6,-0.8) -- (6,12.8);
     \draw[slad] (-0.8,6) -- (12.8,6);
     \draw[sladkonc] (-2.2,6) -- (-0.8,6) (12.8,6) -- (14.2,6);
@@ -112,19 +117,21 @@
   \end{scope}
   % b) BRAMKA — przekrój B--B
   \begin{scope}[xshift=81mm, yshift=-33mm]
-    \fill[kresk] (0,0) rectangle (5,0.44) (7,0) rectangle (12,0.44);
-    \draw[kontur] (0,0) rectangle (5,0.44) (7,0) rectangle (12,0.44);
+    \fill[kresk] (0,0) -- (5,0) -- (4.69,0.44) -- (0,0.44) -- cycle
+      (7,0) -- (12,0) -- (12,0.44) -- (7.31,0.44) -- cycle;
+    \draw[kontur] (0,0) -- (5,0) -- (4.69,0.44) -- (0,0.44) -- cycle
+      (7,0) -- (12,0) -- (12,0.44) -- (7.31,0.44) -- cycle;
     \draw[os] (6,-0.8) -- (6,1.6);
     \node at (6,6.6) {B--B};
     \draw[cienka] (-0.25,0) -- (-3.1,0) (-0.25,0.44) -- (-3.1,0.44);
     \draw[wymjed] (-2.5,-2.2) -- (-2.5,0);
     \draw[wymjed] (-2.5,2.64) -- (-2.5,0.44);
     \node[above, rotate=90] at (-2.5,2.4) {0,44};
-    \draw[cienka] (5,0.69) -- (5,3.4) (7,0.69) -- (7,3.4);
-    \draw[wymjed] (2.8,2.9) -- (5,2.9);
-    \draw[wymjed] (9.2,2.9) -- (7,2.9);
-    \draw[cienka] (5,2.9) -- (7,2.9);
-    \node[above] at (6,2.9) {\symKwadrat 2};
+    \draw[cienka] (5,-0.25) -- (5,-3.1) (7,-0.25) -- (7,-3.1);
+    \draw[wymjed] (2.8,-2.5) -- (5,-2.5);
+    \draw[wymjed] (9.2,-2.5) -- (7,-2.5);
+    \draw[cienka] (5,-2.5) -- (7,-2.5);
+    \node[above] at (6,-2.5) {\symKwadrat 2};
   \end{scope}
   \node at ({27+6},-16.5) {b)};
 \end{tikzpicture}
