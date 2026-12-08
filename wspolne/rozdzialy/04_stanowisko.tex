@@ -35,7 +35,7 @@ padających na próbkę.
 \end{przeniesione}
 \przen{U15, U17: z~dawnych p.~2.2.4 i~2.3.2}
 
-Schemat obwodu elektrycznego przedstawiono na \rysref{fig:uklad-pomiarowy}.
+Schemat obwodu elektrycznego przedstawiono na \rysref{fig:uklad-pomiarowy}, a~prototyp zamocowany w~komorze na \rysref{fig:stanowisko-zdjecie}.
 Emiter (E) jest wspólnym punktem obu obwodów i~znajduje się na
 potencjale masy. Zasilacz~1 doprowadza do targetu (T) dodatnie napięcie
 przyspieszające $\UT$, a~zasilacz~2 do bramki (B) dodatnie napięcie
@@ -62,6 +62,15 @@ a~obwód bramki musi być wtedy odniesiony do potencjału emitera.
   \label{fig:uklad-pomiarowy}
 \end{figure}
 
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.5\textwidth]{../uklad-pomiarowy/stanowisko_zdjecie.jpg}
+  \caption{Wnętrze komory próżniowej: prototyp z~magnesem ogniskującym
+    zamocowany w~uchwycie obrotowym, nad nim głowica spektrometru
+    rentgenowskiego}
+  \label{fig:stanowisko-zdjecie}
+\end{figure}
+
 W~każdym obwodzie znajduje się rezystor ograniczający
 $\RT = \RB = \SI{100}{\kilo\ohm}$. Rezystory ograniczają prąd w~razie
 wyładowania między elektrodami, a~jednocześnie służą do pomiaru prądu:
@@ -73,8 +82,8 @@ Niepewność pomiaru prądu wynika z~klasy woltomierza i~tolerancji
 rezystora, a~niepewność napięć z~dokładności nastaw zasilaczy.
 
 Charakterystyki emisji mierzono przy stałym napięciu $\UT$
-(\SI{2000}{\volt} w~sesji bez magnesu, \SI{1500}{\volt}
-i~\SI{10}{\kilo\volt} w~sesjach z~magnesem), zwiększając $\UB$ co \SI{100}{\volt} w~zakresie
+(\SI{2000}{\volt} w~serii bez magnesu, \SI{2000}{\volt}, \SI{1500}{\volt}
+i~\SI{10}{\kilo\volt} w~seriach z~magnesem), zwiększając $\UB$ co \SI{100}{\volt} w~zakresie
 \SIrange{500}{1700}{\volt}. Z~charakterystyki $\Ie(\UB)$ odczytuje się
 napięcie progowe emisji i~największy prąd. Widma rejestrowano przy
 $\UT = \SI{4}{\kilo\volt}$ ($\UB = \SI{1}{\kilo\volt}$) oraz
@@ -120,7 +129,7 @@ $r_\mathrm{P}$. Ze względu na automatyczną ekspozycję i~różne
 kadrowanie w~poszczególnych sesjach wartości bezwzględne nie są wprost
 porównywalne między sesjami; porównuje się trendy i~wielkości względne.
 
-\section{Rejestracja widm promieniowania X}
+\section{Rejestracja i~opracowanie widm promieniowania X}
 \label{sec:rejestracja-widm}
 
 Do rejestracji widm użyto spektrometru rentgenowskiego KETEK AXAS-D
@@ -128,9 +137,36 @@ Do rejestracji widm użyto spektrometru rentgenowskiego KETEK AXAS-D
 wiązka. Impulsy z~detektora przetwarzał cyfrowy procesor impulsów
 KETEK DPP2 obsługiwany programem ProSpect, który zapisuje widmo jako
 liczbę zliczeń w~\num{8192} kanałach. Ustawienia akwizycji podano
-w~\pref{sec:widma-warunki}. Skalę energii korygowano liniowo na
-podstawie położeń linii o~jednoznacznej identyfikacji, a~widma
-analizowano jakościowo, przypisując piki pierwiastkom
-(\pref{sec:spektrometria}).
+w~\pref{sec:widma-warunki}.
+
+\paragraph{Czas martwy i~piki sumacyjne.}
+Podczas przetwarzania impulsu tor pomiarowy nie rejestruje kolejnych
+fotonów, dlatego program podaje czas rzeczywisty $t_\mathrm{r}$ i~czas
+życia $t_\mathrm{ż}$ pomiaru oraz częstość zliczeń wejściową (ICR)
+i~wyjściową (OCR). Udział czasu martwego obliczano jako
+$1 - t_\mathrm{ż}/t_\mathrm{r}$. Przy częstości zliczeń rzędu setek tysięcy na sekundę dwa fotony
+docierające do detektora niemal jednocześnie są rejestrowane jako jeden
+impuls o~sumie ich energii, co daje w~widmie piki sumacyjne i~tło powyżej
+energii elektronów wiązki.
+
+\paragraph{Kalibracja i~identyfikacja linii.}
+Skala energii zapisana przez program była nieco przesunięta, dlatego
+korygowano ją liniowo tak, aby linie o~pewnej identyfikacji
+znalazło się przy swoich energiach tabelarycznych. Pozostałe piki
+przypisywano pierwiastkom na podstawie tabel energii linii~\cite{goldstein2018sem},
+sprawdzając obecność linii towarzyszących tej samej serii (np.~\Ka{} i~\Kb,
+kilku linii serii L lub M) oraz to, czy energia elektronów wystarcza do
+wzbudzenia danej serii (\pref{sec:spektrometria}). Energię elektronów
+$\Ezero$ sprawdzano niezależnie od nastawy zasilacza, na podstawie końca
+ciągłego widma promieniowania hamowania (granica Duane'a--Hunta,
+$E_\mathrm{max} = e\UT$).
+
+\paragraph{Porównywanie widm.}
+Aby porównać pomiary o~różnym czasie trwania, widma przeliczano na
+zliczenia na sekundę czasu życia, a~kolejne serie tej samej próbki
+sumowano. Wpływ magnesu na wzbudzanie promieniowania oceniano,
+porównując częstość zliczeń całkowitą i~w~zakresie linii
+charakterystycznych tej samej próbki z~magnesem i~bez niego. Widma
+analizowano jakościowo, bez wyznaczania stężeń pierwiastków.
 
 \usun{p.~„Bezpieczeństwo pracy” (U32)}

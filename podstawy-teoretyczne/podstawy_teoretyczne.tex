@@ -12,7 +12,7 @@
 \label{ch:podstawy}
 
 \begin{zmiana}
-W~rozdziale opisano zjawiska fizyczne wykorzystywane w~analizatorze:
+W~rozdziale opisano zjawiska fizyczne, na których opiera się działanie analizatora:
 emisję polową elektronów z~emiterów z~nanorurek węglowych, przyspieszanie
 i~ogniskowanie wiązki elektronów oraz powstawanie i~detekcję
 promieniowania X w~metodzie EDS. Następnie przedstawiono technologie
@@ -89,7 +89,7 @@ rzędu setek do tysięcy.
 
 Po podstawieniu $F=\beta U/d$ do~\eqref{eq:fn} i~przemnożeniu przez
 efektywną powierzchnię emisji otrzymuje się zależność prądu emisji od
-napięcia. Prąd jest pomijalnie mały do napięcia progowego, a~powyżej
+napięcia. Prąd jest pomijalny do napięcia progowego, a~powyżej
 niego rośnie wykładniczo (rys.~\ref{fig:fn}a). Po przedstawieniu tej
 samej zależności w~układzie $\ln(I/U^2)$ w~funkcji $1/U$ (wykres F--N)
 otrzymuje się linię prostą o~nachyleniu $-b\,\varphi^{3/2}d/\beta$
@@ -130,14 +130,14 @@ prostej przy znanym $\varphi$ można wyznaczyć $\beta$.
 Nanorurki węglowe (CNT) to zwinięte warstwy grafenu o~średnicy od ok.
 \SI{1}{\nano\metre} (jednościenne) do kilkudziesięciu nanometrów
 (wielościenne) i~długości do wielu mikrometrów. Jako emitery mają
-kilka zalet~\cite{deheer1995cnt,milne2004cnt}:
+następujące zalety~\cite{deheer1995cnt,milne2004cnt}:
 \begin{itemize}
-  \item bardzo duży stosunek długości do średnicy, a~więc duży
+  \item stosunek długości do średnicy rzędu \numrange{e2}{e4}, a~więc wysoki
         współczynnik $\beta$ i~niskie napięcie progowe emisji,
-  \item dobre przewodnictwo elektryczne i~cieplne,
+  \item wysoka przewodność elektryczna i~cieplna,
   \item odporność chemiczną i~mechaniczną wiązań C--C, która ogranicza
         degradację wierzchołka,
-  \item możliwość emisji z~wielu nanorurek jednocześnie, co daje duży
+  \item możliwość emisji z~wielu nanorurek jednocześnie, co zwiększa
         prąd całkowity.
 \end{itemize}
 
@@ -153,7 +153,7 @@ Prąd emisji polowej z~nanorurek jest wrażliwy na stan powierzchni
 emitera. Cząsteczki gazu zaadsorbowane na wierzchołkach zmieniają
 lokalną pracę wyjścia, co powoduje fluktuacje prądu. Elektrony jonizują
 gaz resztkowy, a~powstałe jony dodatnie są przyspieszane w~stronę emitera
-i~bombardują go, co może uszkadzać nanorurki. Przy dużych prądach
+i~bombardują go, co może uszkadzać nanorurki. Przy prądach emisji pojedynczej nanorurki rzędu mikroamperów
 wierzchołki nanorurek nagrzewają się i~mogą ulec przepaleniu. Dlatego
 emitery odgazowuje się przez wygrzewanie i~eksploatuje przy możliwie
 niskim ciśnieniu.
@@ -165,7 +165,7 @@ Elektrony muszą przebyć drogę od emitera do próbki bez zderzeń
 z~cząsteczkami gazu. Średnia droga swobodna cząsteczki powietrza
 w~temperaturze pokojowej wynosi w~przybliżeniu
 $\bar l~[\si{\milli\metre}] \approx 6{,}6/p~[\si{\pascal}]$,
-a~dla elektronu jest ok. 5--6 razy większa. Przy ciśnieniu
+a~dla elektronu jest ok.~5--6 razy większa. Przy ciśnieniu
 \SI{1e-3}{\pascal} droga swobodna elektronu wynosi kilkadziesiąt metrów,
 czyli wielokrotnie więcej niż wymiary struktury. Niskie ciśnienie jest
 potrzebne także ze względu na trwałość emitera i~ryzyko wyładowań między
@@ -224,10 +224,10 @@ ogniskowaniem elektrostatycznym~\cite{urbanski2026phd,grzebyk2017magnetic}.
 \zm{Mniejsza plamka pozwala analizować mniejszy obszar próbki.}
 
 Wiązkę można też ogniskować polem elektrycznym elektrod o~odpowiednio
-ukształtowanych otworach (soczewki elektrostatyczne, np. pojedyncza
+ukształtowanych otworach (soczewki elektrostatyczne, np.~pojedyncza
 soczewka Einzela). W~strukturach MEMS elektrody takie wykonuje się
 z~krzemu, ale ich wymiary i~odległości są ograniczone grubością płytek,
-a~ich ustawienie względem siebie musi być bardzo dokładne. W~pracy
+a~ich ustawienie względem siebie musi być zachowane z~dokładnością rzędu mikrometrów. W~pracy
 \cite{urbanski2026phd} samo ogniskowanie elektrostatyczne okazało się
 niewystarczające, co uzasadnia użycie magnesu.
 \usun{akapit o~obserwacji wiązki na ekranie, przeniesiony do p.~\ref{sec:analiza-zdjec} (U18)}
@@ -243,9 +243,9 @@ kinetyczną
 \begin{equation}
   E_0 = eU,
 \end{equation}
-czyli np. \SI{10}{\kilo\electronvolt} przy \SI{10}{\kilo\volt}. Prędkość
+czyli np.~\SI{10}{\kilo\electronvolt} przy \SI{10}{\kilo\volt}. Prędkość
 elektronu wynosi $v=\sqrt{2eU/m_\mathrm{e}}$, co dla \SI{10}{\kilo\volt} daje
-ok. \SI{5.9e7}{\metre\per\second}.
+ok.~\SI{5.9e7}{\metre\per\second}.
 \end{przeniesione}
 \przen{U17: energia elektronu przeniesiona z~dawnego p.~2.3.1}
 \zm{Energia ta decyduje o~tym, jakie oddziaływania zajdą w~próbce
@@ -265,8 +265,8 @@ Głębokość wnikania elektronów opisuje zasięg Kanayi--Okayamy
 \end{equation}
 gdzie $A$ -- masa atomowa [\si{\gram\per\mole}], $E_0$ -- energia elektronów [\si{\kilo\electronvolt}],
 $Z$ -- liczba atomowa, $\rho$ -- gęstość [\si{\gram\per\centi\metre\cubed}]. Dla krzemu zasięg
-wynosi ok. \SI{1.5}{\micro\metre} przy \SI{10}{\kilo\electronvolt}
-i~ok. \SI{0.3}{\micro\metre} przy \SI{4}{\kilo\electronvolt}.
+wynosi ok.~\SI{1.5}{\micro\metre} przy \SI{10}{\kilo\electronvolt}
+i~ok.~\SI{0.3}{\micro\metre} przy \SI{4}{\kilo\electronvolt}.
 Analiza EDS dotyczy więc warstwy przypowierzchniowej próbki o~grubości
 rzędu mikrometrów.
 
@@ -317,7 +317,7 @@ rys.~\ref{fig:kramers}.
     energii elektronów \SI{4}{} i~\SI{10}{\kilo\electronvolt};
     widmo kończy się na granicy Duane'a--Hunta
     $E_\mathrm{max}=eU$. Na widmo ciągłe nakładają się linie
-    charakterystyczne, a~przy małych energiach jest ono osłabiane przez
+    charakterystyczne, a~przy niskich energiach jest ono osłabiane przez
     absorpcję w~próbce i~oknie detektora}
   \label{fig:kramers}
 \end{figure}
@@ -338,16 +338,16 @@ Natężenie linii charakterystycznej rośnie w~przybliżeniu jak
 $(U_0-1)^{n}$, gdzie $n\approx1{,}5$--$1{,}7$. W~praktyce do skutecznego
 wzbudzenia linii stosuje się $U_0\approx2$--3. Przy energii
 \SI{4}{\kilo\electronvolt} warunek $U_0\geq2$ spełniają linie K
-pierwiastków o~energii krytycznej do ok. \SI{2}{\kilo\electronvolt}
+pierwiastków o~energii krytycznej do ok.~\SI{2}{\kilo\electronvolt}
 (O, Na, Mg, Al, Si), a~linii K wapnia ($E_\mathrm{c}=\SI{4.04}{\kilo\electronvolt}$)
 i~cięższych pierwiastków nie da się wzbudzić. Przy \SI{10}{\kilo\electronvolt}
-dobrze wzbudzane są linie K pierwiastków do ok. tytanu, a~linie K żelaza
-($U_0\approx1{,}4$) i~miedzi ($U_0\approx1{,}1$) już słabo. Metale
+dobrze wzbudzane są linie K pierwiastków do ok.~tytanu, a~linie K żelaza
+($U_0\approx1{,}4$) i~miedzi ($U_0\approx1{,}1$) z~niską wydajnością. Metale
 przejściowe i~pierwiastki ciężkie rozpoznaje się wtedy głównie po liniach
-L i~M (np. Cu L$\alpha$ \SI{0.930}{\kilo\electronvolt}). Skuteczne
+L i~M (np.~Cu L$\alpha$ \SI{0.930}{\kilo\electronvolt}). Skuteczne
 wzbudzenie linii K głównych pierwiastków skałotwórczych łącznie
 z~żelazem ($U_0 \geq 2$) wymaga energii ok.~\SI{15}{\kilo\electronvolt}.
-\usun{„co uzasadnia docelowe napięcie przyspieszające do ok. 18 kV” – dotyczy prototypu}
+\usun{„co uzasadnia docelowe napięcie przyspieszające do ok.~18 kV” – dotyczy prototypu}
 
 Po jonizacji powłoki wewnętrznej atom znajduje się w~stanie wzbudzonym.
 Lukę zapełnia elektron z~wyższej powłoki, a~nadmiar energii, równy
@@ -363,19 +363,18 @@ Augera nadmiar energii przejmuje inny elektron atomu, który opuszcza atom,
 i~foton nie powstaje. Udział relaksacji z~emisją fotonu opisuje wydajność
 fluorescencji $\omega$, rosnąca z~liczbą atomową: dla powłoki K krzemu
 wynosi ok.~\num{0.05}, a~dla żelaza ok.~\num{0.35}. Lekkie pierwiastki
-emitują więc mniej fotonów na jedną jonizację i~dają w~widmie słabsze
-linie~\cite{goldstein2018sem,beckhoff2006xrf}.
+emitują więc mniej fotonów na jedną jonizację i~dają w~widmie linie o~mniejszym natężeniu~\cite{goldstein2018sem,beckhoff2006xrf}.
 
 Linie oznacza się literą powłoki, na której powstała luka, oraz
 indeksem określającym, skąd pochodzi elektron zapełniający:
 K$\alpha$ (przejście L$\to$K), K$\beta$ (M$\to$K), L$\alpha$ (M$\to$L)
-itd. (notacja Siegbahna; w~notacji IUPAC np. K$\alpha_1$ = K--L$_3$).
+(notacja Siegbahna; w~notacji IUPAC np.~K$\alpha_1$ = K--L$_3$).
 Energia linii zależy od liczby atomowej zgodnie z~prawem Moseleya.
 Dla linii K$\alpha$ w~przybliżeniu
 \begin{equation}
   E_{\mathrm{K}\alpha} \approx \SI{10.2}{\electronvolt}\,(Z-1)^2,
 \end{equation}
-co np. dla żelaza ($Z=26$) daje ok. \SI{6.4}{\kilo\electronvolt},
+co np.~dla żelaza ($Z=26$) daje ok.~\SI{6.4}{\kilo\electronvolt},
 zgodnie z~wartością tablicową. Jednoznaczna zależność energii linii od
 $Z$ jest podstawą identyfikacji pierwiastków w~widmie.
 Przykładowe energie linii K$\alpha$: O~\SI{0.525}{\kilo\electronvolt},
@@ -388,7 +387,7 @@ Fe \SI{6.40}{\kilo\electronvolt}.
 W~spektroskopii EDS promieniowanie charakterystyczne próbki wzbudza się
 wiązką elektronów, a~energię emitowanych fotonów mierzy detektor
 półprzewodnikowy. Ten sam rodzaj promieniowania można wzbudzić także
-cząstkami naładowanymi (np. cząstkami alfa) lub fotonami promieniowania X
+cząstkami naładowanymi (np.~cząstkami alfa) lub fotonami promieniowania X
 o~energii wystarczającej do jonizacji powłok wewnętrznych; w~tym
 ostatnim przypadku metoda nosi nazwę XRF. Metody różnią się sposobem
 wzbudzenia:
@@ -396,14 +395,14 @@ wzbudzenia:
 \przen{U20: porównanie EDS i~XRF przeniesione z~dawnego p.~2.4.6}
 \begin{itemize}
   \item w~\textbf{EDS} próbkę wzbudza wiązka
-        elektronów. Wiązkę łatwo zogniskować do małej plamki
+        elektronów. Wiązkę można zogniskować do plamki o~średnicy rzędu mikrometrów
         i~wydajnie wzbudza ona pierwiastki lekkie, ale towarzyszy jej
         silne tło promieniowania hamowania, a~próbka nieprzewodząca może
         się ładować;
   \item w~\textbf{XRF} próbkę wzbudzają fotony promieniowania X (z~lampy
         rentgenowskiej lub izotopu). Tło jest znacznie mniejsze, bo nie
         powstaje promieniowanie hamowania w~próbce, ale wzbudzenie
-        pierwiastków lekkich jest słabsze, a~ogniskowanie promieniowania
+        pierwiastków lekkich ma niższą wydajność, a~ogniskowanie promieniowania
         X wymaga specjalnej optyki~\cite{beckhoff2006xrf}.
 \end{itemize}
 \usun{zdanie o~zastosowaniu źródła MEMS do XRF i~o~badanym przyrządzie (jest we wstępie)}
@@ -413,8 +412,8 @@ Oprócz spektroskopii z~dyspersją energii (EDS) stosuje się spektroskopię
 z~dyspersją długości fali (WDS), w~której promieniowanie jest
 rozszczepiane przez odbicie od kryształu analizatora (warunek Bragga).
 WDS ma rozdzielczość rzędu \SI{10}{\electronvolt}, ale wymaga ruchomego
-goniometru, rejestruje naraz jedną linię i~jest duży. EDS rejestruje całe
-widmo jednocześnie w~małym detektorze bez części ruchomych, dlatego
+goniometru, rejestruje naraz jedną linię, a~jego wymiary są rzędu kilkudziesięciu centymetrów. EDS rejestruje całe
+widmo jednocześnie w~detektorze o~wymiarach rzędu centymetrów, bez części ruchomych, dlatego
 nadaje się do miniaturowego przyrządu kosmicznego~\cite{goldstein2018sem}.
 \end{przeniesione}
 \przen{U27: porównanie z~WDS przeniesione na początek części o~EDS}
@@ -430,11 +429,11 @@ energii fotonu~\cite{urbanski2023detection}. Stosowane typy detektorów:
   \item \textbf{Si(Li)} -- krzem kompensowany litem, wymaga chłodzenia
         ciekłym azotem,
   \item \textbf{SDD} (krzemowy detektor dryfowy) -- elektrony dryfują do
-        małej anody o~niskiej pojemności, co obniża szumy i~pozwala na
-        duże szybkości zliczeń. Chłodzony ogniwem Peltiera, obecnie
+        anody o~średnicy rzędu dziesiątek mikrometrów i~niskiej pojemności, co obniża szumy i~pozwala na
+        częstości zliczeń rzędu setek tysięcy na sekundę. Chłodzony ogniwem Peltiera, obecnie
         najczęściej stosowany,
   \item \textbf{CdTe} -- wyższa liczba atomowa, lepsza wydajność dla
-        energii powyżej ok. \SI{20}{\kilo\electronvolt}, gorsza
+        energii powyżej ok.~\SI{20}{\kilo\electronvolt}, gorsza
         rozdzielczość.
 \end{itemize}
 \usun{„Typu detektora nie ustalono…” – nieaktualne, w~p.~\ref{sec:rejestracja-widm} podano detektor SDD}
@@ -459,7 +458,7 @@ pozorne lub zniekształcenia:
   \item \textbf{piki sumacyjne} -- dwa fotony zarejestrowane niemal
         jednocześnie dają impuls o~sumie ich energii,
   \item \textbf{nakładanie się linii} różnych pierwiastków o~zbliżonych
-        energiach (np. S K$\alpha$ \SI{2.31}{\kilo\electronvolt}
+        energiach (np.~S K$\alpha$ \SI{2.31}{\kilo\electronvolt}
         i~Mo L$\alpha$ \SI{2.29}{\kilo\electronvolt}),
   \item \textbf{linie pochodzące z~elementów konstrukcji} (elektrody,
         uchwyt, ścianki komory), w~które trafiają elektrony rozproszone.
@@ -493,7 +492,7 @@ koszt. Dla źródła elektronów technologia ta jest korzystna, ponieważ
 odległości między elektrodami wyznacza grubość płytek, co pozwala uzyskać
 silne pole przy umiarkowanych napięciach, a~cała struktura jest zwarta
 i~ma masę kilku gramów, co ma znaczenie w~przyrządzie
-kosmicznym~\cite{urbanski2026phd}. W~wykonaniu prototypu wykorzystano
+kosmicznym~\cite{urbanski2026phd}. W~wykonaniu prototypu zastosowano
 fotolitografię, mokre trawienie krzemu w~KOH, trawienie szkła w~HF,
 formowanie emitera z~kompozytu CNT-PVP i~bonding anodowy. Inne metody
 wymieniono tylko tam, gdzie uzasadniają wybór technologii.
@@ -503,23 +502,20 @@ Podstawowymi materiałami struktury są krzem monokrystaliczny i~szkło
 borokrzemowe. Stosuje się płytki krzemowe o~orientacji (100), ponieważ
 w~procesie trawienia anizotropowego ściany wnęk i~otworów tworzą się
 wtedy wzdłuż płaszczyzn (111) pod przewidywalnym kątem.
-\zm{Stosuje się krzem silnie domieszkowany, o~małej rezystywności,
+\zm{Stosuje się krzem silnie domieszkowany, o~niskiej rezystywności,
 dzięki czemu elementy krzemowe są jednocześnie materiałem
 konstrukcyjnym i~elektrodami.}
 
 \zm{Szkło borokrzemowe ma} współczynnik
 rozszerzalności cieplnej zbliżony do krzemu (ok.
-\SI{3.3e-6}{\per\kelvin} wobec ok. \SI{2.6e-6}{\per\kelvin} dla Si),
+\SI{3.3e-6}{\per\kelvin} wobec ok.~\SI{2.6e-6}{\per\kelvin} dla Si),
 dzięki czemu połączenie krzem--szkło nie pęka po ochłodzeniu.
 Zawiera ono jony sodu Na$^+$, które są niezbędne w~procesie bondingu
 anodowego. Szkło służy też jako izolator
 między elektrodami pracującymi przy różnych potencjałach.
 
-Maskę do trawienia krzemu stanowi warstwa tlenku krzemu SiO$_2$,
-wytwarzana przez utlenianie płytki w~piecu w~temperaturze
-\SIrange{900}{1200}{\celsius}, w~atmosferze suchego tlenu lub pary
-wodnej (utlenianie mokre, szybsze). Warstwa SiO$_2$ pełni też rolę
-izolatora elektrycznego.
+\zm{Podczas trawienia krzem chroni warstwa maskująca, w~której okna
+o~kształcie wnęk i~otworów otwiera się metodą fotolitografii.}
 \usun{model Deala--Grove’a, zużycie krzemu, maska Si$_3$N$_4$ (U7)}
 
 Fotolitografia przenosi wzór z~maski na powierzchnię płytki. Proces
@@ -530,8 +526,7 @@ obejmuje:
   \item naświetlenie promieniowaniem UV przez maskę,
   \item wywołanie, czyli rozpuszczenie naświetlonych (rezyst pozytywowy)
         albo nienaświetlonych (rezyst negatywowy) obszarów,
-  \item przeniesienie wzoru do warstwy maskującej (np. wytrawienie
-        odsłoniętego SiO$_2$ w~buforowanym roztworze HF),
+  \item przeniesienie wzoru do warstwy maskującej,
   \item usunięcie fotorezystu.
 \end{enumerate}
 
@@ -540,13 +535,13 @@ i~otworów w~elektrodach.
 
 \label{subsec:koh}
 \zm{Krzem trawi się na mokro, najczęściej w~wodnym roztworze
-wodorotlenku potasu} (typowo \SIrange{30}{40}{\percent}, \SIrange{70}{85}{\celsius}). \zm{KOH}
+wodorotlenku potasu}. \zm{KOH}
 trawi krzem z~szybkością zależną od
 orientacji krystalograficznej. Płaszczyzny (100) trawią się z~szybkością
-rzędu \SI{1}{\micro\metre\per\minute}, a~płaszczyzny (111) wielokrotnie
+ok.~\SI{1}{\micro\metre\per\minute}, a~płaszczyzny (111) wielokrotnie
 wolniej (stosunek rzędu 100:1 i~więcej). W~efekcie w~płytce (100) powstają
 wnęki o~ścianach nachylonych pod kątem \ang{54.74} do powierzchni,
-ograniczone płaszczyznami (111). Właściwość ta jest wykorzystywana do
+ograniczone płaszczyznami (111). Właściwość tę stosuje się do
 wytwarzania wnęk o~zadanej głębokości (trawienie przerywa się po
 określonym czasie) oraz otworów przechodzących przez całą
 płytkę~\cite{urbanski2026phd}.
@@ -571,8 +566,8 @@ podczas bondingu anodowego.
 Bonding anodowy łączy krzem ze szkłem zawierającym jony alkaliczne.
 Metodę opisali po raz pierwszy Wallis i~Pomerantz~\cite{wallis1969anodic}.
 Płaskie i~czyste powierzchnie krzemu i~szkła dociska się do siebie,
-podgrzewa do ok. \SIrange{300}{450}{\celsius} i~przykłada napięcie od kilkuset woltów
-do ok. \SI{1.5}{\kilo\volt} (krzem jako anoda). W~tej temperaturze jony Na$^+$ w~szkle
+podgrzewa do ok.~\SIrange{300}{450}{\celsius} i~przykłada napięcie od kilkuset woltów
+do ok.~\SI{1.5}{\kilo\volt} (krzem jako anoda). W~tej temperaturze jony Na$^+$ w~szkle
 stają się ruchliwe i~przemieszczają się w~stronę katody. Przy granicy
 z~krzemem pozostaje warstwa zubożona w~sód, z~nieskompensowanym ładunkiem
 ujemnym jonów tlenu. Silne pole elektrostatyczne dociska powierzchnie
@@ -590,11 +585,11 @@ Naturalna próżnia na powierzchni Księżyca (rzędu \SI{1e-10}{\pascal})
 i~planetoid wystarcza do propagacji wiązki elektronów\zm{, więc
 analizator może mieć strukturę otwartą, bez własnej komory
 próżniowej}. Na Marsie ciśnienie atmosfery CO$_2$
-wynosi ok. \SI{600}{\pascal}, więc wiązka elektronów musiałaby przejść
+wynosi ok.~\SI{600}{\pascal}, więc wiązka elektronów musiałaby przejść
 przez cienkie okno lub krótki odcinek gazu. Rozwiązania tego typu
 rozważano dla miniaturowych mikroskopów ze zmiennym ciśnieniem
 \cite{gaskin2012mvpsem,thaisen2010minisem}.
-Przyrząd musi ponadto znosić promieniowanie kosmiczne, duże zmiany
+Przyrząd musi ponadto znosić promieniowanie kosmiczne, zmiany
 temperatury i~przeciążenia przy starcie, a~jego masa i~pobór mocy są
 ograniczone budżetem misji. Przyrządy stosowane dotąd w~misjach
 (APXS, PIXL) wzbudzają próbkę cząstkami alfa lub promieniowaniem~X

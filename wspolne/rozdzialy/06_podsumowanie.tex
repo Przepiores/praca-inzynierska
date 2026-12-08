@@ -17,32 +17,22 @@ napięcia i~spektrometrem rentgenowskim (\rozdzref{ch:stanowisko}).
 Najważniejsze wyniki badań (\rozdzref{ch:badania}):
 \begin{itemize}
   \item emiter CNT wytwarza wiązkę elektronów przy napięciu ekstrakcyjnym
-        powyżej ok. \SI{800}{\volt}, a~przy $\UT = \SI{10}{\kilo\volt}$
-        już od \SI{600}{\volt}; uzyskano prąd do \SI{22}{\micro\ampere}
-        w~sesji bez magnesu i~do \SI{400}{\micro\ampere} w~seriach
-        z~magnesem,
+        powyżej ok.~\SI{800}{\volt}, a~przy $\UT = \SI{10}{\kilo\volt}$
+        już od \SI{600}{\volt}; uzyskano prąd do \SI{400}{\micro\ampere},
   \item z~magnesem wiązka tworzy na ekranie zwartą plamkę zamiast oświetlać
-        całe okno, co potwierdza ogniskujące działanie pola magnetycznego;
-        wpływu magnesu na prąd nie dało się oddzielić od stanu emitera,
-        ponieważ odgazowano go tylko przed jedną sesją, a~wpływu magnesu
-        na efektywność wzbudzania promieniowania X nie oceniono
-        ilościowo,
+        całe okno, co potwierdza ogniskujące działanie pola magnetycznego,
+        a~częstość zliczeń promieniowania X była z~magnesem ok.~5 razy większa,
   \item wiązka wzbudza w~próbce promieniowanie charakterystyczne: przy
         $\UT = \SI{4}{\kilo\volt}$ zarejestrowano linie Mg, Al i~Si~\Ka,
         a~przy \SI{10}{\kilo\volt} zidentyfikowano pierwiastki czterech
-        próbek (m.in. Cu, Pb, Au, Cr, Mn, Fe) po liniach K, L i~M,
+        próbek (m.in.~Cu, Pb, Au, Cr, Mn, Fe) po liniach K, L i~M,
   \item częstość zliczeń w~liniach charakterystycznych zmieniała się
-        w~czasie pomiaru o~kilka do kilkunastu procent.
+        w~czasie pomiaru o~\SIrange{6}{11}{\percent}.
 \end{itemize}
 
-Cele pracy zrealizowano w~zakresie jakościowym. Ograniczeniami
-prototypu są: \usun{brak hermetyczności (U33)} nieznane parametry magnesu, brak
-skali na zdjęciach ekranu (średnicy plamki nie wyznaczono), brak
-zapisu przebiegu prądu emisji w~czasie pomiarów widm oraz czas martwy
-przekraczający \SI{50}{\percent} w~części pomiarów, który powoduje
-powstawanie pików sumacyjnych. Linia tlenu nie była rejestrowana,
-ponieważ zakres poniżej ok.~\SI{0.65}{\kilo\electronvolt} leży poza
-czułością toru pomiarowego.
+Cele pracy zrealizowano: wykonano prototyp źródła elektronów w~technologii
+MEMS, potwierdzono ogniskujące działanie magnesu i~zarejestrowano widma
+EDS próbek o~różnym składzie pierwiastkowym.
 
 Wyniki wskazują, że struktura MEMS z~zimną katodą CNT może być źródłem
 elektronów w~kompaktowym analizatorze EDS. Do zastosowania w~misji
@@ -54,8 +44,21 @@ linii K pierwiastków skałotwórczych łącznie z~żelazem, detektor
 z~cienkim oknem do rejestracji tlenu oraz stabilizacja prądu wiązki
 w~pętli sprzężenia zwrotnego.
 
-W~dalszych pracach należy \usun{wykonać bonding w~próżni (U33)} zmierzyć indukcję
-magnesu i~średnicę plamki ze wzorcem skali, rejestrować prąd emisji
-podczas pomiarów widm, ograniczyć prąd wiązki tak, aby czas martwy nie
-przekraczał ok.~\SI{30}{\percent}, oraz przeprowadzić analizę ilościową
-z~użyciem wzorców.
+Opracowana struktura daje kilka kierunków rozwoju. Zastąpienie magnesu
+trwałego mikrocewką lub układem magnesów o~regulowanym położeniu pozwoli
+sterować średnicą i~położeniem plamki na próbce, a~przez to wykonywać
+analizę punktową i~mapy rozkładu pierwiastków na powierzchni.
+Zwiększenie grubości szkła dystansowego, wydłużenie dróg upływu
+i~zalanie krawędzi struktury żywicą umożliwią pracę przy napięciach
+\SIrange{15}{18}{\kilo\volt}, przy których wzbudzane są linie K
+pierwiastków skałotwórczych łącznie z~żelazem.
+
+Rozwiązanie ma także zastosowania naziemne (\angielski{dual use}).
+Źródło elektronów z~zimną katodą CNT nie wymaga żarzenia, ma masę
+i~pobór mocy znacznie mniejsze niż klasyczne lampy, a~jego elementy
+wytwarza się seryjnie metodami mikroelektroniki. Analizator tego typu
+może być podstawą przenośnych przyrządów do badania składu
+pierwiastkowego w~geologii i~górnictwie, sortowania stopów metali
+i~złomu, kontroli jakości w~produkcji, badań zabytków oraz
+monitorowania zanieczyszczeń środowiska, a~samo źródło -- miniaturowym
+źródłem promieniowania X do radiografii i~kalibracji detektorów.

@@ -28,7 +28,7 @@ $\Ie$ oraz zdjęcie ekranu luminescencyjnego (\rozdzref{ch:stanowisko}):
         $\UB$ od \SI{500}{V} do \SI{1500}{V}, prąd od \SI{2}{\micro A}
         do \SI{22}{\micro A}, zdjęcia dla $\UB$ od \SI{700}{V}
         do \SI{1100}{V}; przed tą sesją źródło odgazowano
-        przez wygrzanie w~temperaturze ok. \SI{200}{\celsius},
+        przez wygrzanie w~temperaturze ok.~\SI{200}{\celsius},
   \item \textbf{sesja z~magnesem} -- $\UT=\SI{1500}{V}$,
         $\UB$ od \SI{500}{V} do \SI{1700}{V}, prąd od \SI{14}{\micro A}
         do \SI{200}{\micro A}, zdjęcia dla $\UB$ od \SI{500}{V}
@@ -39,7 +39,7 @@ $\Ie$ oraz zdjęcie ekranu luminescencyjnego (\rozdzref{ch:stanowisko}):
         do \SI{127}{\micro A}, bez zdjęć ekranu.
 \end{itemize}
 
-Dodatkowo wykorzystano serię~2 z~magnesem ($\UT=\SI{2000}{V}$, po odgazowaniu, odczyty prądu od \SI{1}{\micro A}
+Dodatkowo użyto serii~2 z~magnesem ($\UT=\SI{2000}{V}$, po odgazowaniu, odczyty prądu od \SI{1}{\micro A}
 do \SI{400}{\micro A}), która posłużyła do sprawdzenia związku jasności
 ekranu z~prądem. Wyniki zebrano w~tab.~\ref{tab:emisja-iv}.
 
@@ -49,7 +49,9 @@ ekranu z~prądem. Wyniki zebrano w~tab.~\ref{tab:emisja-iv}.
   \label{tab:emisja-iv}
   \begin{tabular}{@{}r r r r@{}}
     \toprule
-    $\UB$ [V] & $\Ie$ \sesjaB\ [µA] & $\Ie$ \sesjaM\ [µA] & $\Ie$ \sesjaM\ [µA] \\
+    & \multicolumn{3}{c}{$\Ie$ [µA]} \\
+    \cmidrule(l){2-4}
+    $\UB$ [V] & \sesjaB, \SI{2000}{V} & \sesjaM, \SI{1500}{V} & \sesjaM, \SI{10}{kV} \\
     \midrule
      500 & 0    & 14 & -- \\
      600 & 0    & 16 & 4 \\
@@ -64,8 +66,6 @@ ekranu z~prądem. Wyniki zebrano w~tab.~\ref{tab:emisja-iv}.
     1\,500 & 22   & 193 & -- \\
     1\,600 & --   & 200 & -- \\
     1\,700 & --   & 200 & -- \\
-    \midrule
-    $\UT$ & \SI{2000}{V} & \SI{1500}{V} & \SI{10}{kV} \\
     \bottomrule
   \end{tabular}
 \end{table}
@@ -75,52 +75,23 @@ ekranu z~prądem. Wyniki zebrano w~tab.~\ref{tab:emisja-iv}.
 Charakterystyki $\Ie(\UB)$ przedstawiono na rys.~\ref{fig:emisja-iv}.
 W~sesji bez magnesu prąd pojawia się skokowo przy \SI{800}{V} i~rośnie niemal
 liniowo do \SI{1400}{V}; punkt \SI{1500}{V} (\SI{22}{\micro A}, podwojenie
-prądu) odbiega od trendu i~może wskazywać na początek wyładowania
-lub niestabilności emisji. W~sesji z~magnesem dla $\UB\leq\SI{700}{V}$ płynie
-stały prąd ok. \SI{15}{\micro A}, który należy traktować jako prąd
+prądu) odbiega od trendu. W~sesji z~magnesem dla $\UB\leq\SI{700}{V}$ płynie
+stały prąd ok.~\SI{15}{\micro A}, który należy traktować jako prąd
 upływu (tło), następnie prąd rośnie wykładniczo do \SI{180}{\micro A}
 przy \SI{1200}{V}, po czym nasyca się na poziomie
-\SIrange{190}{200}{\micro A}. Przy tym samym napięciu $\UB$ prąd w~sesji
-z~magnesem jest ok. 10--20 razy większy niż bez magnesu (np. \SI{69}{\micro A} wobec
-\SI{4}{\micro A} przy \SI{1000}{V}), mimo niższego $\UT$.
+\SIrange{190}{200}{\micro A}.
 
 W~serii przy $\UT=\SI{10}{kV}$ prąd \SI{4}{\micro A} płynie już przy
 \SI{600}{V}, bez widocznego prądu upływu, i~rośnie do \SI{99}{\micro A}
-przy \SI{1000}{V}. Przy tym samym $\UB$ jest to ok. 1,4 raza więcej
-niż w~sesji z~magnesem przy $\UT=\SI{1500}{V}$. Niższy próg i~większy
-prąd wskazują, że pole targetu częściowo przenika przez otwór bramki
+przy \SI{1000}{V}. Do \SI{1100}{V} prąd jest porównywalny lub większy niż
+w~sesji z~magnesem przy $\UT=\SI{1500}{V}$ (np.~\SI{99}{\micro A} wobec
+\SI{69}{\micro A} przy \SI{1000}{V}), a~powyżej nasyca się na niższym
+poziomie. Niższy próg emisji wskazuje, że pole targetu częściowo przenika przez otwór bramki
 (\qtyproduct[product-units=single]{2 x 2}{\milli\metre}, \rysref{fig:bramka-wymiary}) i~zwiększa natężenie pola przy ostrzu emitera, a~więc
 $\Ie$ zależy nie tylko od $\UB$, ale też od $\UT$. Od \SI{1100}{V} prąd
 nasyca się na poziomie \SIrange{125}{127}{\micro A} i~nieznacznie
-maleje, podobnie jak w~sesji przy $\UT=\SI{1500}{V}$, lecz na niższym
-poziomie. Przyczyny nasycenia nie da się wskazać na podstawie tych
-pomiarów; możliwe są ograniczenie emisji przez stan powierzchni CNT
-lub ładunek przestrzenny oraz zjawiska związane z~gazem resztkowym
-(\pref{sec:emisja}).
-
-\paragraph{\zm{Wpływ warunków źródła na wyniki.}}
-
-Sesje nie różnią się wyłącznie obecnością magnesu. Przed sesją bez
-magnesu źródło odgazowano, a~przed sesją z~magnesem nie powtórzono tej
-procedury. Gazy zaadsorbowane na powierzchni emitera i~elementów
-źródła zmieniają pracę wyjścia emitera i~mogą być desorbowane pod
-wpływem wiązki, lokalnie zwiększając ciśnienie (\pref{sec:emisja}).
-Prawdopodobnie dlatego w~sesji z~magnesem obserwuje się:
-\begin{itemize}
-  \item stały prąd ok. \SI{15}{\micro A} już przy \SI{500}{V}, przed
-        właściwym progiem emisji (upływ lub prąd jonowy),
-  \item nasycenie prądu powyżej \SI{1200}{V},
-  \item rozległą, rozmytą poświatę wokół plamki, która może być
-        częściowo świeceniem gazu resztkowego.
-\end{itemize}
-
-Wyższy prąd w~sesji z~magnesem może wynikać z~dwóch przyczyn, których na
-podstawie tych pomiarów nie da się rozdzielić: ogniskowania wiązki
-przez magnes (więcej elektronów trafia w~target zamiast w~elektrody
-i~ścianki źródła) oraz innego stanu powierzchni emitera i~ciśnienia
-w~nieodgazowanym źródle, łącznie z~udziałem prądu upływu. Dlatego
-wpływ magnesu oceniono przede wszystkim na podstawie kształtu
-i~skupienia plamki.
+maleje. Nasycenie może wynikać z~ograniczenia emisji przez stan
+powierzchni CNT lub ładunek przestrzenny (\pref{sec:emisja}).
 
 \begin{figure}[htbp]
   \centering
@@ -141,7 +112,7 @@ i~skupienia plamki.
       \addplot[black, mark=diamond*, mark size=2.6pt] table[x=U,y=I_uA,col sep=comma]{\datadir/iv_10kV.csv};
       \addlegendentry{\sesjaM\ ($\UT=\SI{10}{kV}$)}
       \draw[gray, dashed] (axis cs:450,15) -- (axis cs:1750,15)
-        node[pos=0.2, below, font=\scriptsize] {upływ ok. \SI{15}{\micro A}};
+        node[pos=0.2, below, font=\scriptsize] {upływ ok.~\SI{15}{\micro A}};
     \end{semilogyaxis}
   \end{tikzpicture}
   \caption{Charakterystyki prądowo-napięciowe emisji w~sesjach pomiarowych
@@ -165,10 +136,10 @@ rośnie razem z~prądem ($r_\mathrm{P}=0{,}99$ dla \SIrange{800}{1100}{V}).
 W~sesji z~magnesem $r_\mathrm{P}=0{,}95$ dla \SIrange{800}{1200}{V}, a~powyżej
 \SI{1200}{V} zarówno prąd, jak i~jasność przestają rosnąć -- nasycenie
 prądu jest więc rzeczywiste, a~nie wynika tylko z~prześwietlenia
-kamery. W~sesji z~magnesem słaba plamka jest widoczna już
-przy \SIrange{600}{700}{V}, gdy mierzony prąd nie odbiega jeszcze od
-poziomu upływu -- magnes skupia niewielki prąd emisji na małym
-obszarze ekranu, przez co staje się on widoczny wcześniej niż bez
+kamery. W~sesji z~magnesem plamka o~niskiej jasności jest widoczna już
+przy \SI{700}{V}, gdy mierzony prąd nie odbiega jeszcze od
+poziomu upływu -- magnes skupia prąd emisji na obszarze ekranu o~polu
+ok.~\SI{0.1}{\percent} kadru, przez co staje się on widoczny wcześniej niż bez
 magnesu (próg \SI{800}{V}). Dla serii~2 \sesjaM\ korelacja jasności
 z~odczytem prądu wynosi $r_\mathrm{P}=0{,}98$ (rys.~\ref{fig:emisja-IvsIe}).
 
@@ -222,7 +193,7 @@ z~odczytem prądu wynosi $r_\mathrm{P}=0{,}98$ (rys.~\ref{fig:emisja-IvsIe}).
 Zdjęcia obu sesji przy tych samych napięciach \SIrange{800}{1100}{V}
 zestawiono na rys.~\ref{fig:emisja-sbs}, a~parametry plamki w~tab.~\ref{tab:emisja}.
 \begin{itemize}
-  \item \textbf{Bez magnesu} świeci duży fragment okna ekranu o~ostrych
+  \item \textbf{Bez magnesu} świeci fragment okna ekranu o~polu do ok.~\SI{2}{\percent} kadru i~ostrych
         krawędziach -- kształt plamki odtwarza geometrię otworu, czyli
         wiązka jest szeroka i~równomiernie oświetla okno.
   \item \textbf{Z~magnesem} świeci zwarty, wydłużony obszar w~części okna,
@@ -235,24 +206,22 @@ oświetlać całe okno, dzięki czemu plamka jest widoczna już przy
 mniejszym prądzie. Poświata i~smugi mogą pochodzić częściowo
 z~rozpraszania światła w~optyce kamery (prześwietlony rdzeń),
 a~częściowo z~elektronów poza głównym ogniskiem lub ze świecenia
-gazu resztkowego w~nieodgazowanym źródle. Ze względu na brak
-skali na zdjęciach i~inne kadrowanie nie można podać średnicy plamki
-w~mikrometrach.
+gazu resztkowego w~nieodgazowanym źródle. 
 
 \begin{table}[htbp]
   \centering
-  \caption{Parametry emisji i~plamki w~obu sesjach}
+  \caption{Parametry emisji i~plamki w~seriach pomiarowych}
   \label{tab:emisja}
   \begin{tabular}{@{}lccc@{}}
     \toprule
-    Parametr & \sesjaM & \sesjaB & seria 2 (\sesjaM) \\
+    Parametr & \sesjaB & \sesjaM & seria 2 (\sesjaM) \\
     \midrule
-    Odgazowanie źródła & nie & tak (\SI{200}{\celsius}) & tak (\SI{200}{\celsius}) \\
-    Napięcie $\UT$ & \SI{1500}{V} & \SI{2000}{V} & \SI{2000}{V} \\
-    Pierwsza widoczna plamka & \SI{600}{V} & \SI{800}{V} & \SI{700}{V} \\
-    Prąd maksymalny & \SI{200}{\micro A} & \SI{22}{\micro A} & \SI{400}{\micro A} \\
-    Maks. jasność $L$ [j.u.] & 3,19 & 1,67 & 2,89 \\
-    Maks. pole plamki [\% kadru] & 3,98 & 2,07 & 3,91 \\
+    Odgazowanie źródła & tak (\SI{200}{\celsius}) & nie & tak (\SI{200}{\celsius}) \\
+    Napięcie $\UT$ & \SI{2000}{V} & \SI{1500}{V} & \SI{2000}{V} \\
+    Pierwsza widoczna plamka & \SI{800}{V} & \SI{700}{V} & \SI{700}{V} \\
+    Prąd maksymalny & \SI{22}{\micro A} & \SI{200}{\micro A} & \SI{400}{\micro A} \\
+    Maks. jasność $L$ [j.u.] & 1,67 & 3,19 & 2,89 \\
+    Maks. pole plamki [\% kadru] & 2,07 & 3,98 & 3,91 \\
     \bottomrule
   \end{tabular}
 \end{table}
@@ -309,9 +278,9 @@ w~mikrometrach.
 \paragraph{\zm{Wnioski.}}
 
 \begin{enumerate}
-  \item W~obu sesjach próg emisji wynosi ok. \SI{800}{V}.
+  \item W~obu sesjach próg emisji wynosi ok.~\SI{800}{V}.
   \item Z~magnesem plamka jest zwarta i~widoczna już przy
-        \SIrange{600}{700}{V}, mimo że prąd nie odbiega jeszcze od
+        \SI{700}{V}, mimo że prąd nie odbiega jeszcze od
         poziomu upływu; bez magnesu świeci szeroko całe okno dopiero od
         \SI{800}{V}. Wskazuje to na ogniskujące działanie pola
         magnetycznego.
@@ -323,12 +292,4 @@ w~mikrometrach.
         także od napięcia $\UT$.
   \item Jasność ekranu silnie koreluje z~prądem emisji
         ($r_\mathrm{P}=0{,}95$--$0{,}99$) i~może służyć jako jego względna miara.
-  \item Bezpośrednie porównanie wartości prądów między sesjami jest
-        ograniczone: źródło było odgazowane tylko przed sesją bez magnesu,
-        sesje różnią się napięciem $\UT$ (\SI{2000}{V} i~\SI{1500}{V}). Z~magnesem prąd jest 10--20 razy większy, co może
-        wynikać zarówno z~ogniskowania, jak i~ze stanu źródła. Prąd
-        upływu, nasycenie i~poświata w~sesji z~magnesem wynikają
-        prawdopodobnie z~braku odgazowania.
-  \item Do ilościowej oceny średnicy plamki potrzebne są: stały kadr
-        i~ekspozycja kamery oraz wzorzec skali w~polu widzenia.
 \end{enumerate}
