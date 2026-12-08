@@ -112,7 +112,7 @@ for ax, g in zip(axs, PANELE):
             bbox=dict(fc='white', ec='none', alpha=0.85, pad=1.5))
     ax.grid(alpha=0.25, which='major'); pw10(ax); ax.yaxis.set_minor_formatter(tk.NullFormatter())
     ax.tick_params(labelsize=9)
-    ax.set_ylabel('zliczenia / (s · kanał)', fontsize=9)
+    ax.set_ylabel('zliczenia [s$^{-1}$ kanał$^{-1}$]', fontsize=9)
 axs[1].text(0.555, 0.97, 'O K$\\alpha$ 0,525 keV', color=R, fontsize=8, ha='left', va='top', rotation=90, transform=axs[1].get_xaxis_transform())
 axs[-1].set_xlabel('Energia fotonu $E$ [keV]', fontsize=10); axs[-1].xaxis.set_major_formatter(comma)
 axs[-1].set_xticks([0.5, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
