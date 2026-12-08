@@ -35,7 +35,7 @@ padających na próbkę.
 \end{przeniesione}
 \przen{U15, U17: z~dawnych p.~2.2.4 i~2.3.2}
 
-Schemat obwodu elektrycznego przedstawiono na \rysref{fig:uklad-pomiarowy}.
+Schemat obwodu elektrycznego przedstawiono na \rysref{fig:uklad-pomiarowy}, a~prototyp zamocowany w~komorze na \rysref{fig:stanowisko-zdjecie}.
 Emiter (E) jest wspólnym punktem obu obwodów i~znajduje się na
 potencjale masy. Zasilacz~1 doprowadza do targetu (T) dodatnie napięcie
 przyspieszające $\UT$, a~zasilacz~2 do bramki (B) dodatnie napięcie
@@ -60,6 +60,14 @@ a~obwód bramki musi być wtedy odniesiony do potencjału emitera.
     $\RT$, $\RB$ -- rezystory ograniczające, V -- woltomierze
 }
   \label{fig:uklad-pomiarowy}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.5\textwidth]{../uklad-pomiarowy/stanowisko_zdjecie.jpg}
+  \caption{Wnętrze komory próżniowej z~prototypem zamocowanym w~uchwycie
+    obrotowym; na prototypie widoczny magnes ogniskujący}
+  \label{fig:stanowisko-zdjecie}
 \end{figure}
 
 W~każdym obwodzie znajduje się rezystor ograniczający
@@ -135,14 +143,14 @@ Podczas przetwarzania impulsu tor pomiarowy nie rejestruje kolejnych
 fotonów, dlatego program podaje czas rzeczywisty $t_\mathrm{r}$ i~czas
 życia $t_\mathrm{ż}$ pomiaru oraz częstość zliczeń wejściową (ICR)
 i~wyjściową (OCR). Udział czasu martwego obliczano jako
-$1 - t_\mathrm{ż}/t_\mathrm{r}$. Przy dużej częstości zliczeń dwa fotony
+$1 - t_\mathrm{ż}/t_\mathrm{r}$. Przy częstości zliczeń rzędu setek tysięcy na sekundę dwa fotony
 docierające do detektora niemal jednocześnie są rejestrowane jako jeden
 impuls o~sumie ich energii, co daje w~widmie piki sumacyjne i~tło powyżej
 energii elektronów wiązki.
 
 \paragraph{Kalibracja i~identyfikacja linii.}
 Skala energii zapisana przez program była nieco przesunięta, dlatego
-korygowano ją liniowo tak, aby kilka linii o~pewnej identyfikacji
+korygowano ją liniowo tak, aby linie o~pewnej identyfikacji
 znalazło się przy swoich energiach tabelarycznych. Pozostałe piki
 przypisywano pierwiastkom na podstawie tabel energii linii~\cite{goldstein2018sem},
 sprawdzając obecność linii towarzyszących tej samej serii (np.~\Ka{} i~\Kb,

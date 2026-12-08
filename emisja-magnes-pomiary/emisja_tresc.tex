@@ -28,7 +28,7 @@ $\Ie$ oraz zdjęcie ekranu luminescencyjnego (\rozdzref{ch:stanowisko}):
         $\UB$ od \SI{500}{V} do \SI{1500}{V}, prąd od \SI{2}{\micro A}
         do \SI{22}{\micro A}, zdjęcia dla $\UB$ od \SI{700}{V}
         do \SI{1100}{V}; przed tą sesją źródło odgazowano
-        przez wygrzanie w~temperaturze ok. \SI{200}{\celsius},
+        przez wygrzanie w~temperaturze ok.~\SI{200}{\celsius},
   \item \textbf{sesja z~magnesem} -- $\UT=\SI{1500}{V}$,
         $\UB$ od \SI{500}{V} do \SI{1700}{V}, prąd od \SI{14}{\micro A}
         do \SI{200}{\micro A}, zdjęcia dla $\UB$ od \SI{500}{V}
@@ -39,7 +39,7 @@ $\Ie$ oraz zdjęcie ekranu luminescencyjnego (\rozdzref{ch:stanowisko}):
         do \SI{127}{\micro A}, bez zdjęć ekranu.
 \end{itemize}
 
-Dodatkowo wykorzystano serię~2 z~magnesem ($\UT=\SI{2000}{V}$, po odgazowaniu, odczyty prądu od \SI{1}{\micro A}
+Dodatkowo użyto serii~2 z~magnesem ($\UT=\SI{2000}{V}$, po odgazowaniu, odczyty prądu od \SI{1}{\micro A}
 do \SI{400}{\micro A}), która posłużyła do sprawdzenia związku jasności
 ekranu z~prądem. Wyniki zebrano w~tab.~\ref{tab:emisja-iv}.
 
@@ -76,7 +76,7 @@ Charakterystyki $\Ie(\UB)$ przedstawiono na rys.~\ref{fig:emisja-iv}.
 W~sesji bez magnesu prąd pojawia się skokowo przy \SI{800}{V} i~rośnie niemal
 liniowo do \SI{1400}{V}; punkt \SI{1500}{V} (\SI{22}{\micro A}, podwojenie
 prądu) odbiega od trendu. W~sesji z~magnesem dla $\UB\leq\SI{700}{V}$ płynie
-stały prąd ok. \SI{15}{\micro A}, który należy traktować jako prąd
+stały prąd ok.~\SI{15}{\micro A}, który należy traktować jako prąd
 upływu (tło), następnie prąd rośnie wykładniczo do \SI{180}{\micro A}
 przy \SI{1200}{V}, po czym nasyca się na poziomie
 \SIrange{190}{200}{\micro A}.
@@ -84,7 +84,7 @@ przy \SI{1200}{V}, po czym nasyca się na poziomie
 W~serii przy $\UT=\SI{10}{kV}$ prąd \SI{4}{\micro A} płynie już przy
 \SI{600}{V}, bez widocznego prądu upływu, i~rośnie do \SI{99}{\micro A}
 przy \SI{1000}{V}. Do \SI{1100}{V} prąd jest porównywalny lub większy niż
-w~sesji z~magnesem przy $\UT=\SI{1500}{V}$ (np. \SI{99}{\micro A} wobec
+w~sesji z~magnesem przy $\UT=\SI{1500}{V}$ (np.~\SI{99}{\micro A} wobec
 \SI{69}{\micro A} przy \SI{1000}{V}), a~powyżej nasyca się na niższym
 poziomie. Niższy próg emisji wskazuje, że pole targetu częściowo przenika przez otwór bramki
 (\qtyproduct[product-units=single]{2 x 2}{\milli\metre}, \rysref{fig:bramka-wymiary}) i~zwiększa natężenie pola przy ostrzu emitera, a~więc
@@ -112,7 +112,7 @@ powierzchni CNT lub ładunek przestrzenny (\pref{sec:emisja}).
       \addplot[black, mark=diamond*, mark size=2.6pt] table[x=U,y=I_uA,col sep=comma]{\datadir/iv_10kV.csv};
       \addlegendentry{\sesjaM\ ($\UT=\SI{10}{kV}$)}
       \draw[gray, dashed] (axis cs:450,15) -- (axis cs:1750,15)
-        node[pos=0.2, below, font=\scriptsize] {upływ ok. \SI{15}{\micro A}};
+        node[pos=0.2, below, font=\scriptsize] {upływ ok.~\SI{15}{\micro A}};
     \end{semilogyaxis}
   \end{tikzpicture}
   \caption{Charakterystyki prądowo-napięciowe emisji w~sesjach pomiarowych
@@ -136,10 +136,10 @@ rośnie razem z~prądem ($r_\mathrm{P}=0{,}99$ dla \SIrange{800}{1100}{V}).
 W~sesji z~magnesem $r_\mathrm{P}=0{,}95$ dla \SIrange{800}{1200}{V}, a~powyżej
 \SI{1200}{V} zarówno prąd, jak i~jasność przestają rosnąć -- nasycenie
 prądu jest więc rzeczywiste, a~nie wynika tylko z~prześwietlenia
-kamery. W~sesji z~magnesem słaba plamka jest widoczna już
+kamery. W~sesji z~magnesem plamka o~niskiej jasności jest widoczna już
 przy \SI{700}{V}, gdy mierzony prąd nie odbiega jeszcze od
-poziomu upływu -- magnes skupia niewielki prąd emisji na małym
-obszarze ekranu, przez co staje się on widoczny wcześniej niż bez
+poziomu upływu -- magnes skupia prąd emisji na obszarze ekranu o~polu
+ok.~\SI{0.1}{\percent} kadru, przez co staje się on widoczny wcześniej niż bez
 magnesu (próg \SI{800}{V}). Dla serii~2 \sesjaM\ korelacja jasności
 z~odczytem prądu wynosi $r_\mathrm{P}=0{,}98$ (rys.~\ref{fig:emisja-IvsIe}).
 
@@ -193,7 +193,7 @@ z~odczytem prądu wynosi $r_\mathrm{P}=0{,}98$ (rys.~\ref{fig:emisja-IvsIe}).
 Zdjęcia obu sesji przy tych samych napięciach \SIrange{800}{1100}{V}
 zestawiono na rys.~\ref{fig:emisja-sbs}, a~parametry plamki w~tab.~\ref{tab:emisja}.
 \begin{itemize}
-  \item \textbf{Bez magnesu} świeci duży fragment okna ekranu o~ostrych
+  \item \textbf{Bez magnesu} świeci fragment okna ekranu o~polu do ok.~\SI{2}{\percent} kadru i~ostrych
         krawędziach -- kształt plamki odtwarza geometrię otworu, czyli
         wiązka jest szeroka i~równomiernie oświetla okno.
   \item \textbf{Z~magnesem} świeci zwarty, wydłużony obszar w~części okna,
@@ -278,7 +278,7 @@ gazu resztkowego w~nieodgazowanym źródle.
 \paragraph{\zm{Wnioski.}}
 
 \begin{enumerate}
-  \item W~obu sesjach próg emisji wynosi ok. \SI{800}{V}.
+  \item W~obu sesjach próg emisji wynosi ok.~\SI{800}{V}.
   \item Z~magnesem plamka jest zwarta i~widoczna już przy
         \SI{700}{V}, mimo że prąd nie odbiega jeszcze od
         poziomu upływu; bez magnesu świeci szeroko całe okno dopiero od
