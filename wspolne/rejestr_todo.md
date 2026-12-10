@@ -112,7 +112,7 @@ Nowe pozycje:
 
 | nr | rozdział / plik | opis | kto | status |
 |---|---|---|---|---|
-| B30 | 3 / `projekt.tex` p. 3.2 | Geometria ostrza: wnęka 670 − 240 = 430 µm, wieża ≈ 360 µm → wierzchołek ok. 70 µm poniżej górnej powierzchni emitera, odległość do bramki ≈ $d$ + 70 µm (tekst wcześniej: $d - h$, rys. 3.1 pokazywał ostrze ponad powierzchnią). Poprawiono tekst i rys. 3.1; potwierdzić. | kris | do potwierdzenia |
+| B30 | 3 / `projekt.tex` p. 3.2 | Geometria ostrza: wnęka 670 − 240 = 430 µm, wieża ≈ 360 µm → wierzchołek ok. 70 µm poniżej górnej powierzchni emitera, odległość do bramki ≈ $d$ + 70 µm (tekst wcześniej: $d - h$, rys. 3.1 pokazywał ostrze ponad powierzchnią). Kris 10.12: poprawna wysokość z SEM ok. 1,4 mm (rys. 3.5) → wierzchołek ponad powierzchnią emitera, odległość do bramki < $d$; tekst i rys. 3.1 poprawione. | kris | zamknięte 10.12 |
 | B31 | 1 vs 2–5 | Wstęp: widma przy $\UT$ = 4–11 kV (kris 09.11); dane i rozdz. 3–5: 4 kV i 10 kV. Czy był pomiar przy 11 kV? Jeśli nie, zmienić wstęp na 4–10 kV. | kris | decyzja kris |
 | A29 | 5 / `widma-eds/dane_mca/2026-08-17_magnes/` | Widma z 17.08 z magnesem i bez (2SeriaBezMagnesu) nie są opisane w pracy. Al K$\alpha$: ok. 3300 /s z magnesem vs 1500 /s bez, ale koniec tła ok. 5,0 vs 3,4 keV, czyli inne $\UT$ — porównanie niejednoznaczne bez $\UT$ i $\Ie$. Dodać do p. 5.2 czy pominąć? | kris | decyzja kris |
 | A30 | 4 / `04_stanowisko.tex` | Przyjęto (notatka kris 09.11), że $\Ie$ w tab. 5.1 to prąd w obwodzie targetu (z napięcia na $\RT$). Potwierdzić. | kris | do potwierdzenia |
