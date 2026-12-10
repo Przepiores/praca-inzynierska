@@ -75,7 +75,7 @@ trwały NdFeB umieszczony pod emiterem.
       -- (3.1,1.4) -- (2.8,1.9) -- (0,1.9) -- cycle;
     \draw (0,1.9) -- (2.8,1.9) -- (3.1,1.4) -- (4.9,1.4) -- (5.2,1.9) -- (8,1.9);
     % ostrze (wieża) CNT na dnie wnęki
-    \fill[black!75] (3.8,1.4) -- (4,2.7) -- (4.2,1.4) -- cycle;
+    \fill[black!75] (3.7,1.4) -- (4,1.8) -- (4.3,1.4) -- cycle;
     % magnes pod emiterem
     \fill[orange!40] (3.2,0.6) rectangle (4.8,1.1);
     \draw (3.2,0.6) rectangle (4.8,1.1);
@@ -86,7 +86,7 @@ trwały NdFeB umieszczony pod emiterem.
     \draw (3.75,2.9) -- (3.4,3.4) (4.25,2.9) -- (4.6,3.4);
     % wiązka
     \draw[-{Stealth[length=2.5mm]}, blue!70!black, thick, dashed]
-      (4,2.75) -- (4,4.38);
+      (4,2.0) -- (4,4.38);
     % opisy
     \foreach \y/\t in {4.7/target (T),
                        4.2/próbka lub luminofor,
@@ -96,7 +96,7 @@ trwały NdFeB umieszczony pod emiterem.
                        0.85/magnes NdFeB}
       {\node[anchor=west] at (8.3,\y) {\t};}
     \node[anchor=east] at (3.0,2.45) {ostrze CNT};
-    \draw[gray] (3.02,2.4) -- (3.93,2.2);
+    \draw[gray] (3.02,2.4) -- (3.85,1.7);
     \node[anchor=west, blue!70!black] at (4.1,3.85) {$e^-$};
     \draw[gray] (5.4,4.47) -- (8.3,4.2);
   \end{tikzpicture}
