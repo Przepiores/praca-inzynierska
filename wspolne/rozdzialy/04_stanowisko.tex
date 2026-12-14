@@ -36,8 +36,7 @@ padających na próbkę.
 \przen{U15, U17: z~dawnych p.~2.2.4 i~2.3.2}
 
 Schemat obwodu elektrycznego przedstawiono na \rysref{fig:uklad-pomiarowy}, a~prototyp zamocowany w~komorze na \rysref{fig:stanowisko-zdjecie}.
-Uchwyt, w~którym mocowano prototyp w~komorze, zaprojektowano samodzielnie
-i~wykonano metodą druku 3D.
+Uchwyt prototypu zaprojektowano samodzielnie i~wykonano metodą druku 3D.
 Emiter (E) jest wspólnym punktem obu obwodów i~znajduje się na
 potencjale masy. Zasilacz~1 doprowadza do targetu (T) dodatnie napięcie
 przyspieszające $\UT$, a~zasilacz~2 do bramki (B) dodatnie napięcie
@@ -118,18 +117,16 @@ nadmiar składowej niebieskiej
 \end{equation}
 gdzie $C_\mathrm{c}$, $C_\mathrm{z}$, $C_\mathrm{n}$ to składowe
 czerwona, zielona i~niebieska koloru (0--255). Za obszar plamki uznano
-piksele z~$\Delta > 40$. Na tej podstawie obliczono dwie wielkości:
-\begin{itemize}
-  \item jasność świecenia $L = \frac{1}{N}\sum \Delta$, czyli sumę nadmiaru
-        niebieskiego podzieloną przez liczbę pikseli kadru $N$ (w~jednostkach
-        umownych, j.u.),
-  \item pole plamki, czyli udział pikseli plamki w~kadrze [\%].
-\end{itemize}
-
-Związek jasności z~prądem oceniano współczynnikiem korelacji Pearsona
-$r_\mathrm{P}$. Ze względu na automatyczną ekspozycję i~różne
-kadrowanie w~poszczególnych sesjach wartości bezwzględne nie są wprost
-porównywalne między sesjami; porównuje się trendy i~wielkości względne.
+piksele z~$\Delta > 40$. Obliczono jasność świecenia $L = \frac{1}{N}\sum \Delta$
+w~jednostkach umownych (j.u.)
+oraz pole plamki $A$ [\si{\milli\metre\squared}] i~jej średnicę równoważną
+$d = 2\sqrt{A/\pi}$. Skalę zdjęć wyznaczono w~każdej serii z~okna, czyli
+obszaru ekranu naprzeciw otworu bramki
+\qtyproduct[product-units=single]{2 x 2}{\milli\metre} (\rysref{fig:bramka-wymiary});
+niepewność skali wynosi ok.~\SI{15}{\percent}. Związek jasności z~prądem
+oceniano współczynnikiem korelacji Pearsona $r_\mathrm{P}$. Ze względu na
+automatyczną ekspozycję wartości $L$ nie są wprost porównywalne między
+sesjami; porównuje się trendy i~wielkości względne.
 
 \section{Rejestracja i~opracowanie widm promieniowania X}
 \label{sec:rejestracja-widm}
@@ -166,8 +163,7 @@ $E_\mathrm{max} = e\UT$).
 \paragraph{Porównywanie widm.}
 Aby porównać pomiary o~różnym czasie trwania, widma przeliczano na
 zliczenia na sekundę czasu życia, a~kolejne serie tej samej próbki
-sumowano. Wpływ magnesu na wzbudzanie promieniowania oceniano,
-porównując częstość zliczeń całkowitą i~w~zakresie linii
+sumowano. Wpływ magnesu oceniano, porównując częstość zliczeń w~liniach
 charakterystycznych tej samej próbki z~magnesem i~bez niego. Widma
 analizowano jakościowo, bez wyznaczania stężeń pierwiastków.
 
