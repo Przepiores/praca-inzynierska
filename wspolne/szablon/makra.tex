@@ -97,9 +97,12 @@
 \else
   \DeclareRobustCommand{\zmP}[1]{#1}
   \newenvironment{zmianaP}{}{}
-  \DeclareRobustCommand{\usP}[1]{\ignorespaces}
-  \newcommand{\kP}[2]{\ignorespaces}
-  \newcommand{\kPpotw}[2]{\ignorespaces}
+  % \@bsphack/\@esphack: jak \label – bez podwójnych ani zjedzonych spacji
+  \makeatletter
+  \DeclareRobustCommand{\usP}[1]{\@bsphack\@esphack}
+  \newcommand{\kP}[2]{\@bsphack\@esphack}
+  \newcommand{\kPpotw}[2]{\@bsphack\@esphack}
+  \makeatother
 \fi
 
 % ---------------------------------------------------------------------
