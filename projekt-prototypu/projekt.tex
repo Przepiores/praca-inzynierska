@@ -44,11 +44,16 @@ w~naturalnej próżni otoczenia (\pref{sec:uzupelnienia}).
 
 Strukturę zaprojektowano jako dwa płaskie elementy krzemowe
 rozdzielone szkłem borokrzemowym (\rysref{fig:przekroj-struktury}).
-Licząc od dołu, składa się ona z~emitera (E) z~ostrzem uformowanym
+\usP{Licząc od dołu, składa się ona z~emitera (E) z~ostrzem uformowanym
 z~nanorurek węglowych, szkła dystansowego o~grubości \SI{1}{\milli\metre}
 oraz bramki (elektrody ekstrakcyjnej, B) z~otworem. Każda elektroda
 krzemowa jest osobnym elementem z~własnym kontaktem elektrycznym,
-a~szkło oddziela je galwanicznie i~ustala odległość między nimi.
+a~szkło oddziela je galwanicznie i~ustala odległość między nimi.}
+\zmP{Płytki krzemowe stanowią elektrody: katodę z~emiterem elektronów
+z~nanorurek węglowych (E) oraz bramkę ekstrakcyjną (B) z~otworem.
+Szkło oddziela je galwanicznie i~ustala odległość między nimi.
+Wymiary i~odległości elementów podano na \rysref{fig:przekroj-struktury}
+i~\rysref{fig:bramka-wymiary}.}\kP{P6}{Opis struktury skrócony wg promotora: płytki Si = elektrody bramki i~katody z~emiterem, wymiary i~odległości przeniesione na rysunki 3.1 i~3.2.}
 Nad strukturą znajduje się target (T), czyli elektroda przyspieszająca
 będąca nośnikiem próbki lub warstwy luminoforu. Wiązkę ogniskuje magnes
 trwały NdFeB umieszczony pod emiterem.
@@ -92,24 +97,36 @@ trwały NdFeB umieszczony pod emiterem.
                        4.2/próbka lub luminofor,
                        3.15/bramka (B) z~otworem,
                        2.4/szkło borokrzemowe,
-                       1.6/emiter (E),
+                       1.6/\zmP{katoda (E)},
                        0.85/magnes NdFeB}
       {\node[anchor=west] at (8.3,\y) {\t};}
+    % wymiary (uwaga P6: odległości na rysunku)
+    \begin{scope}[gray!20!black, font=\scriptsize, kolorZmP]
+      \draw[|-|, kolorZmP] (-0.35,2.9) -- (-0.35,3.4)
+        node[midway, left] {\zmP{\SI{0.385}{\milli\metre}}};
+      \draw[|-|, kolorZmP] (-0.35,1.9) -- (-0.35,2.9)
+        node[midway, left] {\zmP{\SI{1}{\milli\metre}}};
+      \draw[|-|, kolorZmP] (-0.35,1.1) -- (-0.35,1.9)
+        node[midway, left] {\zmP{\SI{0.385}{\milli\metre}}};
+      \draw[|-|, kolorZmP] (5.6,1.4) -- (5.6,1.9)
+        node[midway, right] {\zmP{ok.~\SI{0.19}{\milli\metre}}};
+    \end{scope}
     \node[anchor=east] at (3.0,2.45) {ostrze CNT};
     \draw[gray] (3.02,2.4) -- (3.85,1.7);
     \node[anchor=west, blue!70!black] at (4.1,3.85) {$e^-$};
     \draw[gray] (5.4,4.47) -- (8.3,4.2);
   \end{tikzpicture}
   \caption{Przekrój struktury prototypu (schemat poglądowy, bez zachowania
-    skali): E -- emiter z~wnęką, na której dnie znajduje się
+    skali): E -- \zmP{katoda} z~wnęką, na której dnie znajduje się
     ostrze CNT, B -- bramka (elektroda ekstrakcyjna), T -- target z~próbką
-    umieszczony nad strukturą; wymiary elementów podano w~\tabref{tab:elementy-struktury}
+    umieszczony nad strukturą; \zmP{grubości elementów i~głębokość wnęki
+    zaznaczono z~lewej i~prawej strony}
 }
   \label{fig:przekroj-struktury}
 \end{figure}
 
-W~porównaniu ze źródłem promieniowania rentgenowskiego opisanym
-w~\cite{urbanski2026phd} konstrukcja jest uproszczona: nie ma
+W~porównaniu ze źródłem promieniowania rentgenowskiego \usP{opisanym
+w~[8]}\zmP{MEMS z~zimną katodą CNT~\cite{urbanski2026phd}} konstrukcja jest uproszczona: nie ma
 \zm{targetu transmisyjnego}. \usun{„zintegrowanej mikropompy” (U33)}
 Wiązka wychodzi ze struktury przez otwór bramki i~pada bezpośrednio
 na próbkę (lub warstwę luminoforu) na targecie.
@@ -122,7 +139,7 @@ Sposób zasilania elektrod opisano w~\rozdzref{ch:stanowisko}.
 \zm{Elektrody wykonano z~płytek krzemu (100) typu n, wysoko domieszkowanego
 fosforem, o~rezystywności \SI{0.005}{\ohm\centi\metre}.}
 \usun{powtórzone uzasadnienie wyboru Si (100) (U35)}
-Emiter ma wymiary
+\usP{Emiter ma wymiary
 \qtyproduct[product-units=single]{14 x 14}{\milli\metre}, wypustkę kontaktową o~długości
 \SI{3}{\milli\metre} i~grubość \SI{670}{\micro\metre}; w~jego części środkowej, od strony bramki, wytrawiono
 wnękę o~wymiarach \qtyproduct[product-units=single]{6 x 6}{\milli\metre},
@@ -132,32 +149,49 @@ Bramka ma grubość \SI{440}{\micro\metre} i~wymiary
 wymiar \SI{15}{\milli\metre} obejmuje wypustkę o~długości
 \SI{3}{\milli\metre}, do której dołącza się kontakt elektryczny.
 W~środku bramki wytrawiono kwadratowy otwór o~boku
-\SI{2}{\milli\metre}, przez który przechodzi wiązka. Wymiary emitera
-i~bramki przedstawiono na \rysref{fig:bramka-wymiary}.
+\SI{2}{\milli\metre}, przez który przechodzi wiązka.}
+\zmP{Obie płytki mają grubość \SI{385}{\micro\metre}, a~katoda i~bramka
+wymiary \qtyproduct[product-units=single]{12 x 12}{\milli\metre}
+z~wypustką kontaktową o~długości \SI{3}{\milli\metre}. W~katodzie, od
+strony bramki, wytrawiono wnękę
+\qtyproduct[product-units=single]{6 x 6}{\milli\metre} o~głębokości
+ok.~\SI{190}{\micro\metre}, na której dnie znajduje się ostrze CNT,
+a~w~bramce kwadratowy otwór o~boku \SI{2}{\milli\metre}, przez który
+przechodzi wiązka.}\kP{P7--P10}{Wg promotora (potwierdzone 15.12): wszystkie płytki
+Si mają \SI{385}{\micro\metre} (było \SI{670}{} i~\SI{440}{\micro\metre}),
+bramka i~katoda \qtyproduct[product-units=single]{12 x 12}{\milli\metre}
+(było \qtyproduct[product-units=single]{14 x 14}{} i~\qtyproduct[product-units=single]{12 x 15}{\milli\metre}),
+głębokość wnęki „chyba ok. \SI{190}{\micro\metre}” (było \SI{430}{\micro\metre}).
+Przyjęto, że \qtyproduct[product-units=single]{12 x 12}{\milli\metre} nie obejmuje wypustki
+\SI{3}{\milli\metre}. Rys.~3.2 i~tab.~3.1 poprawiono tak samo.}
+Wymiary \zmP{katody} i~bramki przedstawiono na \rysref{fig:bramka-wymiary}.
 
 \begin{figure}[htbp]
   \centering
   \input{../projekt-prototypu/figures/rys_wymiary_elektrod}
   \caption{Rysunek wykonawczy elektrod krzemowych (rzut z~góry i~przekrój,
-    skala 3:1, wymiary w~milimetrach): a)~emiter (E) z~wnęką, na której
+    skala 3:1, wymiary w~milimetrach): a)~\zmP{katoda} (E) z~wnęką, na której
     dnie formowane jest ostrze CNT, b)~bramka (B) z~otworem na wiązkę;
     ściany wnęki i~otworu są nachylone pod kątem \ang{54.7} do powierzchni
     płytki, co wynika z~anizotropowego trawienia krzemu (100) w~KOH}
   \label{fig:bramka-wymiary}
 \end{figure}
+\kP{P9}{Rys.~3.2 przerysowany: katoda \qtyproduct[product-units=single]{12 x 12}{\milli\metre} (było \qtyproduct[product-units=single]{14 x 14}{\milli\metre}), obie płytki 0,385\,mm, wnęka gł. ok.~0,19\,mm. Szerokość wypustek 2,5\,mm nadal niepotwierdzona.}
 
-Jako dystansownik między emiterem a~bramką zastosowano szkło
+Jako dystansownik między \zmP{katodą} a~bramką zastosowano szkło
 borokrzemowe \zm{Borofloat~33} o~grubości \SI{1}{\milli\metre}. Grubość szkła wyznacza
-bezpośrednio odległość emiter--bramka $d$, a~więc natężenie pola
+bezpośrednio odległość \zmP{katoda}--bramka $d$, a~więc natężenie pola
 elektrycznego przy emiterze. Przy $d \approx \SI{1}{\milli\metre}$
 i~$\UB = \SI{1}{\kilo\volt}$ średnie natężenie pola wynosi ok.
 \SI{1}{\volt\per\micro\metre}, a~na wierzchołkach nanorurek jest
-wielokrotnie większe (\pref{sec:emisja}). Ostrze CNT o~wysokości ok.~\SI{1.4}{\milli\metre}
-(\pref{sec:nanoszenie-cnt}) stoi na dnie wnęki o~głębokości
+wielokrotnie większe. \usP{Ostrze CNT o~wysokości ok.~\SI{1.4}{\milli\metre}
+stoi na dnie wnęki o~głębokości
 \SI{430}{\micro\metre} (\SI{670}{} $-$ \SI{240}{\micro\metre}), więc jego
 wierzchołek wystaje ponad górną powierzchnię emitera, w~głąb szczeliny
 emiter--bramka. Odległość wierzchołek--bramka jest przez to mniejsza
-od~$d$, a~pole elektryczne skupia się na wierzchołku ostrza.
+od~$d$, a~pole elektryczne skupia się na wierzchołku ostrza.}
+\zmP{Ostrze z~nanorurek ma wysokość ok.~\SI{1.4}{\milli\metre}
+(\rysref{fig:wieza-cnt}).}\kP{P11}{Usunięto zawiłe wyliczenie położenia wierzchołka i~odwołania do p.~3.5 i~2.1; zostaje wysokość ostrza.}
 
 Drugim zadaniem szkła jest izolacja emitera od bramki. W~próżni
 ograniczeniem jest przede wszystkim przeskok wzdłuż powierzchni szkła
@@ -167,26 +201,27 @@ którym szkło o~grubości \SI{1}{\milli\metre} zapewniało wystarczającą
 izolację. Większą różnicę potencjałów, $\UT - \UB$, rozdziela szczelina
 próżniowa między bramką a~targetem. Przy napięciach wyższych, docelowo
 do \SI{18}{\kilo\volt}, potrzebne są dodatkowe zabezpieczenia,
-np.~zalanie krawędzi struktury żywicą epoksydową, jak
-w~\cite{urbanski2026phd}.
+np.~zalanie krawędzi struktury żywicą epoksydową, \usP{jak
+w~\cite{urbanski2026phd}}\zmP{zastosowane w~miniaturowym źródle
+promieniowania rentgenowskiego MEMS~\cite{urbanski2026phd}}.\kP{P12}{Cytowanie: najpierw czego dotyczy, potem numer źródła (poprawiono też w~innych miejscach „w~[n]”).}
 \usun{powtórzone właściwości szkła borokrzemowego (U35)}
 Odległość między
 emiterem a~targetem rzędu milimetrów sprzyja rozbieganiu się wiązki, co uzasadnia
-zastosowanie magnesu ogniskującego (\pref{sec:wiazka}).
-Wymiary wszystkich elementów zestawiono w~\tabref{tab:elementy-struktury}.
+zastosowanie \usP{magnesu ogniskującego}\zmP{ogniskowania magnetycznego} (\pref{sec:wiazka}).\kP{P13}{„magnesu ogniskującego” → „ogniskowania magnetycznego”.}
+Wymiary wszystkich elementów zestawiono w~\tabref{tab:elementy-struktury}.\kP{P15}{Usunięto puste miejsca na stronach: rys.~3.3, tab.~3.1 i~zdjęcie stanowiska mogą teraz stać w~tekście (wcześniej wymuszone położenie zostawiało pół pustej strony).}\kP{P14}{Tab.~3.1 poprawiona: grubości \SI{385}{\micro\metre}, wymiary w~planie, katoda zamiast emitera.}
 
-\begin{table}[htbp]
+\begin{table}[!htb]
   \centering
   \caption{Elementy struktury prototypu (od dołu)}
   \label{tab:elementy-struktury}
   \begin{tabular}{@{}llll@{}}
     \toprule
-    Element & Materiał & Grubość & Funkcja \\
+    Element & Materiał & \zmP{Wymiary [\si{\milli\metre}]} & Funkcja \\
     \midrule
-    emiter (E)        & Si (100) + ostrze CNT & \SI{670}{\micro\metre} & źródło elektronów \\
-    dystansownik      & \zm{Borofloat~33}   & \SI{1}{\milli\metre} & izolacja, odległość $d$ \\
-    bramka (B)        & Si (100)             & \SI{440}{\micro\metre} & ekstrakcja, wyjście wiązki \\
-    magnes ogniskujący & NdFeB (pod emiterem) & \SI{2}{\milli\metre} & ogniskowanie wiązki \\
+    \zmP{katoda} (E)  & Si (100) + ostrze CNT & \zmP{$12 \times 12 \times 0{,}385$} & źródło elektronów \\
+    dystansownik      & \zm{Borofloat~33}   & \zmP{grubość 1, otwór $\varnothing\,6$} & izolacja, odległość $d$ \\
+    bramka (B)        & Si (100)             & \zmP{$12 \times 12 \times 0{,}385$} & ekstrakcja, wyjście wiązki \\
+    magnes ogniskujący & NdFeB (pod \zmP{katodą}) & \zmP{grubość 2} & ogniskowanie wiązki \\
     \bottomrule
   \end{tabular}
 \end{table}
@@ -196,14 +231,14 @@ Wymiary wszystkich elementów zestawiono w~\tabref{tab:elementy-struktury}.
 
 Kolejność czynności prowadzących do gotowej struktury przedstawiono na
 \rysref{fig:proces}. Elementy krzemowe i~szklane wytwarzano równolegle
-na całych płytkach, a~dopiero po ich pocięciu łączono je w~stos.
-W~emiterze trawieniem na mokro w~KOH (\pref{subsec:koh}) wykonano wnękę od strony
+na całych płytkach, a~dopiero po ich pocięciu łączono je w~stos.\kP{P16}{Usunięto powtórzony opis trawienia wnęki i~otworu oraz kolejności (jest na rys.~3.3 i~w~p.~3.2).}
+\usP{W~emiterze trawieniem na mokro w~KOH (p.~2.4) wykonano wnękę od strony
 bramki, pozostawiając dno o~grubości \SI{240}{\micro\metre}, na którym
 formowano ostrze CNT. W~bramce wytrawiono otwór na przejście wiązki. Ostrze CNT formowano przed bondingiem
-anodowym\zm{, którym następnie połączono emiter, szkło i~bramkę
-(\pref{sec:bonding-montaz})}.
+anodowym, którym następnie połączono emiter, szkło i~bramkę
+(p.~3.6).}
 
-\begin{figure}[H]
+\begin{figure}[!htb]
   \centering
   \begin{tikzpicture}[font=\small, >={Stealth[length=2.2mm]},
       krok/.style={draw=#1!50!black, fill=#1!8, rounded corners=3pt, line width=0.6pt,
@@ -219,11 +254,11 @@ anodowym\zm{, którym następnie połączono emiter, szkło i~bramkę
     \node[font=\small\bfseries, text=cyan!35!black] at (6.6,0.45) {dystansowniki szklane};
     % tor krzemowy
     \node[krok=blue] (s1) at (0,-0.4) {płytki Si (100), mycie};
-    \node[krok=blue] (s2) at (0,-1.6) {wytworzenie warstwy maskującej};
-    \node[krok=blue] (s3) at (0,-2.8) {fotolitografia,\\otwarcie okien};
-    \node[krok=blue] (s4) at (0,-4.1) {trawienie w~KOH: wnęka w~E,\\otwór w~B};
+    \node[krok=blue] (s2) at (0,-1.6) {\zmP{przygotowanie maski}};
+    \node[krok=blue] (s3) at (0,-2.8) {\zmP{fotolitografia}};
+    \node[krok=blue] (s4) at (0,-4.1) {trawienie w~KOH};
     \node[krok=blue] (s5) at (0,-5.45) {usunięcie maski,\\cięcie płytki};
-    \node[krok=orange] (s6) at (0,-6.9) {formowanie ostrza CNT\\na dnie wnęki emitera\\(płyta grzejna \SI{240}{\celsius})};
+    \node[krok=orange] (s6) at (0,-6.9) {formowanie ostrza CNT\\na dnie wnęki \zmP{katody}\\(płyta grzejna \SI{240}{\celsius})};
     % tor szklany
     \node[krok=cyan] (g1) at (6.6,-0.4) {płytka szkła\\borokrzemowego \SI{1}{\milli\metre}};
     \node[krok=cyan] (g2) at (6.6,-1.6) {trawienie otworów\\w~HF, $\varnothing\,\SI{6}{\milli\metre}$};
@@ -231,7 +266,7 @@ anodowym\zm{, którym następnie połączono emiter, szkło i~bramkę
     \node[krok=cyan] (g4) at (6.6,-4.1) {czyszczenie przed bondingiem};
     % łączenie
     \node[krok=teal, text width=78mm] (b) at (3.3,-8.75)
-      {bonding anodowy E--szkło--B\\w~atmosferze, \SI{450}{\celsius}};
+      {bonding anodowy, \SI{450}{\celsius}};
     \node[krok=gray, text width=78mm] (m) at (3.3,-9.95) {montaż magnesu NdFeB};
     % strzałki
     \foreach \a/\b in {s1/s2,s2/s3,s3/s4,s4/s5,s5/s6,g1/g2,g2/g3,g3/g4,b/m}
@@ -242,6 +277,7 @@ anodowym\zm{, którym następnie połączono emiter, szkło i~bramkę
   \caption{Schemat blokowy wytwarzania struktury prototypu}
   \label{fig:proces}
 \end{figure}
+\kP{P17--P19}{Rys.~3.3 uproszczony: przygotowanie maski, fotolitografia, trawienie w~KOH; usunięto „wnęka w~E, otwór w~B” i~„E--szkło--B w~atmosferze”.}
 
 \section{Wykonanie elementów szklanych}
 \label{sec:szklo}
@@ -262,8 +298,8 @@ piłą na pojedyncze elementy, \zm{które oczyszczono przed bondingiem.}
 \section{Formowanie emitera CNT}
 \label{sec:nanoszenie-cnt}
 
-\zm{Ostrze (wieżę) z~nanorurek węglowych formowano na dnie wnęki
-emitera.} Zastosowano wodną dyspersję jednościennych
+\zm{Ostrze \usP{(wieżę)} z~nanorurek węglowych formowano na dnie wnęki
+\usP{emitera}\zmP{katody}.}\kP{P20--P23}{„(wieżę)” i~„przyszłej” usunięte, „emitera” → „katody”, „wieżę nanorurek” → „ostrze z~nanorurek”.} Zastosowano wodną dyspersję jednościennych
 nanorurek węglowych TUBALL BATT H2O firmy OCSiAl Europe S.à~r.l.
 (Luksemburg), zawierającą \SI{0.4}{\percent} nanorurek TUBALL,
 \SI{0.8}{\percent} dyspersanta PVP i~\SI{98.8}{\percent} wody.
@@ -272,8 +308,8 @@ Zawiesinę nanorurek nakraplano pipetą na element
 pomocniczy, który przykładano do emitera nagrzanego na płycie grzejnej
 do \SI{240}{\celsius}. Element pomocniczy odciągano następnie szybkim
 ruchem od powierzchni emitera. Zawiesina rozciągała się między oboma
-elementami i~zasychała w~kontakcie z~gorącym podłożem, tworząc wieżę
-nanorurek wydłużoną w~kierunku przyszłej bramki. Wysokość wieży,
+elementami i~zasychała w~kontakcie z~gorącym podłożem, tworząc \usP{wieżę
+nanorurek wydłużoną}\zmP{ostrze z~nanorurek wydłużone} w~kierunku \usP{przyszłej} bramki. Wysokość \usP{wieży}\zmP{ostrza},
 wyznaczona z~obrazu SEM, wynosiła ok.~\SI{1.4}{\milli\metre}
 \zm{(\rysref{fig:wieza-cnt})}.
 \usun{zdanie o~polu na wierzchołku (U37)}
@@ -295,19 +331,19 @@ wyznaczona z~obrazu SEM, wynosiła ok.~\SI{1.4}{\milli\metre}
 \section{Bonding anodowy i~montaż prototypu}
 \label{sec:bonding-montaz}
 
-\zm{Emiter, szkło i~bramkę połączono bondingiem anodowym w~atmosferze
+\zm{\zmP{Katodę}, szkło i~bramkę połączono bondingiem anodowym w~atmosferze
 przy temperaturze płyty grzejnej \SI{450}{\celsius} i~napięciu ok.
-\SI{1.2}{\kilo\volt}. Płyta była elektrodą ujemną, a~do krzemu
-doprowadzano potencjał dodatni (\pref{sec:technologia}).}
+\SI{1.2}{\kilo\volt} \usP{. Płyta była elektrodą ujemną, a~do krzemu
+doprowadzano potencjał dodatni} (\pref{sec:technologia}).}\kP{P24}{Usunięto zdanie o~polaryzacji płyty (opisane w~p.~2.4).}
 \usun{zdania o~niższej temperaturze dalszych warstw i~o~przekładce (U38)}
 \TODO{T18: kolejność łączenia warstw, sposób justowania otworów względem ostrza}
 \TODO{T19: czas bondingu, czy wszystkie połączenia były trwałe}
 
 Po bondingu pod emiterem zamocowano magnes NdFeB (\rysref{fig:proces}).
-Wysokość gotowego prototypu łącznie z~magnesem wynosi ok.~\SI{4.1}{\milli\metre}: emiter
-\SI{670}{\micro\metre}, szkło dystansowe \SI{1}{\milli\metre}, bramka
-\SI{440}{\micro\metre} i~magnes \SI{2}{\milli\metre}
-(\tabref{tab:elementy-struktury}).
+Wysokość gotowego prototypu łącznie z~magnesem wynosi ok.~\usP{\SI{4.1}{\milli\metre}}\zmP{\SI{3.8}{\milli\metre}}: \zmP{katoda}
+\usP{\SI{670}{\micro\metre}}\zmP{\SI{385}{\micro\metre}}, szkło dystansowe \SI{1}{\milli\metre}, bramka
+\usP{\SI{440}{\micro\metre}}\zmP{\SI{385}{\micro\metre}} i~magnes \SI{2}{\milli\metre}
+(\tabref{tab:elementy-struktury}).\kP{P25--P26}{Grubości \SI{385}{\micro\metre} wg promotora, wysokość przeliczona: 0,385\,+\,1\,+\,0,385\,+\,2 = 3,77\,mm.}
 \TODO{T20: masa prototypu}
 
 \usun{akapit o~niehermetycznym prototypie i~bondingu w~próżni jako rozwiązaniu docelowym (U33)}
