@@ -129,6 +129,7 @@
 % ---------------------------------------------------------------------
 \usepackage{graphicx}
 \usepackage{float}
+\usepackage{placeins}  % \FloatBarrier (uwaga promotora P39)
 \usepackage{booktabs}
 \usepackage{multirow}
 \usepackage{array}
@@ -223,6 +224,13 @@
 % ---------------------------------------------------------------------
 %  Hiperłącza (na końcu preambuły)
 % ---------------------------------------------------------------------
+% Wersja z komentarzami do uwag promotora (main-uwagi.tex): strona szersza
+% o 70 mm z prawej, tekst i podział stron jak w wersji czystej.
+\ifdefined\wersjaUwagi
+  \usepackage{lua-ul}
+  \usepackage[textwidth=62mm, colorinlistoftodos]{todonotes}
+  \geometry{paperwidth=280mm, right=95mm, marginparwidth=62mm, marginparsep=5mm}
+\fi
 \usepackage[hidelinks, unicode, bookmarksnumbered, pdfusetitle]{hyperref}
 \usepackage{bookmark}
 % tylda i twarda spacja w zakładkach PDF (tytuły z „i~”, „w~”)

@@ -10,7 +10,7 @@
 
 Pierwsze widmo zarejestrowano przy napięciu przyspieszającym
 $\UT=\SI{4000}{\volt}$ i~napięciu ekstrakcyjnym $\UB=\SI{1000}{\volt}$
-spektrometrem opisanym w~\pref{sec:rejestracja-widm}. Ustawienia toru
+spektrometrem \usP{opisanym w~p.~4.3}\zmP{rentgenowskim}.\kP{P40}{„spektrometrem opisanym w~p.~4.3” → „spektrometrem rentgenowskim”.} Ustawienia toru
 akwizycji zestawiono w~\tabref{tab:widma-parametry}.
 
 \begin{table}[htbp]\centering
@@ -49,6 +49,11 @@ W~widmie występują trzy linie charakterystyczne lekkich pierwiastków
 zliczeń w~kanale \SI{1.49}{\kilo\electronvolt}), a~linie Si~\Ka{} i~Mg~\Ka{} mają
 wysokość odpowiednio ok.~\SI{63}{\percent} i~\SI{39}{\percent} piku Al.
 Szerokość połówkowa pików wynosi ok.~\SI{87}{\electronvolt}.
+\zmP{Trzy słabe piki przy energiach od ok.~\SI{3}{} do \SI{3.5}{\kilo\electronvolt}
+nie są liniami pierwiastków, lecz pikami sumacyjnymi: przy dużej częstości
+zliczeń dwa fotony, np.~dwa fotony Al~\Ka, docierają do detektora niemal
+jednocześnie i~są rejestrowane jako jeden impuls o~sumie ich energii
+(\pref{sec:rejestracja-widm}). Stąd oznaczenia 2\,Al, Al\,+\,Si i~2\,Si.}\kP{P41}{Odpowiedź na pytanie „dlaczego Al\,+\,Al i~Si\,+\,Si?”: to piki sumacyjne (dwa fotony w~jednym impulsie); wyjaśnienie dopisano przed tabelą, w~tabeli zapis 2\,×\,Al\,K$\alpha$.}
 
 \begin{table}[htbp]\centering
   \caption{Linie zidentyfikowane w~widmie z~\rysref{fig:widmo-4kV}}\label{tab:widma-linie}
@@ -57,9 +62,9 @@ Szerokość połówkowa pików wynosi ok.~\SI{87}{\electronvolt}.
     1.26 & Mg~\Ka & 1.254 & domieszka w~próbce Al \\
     1.48 & Al~\Ka & 1.487 & próbka \\
     1.74 & Si~\Ka & 1.740 & struktura krzemowa\,/\,domieszka w~próbce \\
-    2.98 & Al~\Ka{} + Al~\Ka & 2.974 & pik sumacyjny \\
-    3.22 & Al~\Ka{} + Si~\Ka & 3.227 & pik sumacyjny \\
-    3.46 & Si~\Ka{} + Si~\Ka & 3.480 & pik sumacyjny \\\bottomrule
+    2.98 & \zmP{2\,$\times$\,Al~\Ka} & 2.974 & pik sumacyjny \zmP{(dwa fotony Al)} \\
+    3.22 & Al~\Ka{} + Si~\Ka & 3.227 & pik sumacyjny \zmP{(Al i~Si)} \\
+    3.46 & \zmP{2\,$\times$\,Si~\Ka} & 3.480 & pik sumacyjny \zmP{(dwa fotony Si)} \\\bottomrule
   \end{tabular}
 \end{table}
 
@@ -74,8 +79,8 @@ nie można wzbudzić (\pref{subsec:jonizacja}).
 \paragraph{\zm{Piki sumacyjne i~stabilność zliczeń.}}
 \label{sec:widma-stabilnosc}
 
-Piki o~niskim natężeniu przy \SIlist{2.98;3.22;3.46}{\kilo\electronvolt} odpowiadają sumom
-energii par fotonów Al i~Si zarejestrowanych w~jednym impulsie. Ich obecność
+\usP{Piki o~niskim natężeniu przy 2,98, 3,22 i~3,46~keV odpowiadają sumom
+energii par fotonów Al i~Si zarejestrowanych w~jednym impulsie.} \zmP{Obecność pików sumacyjnych}
 wynika z~częstości zliczeń ok.~\SI{475}{kcps}, przy której czas martwy przekracza
 \SI{50}{\percent} (\pref{sec:rejestracja-widm}).
 

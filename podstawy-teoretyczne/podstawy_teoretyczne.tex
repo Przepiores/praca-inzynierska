@@ -44,8 +44,18 @@ sposoby:
         \begin{equation}
           J = A_\mathrm{G}\,T^2 \exp\!\left(-\frac{\varphi}{k_\mathrm{B}T}\right),
         \end{equation}
-        gdzie $A_\mathrm{G}$ jest stałą materiałową (dla idealnego metalu
-        \SI{1.2e6}{\ampere\per\metre\squared\per\kelvin\squared}).
+        \usP{gdzie $A_\mathrm{G}$ jest stałą materiałową (dla idealnego metalu
+        \SI{1.2e6}{\ampere\per\metre\squared\per\kelvin\squared}).}
+        \begin{zmianaP}
+        \begin{gdzie}
+          \sym{$J$}{gęstość prądu termoemisji [\si{\ampere\per\metre\squared}],}
+          \sym{$A_\mathrm{G}$}{stała materiałowa (dla idealnego metalu
+            \SI{1.2e6}{\ampere\per\metre\squared\per\kelvin\squared}),}
+          \sym{$T$}{temperatura katody [\si{\kelvin}],}
+          \sym{$\varphi$}{praca wyjścia [\si{\electronvolt}],}
+          \sym{$k_\mathrm{B}$}{stała Boltzmanna [\si{\electronvolt\per\kelvin}].}
+        \end{gdzie}
+        \end{zmianaP}\kP{P4}{Pod każdym wzorem dodano opis symboli w~postaci „gdzie:” i~listy z~myślnikami (dotyczy wszystkich wzorów w~rozdz.~2 i~wzoru w~p.~4.2).}
         Katody termoemisyjne pracują w~temperaturze ok.
         \SI{2000}{\kelvin} lub wyższej i~pobierają znaczną moc
         grzania;
@@ -70,8 +80,19 @@ W~uproszczonej postaci:
   J = \frac{a F^2}{\varphi}\exp\!\left(-\frac{b\,\varphi^{3/2}}{F}\right),
   \label{eq:fn}
 \end{equation}
-gdzie $a \approx \SI{1.54e-6}{\ampere\electronvolt\per\volt\squared}$,
-$b \approx 6{,}83\cdot10^{9}\ \mathrm{eV^{-3/2}\,V\,m^{-1}}$.
+\usP{gdzie $a \approx \SI{1.54e-6}{\ampere\electronvolt\per\volt\squared}$,
+$b \approx 6{,}83\cdot10^{9}\ \mathrm{eV^{-3/2}\,V\,m^{-1}}$.}
+\begin{zmianaP}
+\begin{gdzie}
+  \sym{$J$}{gęstość prądu emisji polowej [\si{\ampere\per\metre\squared}],}
+  \sym{$F$}{natężenie pola elektrycznego na powierzchni emitera [\si{\volt\per\metre}],}
+  \sym{$\varphi$}{praca wyjścia [\si{\electronvolt}],}
+  \sym{$a$}{pierwsza stała Fowlera--Nordheima,
+    $a \approx \SI{1.54e-6}{\ampere\electronvolt\per\volt\squared}$,}
+  \sym{$b$}{druga stała Fowlera--Nordheima,
+    $b \approx 6{,}83\cdot10^{9}\ \mathrm{eV^{-3/2}\,V\,m^{-1}}$.}
+\end{gdzie}
+\end{zmianaP}
 Do istotnej emisji potrzebne są pola rzędu
 \SIrange{1e9}{1e10}{\volt\per\metre}. Takich pól nie uzyskuje się
 w~płaskim układzie elektrod przy napięciach rzędu kilowoltów, ale
@@ -81,8 +102,17 @@ Wzmocnienie lokalnego pola opisuje współczynnik $\beta$:
 \begin{equation}
   F = \beta\,\frac{U}{d},
 \end{equation}
-gdzie $U$ jest napięciem między emiterem a~elektrodą ekstrakcyjną
-(bramką), a~$d$ odległością między nimi. Dla ostrza o~promieniu
+\usP{gdzie $U$ jest napięciem między emiterem a~elektrodą ekstrakcyjną
+(bramką), a~$d$ odległością między nimi.}
+\begin{zmianaP}
+\begin{gdzie}
+  \sym{$F$}{natężenie pola elektrycznego na wierzchołku emitera [\si{\volt\per\metre}],}
+  \sym{$\beta$}{współczynnik wzmocnienia pola,}
+  \sym{$U$}{napięcie między emiterem a~elektrodą ekstrakcyjną (bramką) [\si{\volt}],}
+  \sym{$d$}{odległość między emiterem a~bramką [\si{\metre}].}
+\end{gdzie}
+\end{zmianaP}
+Dla ostrza o~promieniu
 wierzchołka $r$ i~wysokości $h$ współczynnik $\beta$ jest w~przybliżeniu
 proporcjonalny do $h/r$. Dla nanorurek węglowych $\beta$ osiąga wartości
 rzędu setek do tysięcy.
@@ -193,14 +223,31 @@ się polem magnetycznym lub elektrycznym.
 Na elektron poruszający się w~polu elektrycznym $\vec{E}$ i~magnetycznym
 $\vec{B}$ działa siła Lorentza
 \begin{equation}
-  \vec{F} = -e\left(\vec{E} + \vec{v}\times\vec{B}\right).
+  \vec{F} = -e\left(\vec{E} + \vec{v}\times\vec{B}\right),
 \end{equation}
+\begin{zmianaP}
+\begin{gdzie}
+  \sym{$\vec{F}$}{siła działająca na elektron [\si{\newton}],}
+  \sym{$e$}{ładunek elementarny [\si{\coulomb}],}
+  \sym{$\vec{E}$}{natężenie pola elektrycznego [\si{\volt\per\metre}],}
+  \sym{$\vec{v}$}{prędkość elektronu [\si{\metre\per\second}],}
+  \sym{$\vec{B}$}{indukcja magnetyczna [\si{\tesla}].}
+\end{gdzie}
+\end{zmianaP}
 Składowa prędkości równoległa do linii pola magnetycznego nie zmienia
 się, a~składowa prostopadła $v_\perp$ powoduje ruch po okręgu
 o~promieniu Larmora
 \begin{equation}
-  r_\mathrm{L} = \frac{m_\mathrm{e} v_\perp}{eB}.
+  r_\mathrm{L} = \frac{m_\mathrm{e} v_\perp}{eB},
 \end{equation}
+\begin{zmianaP}
+\begin{gdzie}
+  \sym{$r_\mathrm{L}$}{promień Larmora [\si{\metre}],}
+  \sym{$m_\mathrm{e}$}{masa elektronu [\si{\kilogram}],}
+  \sym{$v_\perp$}{składowa prędkości elektronu prostopadła do linii pola [\si{\metre\per\second}],}
+  \sym{$B$}{indukcja magnetyczna [\si{\tesla}].}
+\end{gdzie}
+\end{zmianaP}
 Wypadkowy ruch to spirala nawinięta na linię pola. Elektrony wylatujące
 z~emitera pod różnymi kątami są więc utrzymywane w~pobliżu linii pola
 przechodzących przez emiter, zamiast rozbiegać się na boki. Przy indukcji
@@ -214,7 +261,14 @@ opisuje wzór Buscha
 \begin{equation}
   \frac{1}{f} = \frac{e}{8 m_\mathrm{e} U}\int B_z^2(z)\,\mathrm{d}z,
 \end{equation}
-z~którego wynika, że ogniskowanie jest tym silniejsze, im większa jest
+\begin{zmianaP}
+\begin{gdzie}
+  \sym{$f$}{ogniskowa soczewki magnetycznej [\si{\metre}],}
+  \sym{$U$}{napięcie przyspieszające elektrony [\si{\volt}],}
+  \sym{$B_z(z)$}{składowa osiowa indukcji magnetycznej [\si{\tesla}],}
+  \sym{$z$}{współrzędna wzdłuż osi soczewki [\si{\metre}].}
+\end{gdzie}
+Ze wzoru wynika\end{zmianaP}\usP{z~którego wynika}, że ogniskowanie jest tym silniejsze, im większa jest
 indukcja i~im mniejsza energia elektronów~\cite{goldstein2018sem}.
 W~mikroskopach elektronowych stosuje się elektromagnesy z~nabiegunnikami.
 W~miniaturowych \zm{źródłach} MEMS stosuje się prosty magnes trwały NdFeB
@@ -225,11 +279,11 @@ ogniskowaniem elektrostatycznym~\cite{urbanski2026phd,grzebyk2017magnetic}.
 
 Wiązkę można też ogniskować polem elektrycznym elektrod o~odpowiednio
 ukształtowanych otworach (soczewki elektrostatyczne, np.~pojedyncza
-soczewka Einzela). W~strukturach MEMS elektrody takie wykonuje się
+soczewka Einzela)\zmP{~\cite{rose2009electronguns}}. W~strukturach MEMS elektrody takie wykonuje się
 z~krzemu, ale ich wymiary i~odległości są ograniczone grubością płytek,
-a~ich ustawienie względem siebie musi być zachowane z~dokładnością rzędu mikrometrów. W~pracy
-\cite{urbanski2026phd} samo ogniskowanie elektrostatyczne okazało się
-niewystarczające, co uzasadnia użycie magnesu.
+a~ich ustawienie względem siebie musi być zachowane z~dokładnością rzędu mikrometrów. \usP{W~pracy [8]}\zmP{W~badaniach miniaturowego źródła promieniowania
+rentgenowskiego MEMS~\cite{urbanski2026phd}} samo ogniskowanie elektrostatyczne okazało się
+niewystarczające, co uzasadnia użycie magnesu.\kP{P12}{Cytowanie przeredagowane: najpierw czego dotyczy, potem [n].}
 \usun{akapit o~obserwacji wiązki na ekranie, przeniesiony do p.~\ref{sec:analiza-zdjec} (U18)}
 
 % =====================================================================
@@ -243,6 +297,12 @@ kinetyczną
 \begin{equation}
   E_0 = eU,
 \end{equation}
+\begin{zmianaP}
+\begin{gdzie}
+  \sym{$E_0$}{energia kinetyczna elektronu [\si{\electronvolt}],}
+  \sym{$U$}{różnica potencjałów przyspieszająca elektron [\si{\volt}],}
+\end{gdzie}
+\end{zmianaP}
 czyli np.~\SI{10}{\kilo\electronvolt} przy \SI{10}{\kilo\volt}. Prędkość
 elektronu wynosi $v=\sqrt{2eU/m_\mathrm{e}}$, co dla \SI{10}{\kilo\volt} daje
 ok.~\SI{5.9e7}{\metre\per\second}.
@@ -263,8 +323,18 @@ Głębokość wnikania elektronów opisuje zasięg Kanayi--Okayamy
 \begin{equation}
   R~[\si{\micro\metre}] = \frac{0{,}0276\,A\,E_0^{1{,}67}}{Z^{0{,}89}\,\rho},
 \end{equation}
-gdzie $A$ -- masa atomowa [\si{\gram\per\mole}], $E_0$ -- energia elektronów [\si{\kilo\electronvolt}],
-$Z$ -- liczba atomowa, $\rho$ -- gęstość [\si{\gram\per\centi\metre\cubed}]. Dla krzemu zasięg
+\usP{gdzie $A$ -- masa atomowa [\si{\gram\per\mole}], $E_0$ -- energia elektronów [\si{\kilo\electronvolt}],
+$Z$ -- liczba atomowa, $\rho$ -- gęstość [\si{\gram\per\centi\metre\cubed}].}
+\begin{zmianaP}
+\begin{gdzie}
+  \sym{$R$}{zasięg elektronów w~materiale [\si{\micro\metre}],}
+  \sym{$A$}{masa atomowa [\si{\gram\per\mole}],}
+  \sym{$E_0$}{energia elektronów [\si{\kilo\electronvolt}],}
+  \sym{$Z$}{liczba atomowa,}
+  \sym{$\rho$}{gęstość materiału [\si{\gram\per\centi\metre\cubed}].}
+\end{gdzie}
+\end{zmianaP}
+Dla krzemu zasięg
 wynosi ok.~\SI{1.5}{\micro\metre} przy \SI{10}{\kilo\electronvolt}
 i~ok.~\SI{0.3}{\micro\metre} przy \SI{4}{\kilo\electronvolt}.
 Analiza EDS dotyczy więc warstwy przypowierzchniowej próbki o~grubości
@@ -279,13 +349,31 @@ Kształt widma opisuje w~przybliżeniu wzór Kramersa
 \begin{equation}
   N(E) \approx k\,i\,Z\,\frac{E_0-E}{E},
 \end{equation}
-gdzie $N(E)$ jest liczbą fotonów o~energii $E$ w~jednostkowym przedziale
-energii, $i$ -- prądem wiązki, $k$ -- stałą. Widmo kończy się na
+\usP{gdzie $N(E)$ jest liczbą fotonów o~energii $E$ w~jednostkowym przedziale
+energii, $i$ -- prądem wiązki, $k$ -- stałą.}
+\begin{zmianaP}
+\begin{gdzie}
+  \sym{$N(E)$}{liczba fotonów o~energii $E$ w~jednostkowym przedziale energii,}
+  \sym{$E$}{energia fotonu [\si{\kilo\electronvolt}],}
+  \sym{$E_0$}{energia elektronów wiązki [\si{\kilo\electronvolt}],}
+  \sym{$i$}{prąd wiązki [\si{\ampere}],}
+  \sym{$Z$}{liczba atomowa materiału próbki,}
+  \sym{$k$}{stała.}
+\end{gdzie}
+\end{zmianaP}
+Widmo kończy się na
 energii równej energii elektronów (granica Duane'a--Hunta):
 \begin{equation}
   E_\mathrm{max} = eU, \qquad
-  \lambda_\mathrm{min}~[\si{\nano\metre}] = \frac{1{,}2398}{U~[\si{\kilo\volt}]}.
+  \lambda_\mathrm{min}~[\si{\nano\metre}] = \frac{1{,}2398}{U~[\si{\kilo\volt}]},
 \end{equation}
+\begin{zmianaP}
+\begin{gdzie}
+  \sym{$E_\mathrm{max}$}{największa energia fotonu promieniowania hamowania [\si{\electronvolt}],}
+  \sym{$\lambda_\mathrm{min}$}{najmniejsza długość fali tego promieniowania [\si{\nano\metre}],}
+  \sym{$U$}{napięcie przyspieszające [\si{\kilo\volt}].}
+\end{gdzie}
+\end{zmianaP}
 W~analizie EDS promieniowanie hamowania stanowi tło, na którym widoczne
 są linie charakterystyczne. Pomiar granicy Duane'a--Hunta w~widmie pozwala
 sprawdzić rzeczywistą energię elektronów docierających do próbki. Kształt widma dla dwóch energii elektronów przedstawiono na
@@ -332,8 +420,15 @@ $E_\mathrm{c}=\SI{1.84}{\kilo\electronvolt}$, a~dla żelaza
 \SI{7.11}{\kilo\electronvolt}. Stosunek energii elektronów do energii
 krytycznej nazywa się współczynnikiem nadnapięcia
 \begin{equation}
-  U_0 = \frac{E_0}{E_\mathrm{c}}.
+  U_0 = \frac{E_0}{E_\mathrm{c}},
 \end{equation}
+\begin{zmianaP}
+\begin{gdzie}
+  \sym{$U_0$}{współczynnik nadnapięcia,}
+  \sym{$E_0$}{energia elektronów wiązki [\si{\kilo\electronvolt}],}
+  \sym{$E_\mathrm{c}$}{energia krytyczna powłoki [\si{\kilo\electronvolt}].}
+\end{gdzie}
+\end{zmianaP}
 Natężenie linii charakterystycznej rośnie w~przybliżeniu jak
 $(U_0-1)^{n}$, gdzie $n\approx1{,}5$--$1{,}7$. W~praktyce do skutecznego
 wzbudzenia linii stosuje się $U_0\approx2$--3. Przy energii
@@ -374,6 +469,12 @@ Dla linii K$\alpha$ w~przybliżeniu
 \begin{equation}
   E_{\mathrm{K}\alpha} \approx \SI{10.2}{\electronvolt}\,(Z-1)^2,
 \end{equation}
+\begin{zmianaP}
+\begin{gdzie}
+  \sym{$E_{\mathrm{K}\alpha}$}{energia linii K$\alpha$ [\si{\electronvolt}],}
+  \sym{$Z$}{liczba atomowa pierwiastka,}
+\end{gdzie}
+\end{zmianaP}
 co np.~dla żelaza ($Z=26$) daje ok.~\SI{6.4}{\kilo\electronvolt},
 zgodnie z~wartością tablicową. Jednoznaczna zależność energii linii od
 $Z$ jest podstawą identyfikacji pierwiastków w~widmie.
@@ -430,8 +531,8 @@ energii fotonu~\cite{urbanski2023detection}. Stosowane typy detektorów:
         ciekłym azotem,
   \item \textbf{SDD} (krzemowy detektor dryfowy) -- elektrony dryfują do
         anody o~średnicy rzędu dziesiątek mikrometrów i~niskiej pojemności, co obniża szumy i~pozwala na
-        częstości zliczeń rzędu setek tysięcy na sekundę. Chłodzony ogniwem Peltiera, obecnie
-        najczęściej stosowany,
+        częstości zliczeń rzędu setek tysięcy na sekundę\zmP{~\cite{gatti1984driftchamber,lechner1996sdd}}. Chłodzony ogniwem Peltiera, obecnie
+        najczęściej stosowany\zmP{~\cite{newbury2006sdd}},
   \item \textbf{CdTe} -- wyższa liczba atomowa, lepsza wydajność dla
         energii powyżej ok.~\SI{20}{\kilo\electronvolt}, gorsza
         rozdzielczość.
@@ -486,7 +587,7 @@ powierzchni próbki i~stabilnego prądu wiązki.
 Technologia MEMS (\angielski{Micro-Electro-Mechanical Systems}) polega
 na wytwarzaniu struktur mechanicznych i~elektrycznych o~wymiarach od
 mikrometrów do milimetrów metodami zaczerpniętymi z~mikroelektroniki:
-fotolitografią, trawieniem i~łączeniem płytek. Wiele struktur wytwarza
+fotolitografią, trawieniem i~łączeniem płytek\zmP{~\cite{senturia2001microsystem,madou2018microfabrication}}. Wiele struktur wytwarza
 się jednocześnie na jednej płytce, co zapewnia powtarzalność i~niski
 koszt. Dla źródła elektronów technologia ta jest korzystna, ponieważ
 odległości między elektrodami wyznacza grubość płytek, co pozwala uzyskać
@@ -514,24 +615,18 @@ Zawiera ono jony sodu Na$^+$, które są niezbędne w~procesie bondingu
 anodowego. Szkło służy też jako izolator
 między elektrodami pracującymi przy różnych potencjałach.
 
-\zm{Podczas trawienia krzem chroni warstwa maskująca, w~której okna
+\usP{Podczas trawienia krzem chroni warstwa maskująca, w~której okna
 o~kształcie wnęk i~otworów otwiera się metodą fotolitografii.}
 \usun{model Deala--Grove’a, zużycie krzemu, maska Si$_3$N$_4$ (U7)}
+\zmP{Wzór maskujący do trawienia wytwarza się w~procesie fotolitografii,
+który wyznacza położenie i~wymiary wnęk i~otworów w~elektrodach.}\kP{P5}{Opis fotolitografii zastąpiono jednym zdaniem wg promotora; usunięto listę etapów procesu.}
 
-Fotolitografia przenosi wzór z~maski na powierzchnię płytki. Proces
-obejmuje:
-\begin{enumerate}
-  \item nałożenie warstwy fotorezystu metodą wirowania,
-  \item wstępne wygrzanie w~celu odparowania rozpuszczalnika,
-  \item naświetlenie promieniowaniem UV przez maskę,
-  \item wywołanie, czyli rozpuszczenie naświetlonych (rezyst pozytywowy)
-        albo nienaświetlonych (rezyst negatywowy) obszarów,
-  \item przeniesienie wzoru do warstwy maskującej,
-  \item usunięcie fotorezystu.
-\end{enumerate}
-
-W~strukturach źródła fotolitografia wyznacza położenie i~wymiary wnęk
-i~otworów w~elektrodach.
+\usP{Fotolitografia przenosi wzór z~maski na powierzchnię płytki. Proces
+obejmuje: nałożenie warstwy fotorezystu metodą wirowania, wstępne
+wygrzanie w~celu odparowania rozpuszczalnika, naświetlenie promieniowaniem
+UV przez maskę, wywołanie, przeniesienie wzoru do warstwy maskującej
+i~usunięcie fotorezystu. W~strukturach źródła fotolitografia wyznacza
+położenie i~wymiary wnęk i~otworów w~elektrodach.}
 
 \label{subsec:koh}
 \zm{Krzem trawi się na mokro, najczęściej w~wodnym roztworze

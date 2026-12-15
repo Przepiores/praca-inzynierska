@@ -57,6 +57,52 @@
 \DeclareRobustCommand{\otwarte}[1]{\ifwersjaSzkic{\color{orange!85!black}\footnotesize\sffamily[DO USTALENIA: #1]}\fi}
 
 % ---------------------------------------------------------------------
+%  Opis symboli pod wzorem (uwaga promotora P4, 08.12):
+%  \begin{gdzie} \sym{$J$}{gęstość prądu [\si{\ampere\per\metre\squared}]} ... \end{gdzie}
+%  Drukuje „gdzie:” i listę „symbol -- opis”. Tekst w następnym wierszu
+%  źródła (bez pustej linii) jest ciągiem dalszym akapitu.
+% ---------------------------------------------------------------------
+\newenvironment{gdzie}{\par\noindent gdzie:%
+  \begin{list}{}{\setlength{\leftmargin}{1.5em}\setlength{\labelwidth}{0pt}%
+    \setlength{\labelsep}{0pt}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}%
+    \setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}}}%
+  {\end{list}}
+\newcommand{\sym}[2]{\item[]#1 -- #2}
+
+% ---------------------------------------------------------------------
+%  Poprawki po uwagach promotora do wersji V2 z 08.12.2026
+%  (main-uwagi.tex definiuje \wersjaUwagi: szersza strona z marginesem
+%  na komentarze, układ tekstu bez zmian). W pozostałych wersjach
+%  \zmP drukuje tekst zwykłym kolorem, a \usP, \kP, \kPpotw nic.
+%   \zmP{tekst}                     — nowy lub zmieniony tekst (niebieski)
+%   \begin{zmianaP}...\end{zmianaP} — to samo dla akapitów
+%   \usP{tekst}                     — usunięty tekst (czerwony, przekreślony)
+%   \kP{nr}{komentarz}              — komentarz na marginesie: której uwagi
+%                                     promotora (P1–P44) dotyczy i co zmieniono
+%   \kPpotw{nr}{komentarz}          — jw., ale fakt do potwierdzenia przez autora
+% ---------------------------------------------------------------------
+\newif\ifwersjaUwagi
+\ifdefined\wersjaUwagi \wersjaUwagitrue \fi
+\definecolor{kolorZmP}{RGB}{0,60,200}
+\definecolor{kolorKomP}{RGB}{225,235,250}
+\definecolor{kolorPotwP}{RGB}{255,222,170}
+\ifwersjaUwagi
+  \DeclareRobustCommand{\zmP}[1]{{\color{kolorZmP}#1}}
+  \newenvironment{zmianaP}{\color{kolorZmP}}{}
+  \DeclareRobustCommand{\usP}[1]{{\color{red!75!black}\strikeThrough{#1}}}
+  \newcommand{\kP}[2]{\todo[color=kolorKomP, bordercolor=kolorZmP!60,
+    linecolor=kolorZmP!60, size=\scriptsize]{\sffamily\textbf{#1:} #2}}
+  \newcommand{\kPpotw}[2]{\todo[color=kolorPotwP, bordercolor=orange!70!black,
+    linecolor=orange!70!black, size=\scriptsize]{\sffamily\textbf{#1 -- DO POTWIERDZENIA:} #2}}
+\else
+  \DeclareRobustCommand{\zmP}[1]{#1}
+  \newenvironment{zmianaP}{}{}
+  \DeclareRobustCommand{\usP}[1]{\ignorespaces}
+  \newcommand{\kP}[2]{\ignorespaces}
+  \newcommand{\kPpotw}[2]{\ignorespaces}
+\fi
+
+% ---------------------------------------------------------------------
 %  Odwołania (słownik, p. 5.5): małą literą, z tyldą
 % ---------------------------------------------------------------------
 \newcommand{\rysref}[1]{rys.~\ref{#1}}

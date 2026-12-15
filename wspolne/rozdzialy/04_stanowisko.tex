@@ -19,16 +19,19 @@ Struktura prototypu jest otwarta, tak jak w~docelowym przyrządzie
 pracującym w~próżni kosmicznej, dlatego wszystkie pomiary prowadzono
 w~komorze próżniowej. Ciśnienie
 w~komorze podczas pomiarów nie przekraczało \SI{1e-5}{\milli\bar}
-(\SI{1e-3}{\pascal}), co zapewnia propagację wiązki bez zderzeń
-z~cząsteczkami gazu (\pref{sec:emisja}).
+(\SI{1e-3}{\pascal})\usP{, co zapewnia propagację wiązki bez zderzeń
+z~cząsteczkami gazu (p.~2.1)}\zmP{. W~takich warunkach średnia droga
+swobodna elektronów jest znacznie większa od wymiarów układu, dlatego
+prawdopodobieństwo ich zderzeń z~cząsteczkami gazu podczas propagacji
+od emitera do targetu jest pomijalnie małe}.\kP{P27}{Zdanie o~próżni w~brzmieniu zaproponowanym przez promotora.}
 \end{zmiana}
 \usun{„Prototyp nie jest hermetyczny” (U33)}
 
 \begin{przeniesione}
 W~badanym układzie emisję wywołuje napięcie ekstrakcyjne $\UB$
-przyłożone między emiter (E) a~bramkę (B) z~otworem. Poniżej napięcia
+przyłożone między emiter (E) a~bramkę (B) z~otworem. \usP{Poniżej napięcia
 progowego prąd emisji jest niemierzalny, a~powyżej progu rośnie
-wykładniczo zgodnie z~\eqref{eq:fn}. Część elektronów trafia w~bramkę,
+wykładniczo zgodnie z~(2.2).}\kP{P28}{Usunięto zdanie o~napięciu progowym (powtórzenie z~p.~2.1).} Część elektronów trafia w~bramkę,
 a~część przechodzi przez otwór i~jest przyspieszana w~stronę targetu (T)
 napięciem przyspieszającym $\UT$, które decyduje o~energii elektronów
 padających na próbkę.
@@ -37,20 +40,18 @@ padających na próbkę.
 
 Schemat obwodu elektrycznego przedstawiono na \rysref{fig:uklad-pomiarowy}, a~prototyp zamocowany w~komorze na \rysref{fig:stanowisko-zdjecie}.
 Uchwyt prototypu zaprojektowano samodzielnie i~wykonano metodą druku 3D.
-Emiter (E) jest wspólnym punktem obu obwodów i~znajduje się na
+\zmP{Emiter jest uziemiony, a~dodatnie napięcia $\UT$ i~$\UB$
+doprowadzają do targetu i~bramki dwa osobne zasilacze.}\kP{P29}{Opis obwodu skrócony do jednego zdania, bo pokazuje go schemat (rys.~4.1). Usunięto też wariant z~ujemnym zasilaczem (\(-U_\mathrm{T}\) na emiterze).}
+\usP{Emiter (E) jest wspólnym punktem obu obwodów i~znajduje się na
 potencjale masy. Zasilacz~1 doprowadza do targetu (T) dodatnie napięcie
 przyspieszające $\UT$, a~zasilacz~2 do bramki (B) dodatnie napięcie
-ekstrakcyjne $\UB$.
-\begin{przeniesione}
-Target musi mieć potencjał dodatni względem emitera, co można uzyskać
+ekstrakcyjne $\UB$. Target musi mieć potencjał dodatni względem emitera, co można uzyskać
 także, uziemiając target i~polaryzując emiter napięciem $-\UT$. Ten
 wariant jest prostszy w~realizacji: próbka, uchwyt i~komora pozostają
 na potencjale masy, więc między próbką a~detektorem nie występuje pole
 odchylające elektrony ani ryzyko przebicia do detektora. Wymaga on
 jednak zasilacza wysokiego napięcia o~ujemnej polaryzacji wyjścia,
-a~obwód bramki musi być wtedy odniesiony do potencjału emitera.
-\end{przeniesione}
-\przen{U17: warianty polaryzacji z~dawnego p.~2.3.2}
+a~obwód bramki musi być wtedy odniesiony do potencjału emitera.}
 
 \begin{figure}[htbp]
   \centering
@@ -63,7 +64,7 @@ a~obwód bramki musi być wtedy odniesiony do potencjału emitera.
   \label{fig:uklad-pomiarowy}
 \end{figure}
 
-\begin{figure}[htbp]
+\begin{figure}[!htb]
   \centering
   \includegraphics[width=0.5\textwidth]{../uklad-pomiarowy/stanowisko_zdjecie.jpg}
   \caption{Wnętrze komory próżniowej: prototyp z~magnesem ogniskującym
@@ -76,8 +77,8 @@ W~każdym obwodzie znajduje się rezystor ograniczający
 $\RT = \RB = \SI{100}{\kilo\ohm}$. Rezystory ograniczają prąd w~razie
 wyładowania między elektrodami, a~jednocześnie służą do pomiaru prądu:
 woltomierz mierzy spadek napięcia na rezystorze, a~prąd oblicza się
-z~prawa Ohma (\SI{1}{\volt} na rezystorze odpowiada
-\SI{10}{\micro\ampere}). Prąd emisji $\Ie$ podawany w~\rozdzref{ch:badania}
+z~prawa Ohma\usP{ (\SI{1}{\volt} na rezystorze odpowiada
+\SI{10}{\micro\ampere})}.\kP{P30}{Usunięto przelicznik 1\,V\,=\,10\,µA.} Prąd emisji $\Ie$ podawany w~\rozdzref{ch:badania}
 jest prądem w~obwodzie targetu, obliczonym z~napięcia na $\RT$.
 Niepewność pomiaru prądu wynika z~klasy woltomierza i~tolerancji
 rezystora, a~niepewność napięć z~dokładności nastaw zasilaczy.
@@ -85,8 +86,8 @@ rezystora, a~niepewność napięć z~dokładności nastaw zasilaczy.
 Charakterystyki emisji mierzono przy stałym napięciu $\UT$
 (\SI{2000}{\volt} w~serii bez magnesu, \SI{2000}{\volt}, \SI{1500}{\volt}
 i~\SI{10}{\kilo\volt} w~seriach z~magnesem), zwiększając $\UB$ co \SI{100}{\volt} w~zakresie
-\SIrange{500}{1700}{\volt}. Z~charakterystyki $\Ie(\UB)$ odczytuje się
-napięcie progowe emisji i~największy prąd. Widma rejestrowano przy
+\SIrange{500}{1700}{\volt}. \usP{Z~charakterystyki $\Ie(\UB)$ odczytuje się
+napięcie progowe emisji i~największy prąd.}\kP{P31}{Usunięto zdanie o~odczycie progu i~prądu z~charakterystyki.} Widma rejestrowano przy
 $\UT = \SI{4}{\kilo\volt}$ ($\UB = \SI{1}{\kilo\volt}$) oraz
 $\UT = \SI{10}{\kilo\volt}$.
 
@@ -115,8 +116,16 @@ nadmiar składowej niebieskiej
   \Delta = \max\bigl(0,\; C_\mathrm{n} - \max(C_\mathrm{c}, C_\mathrm{z})\bigr),
   \label{eq:nadmiar-niebieskiego}
 \end{equation}
-gdzie $C_\mathrm{c}$, $C_\mathrm{z}$, $C_\mathrm{n}$ to składowe
-czerwona, zielona i~niebieska koloru (0--255). Za obszar plamki uznano
+\usP{gdzie $C_\mathrm{c}$, $C_\mathrm{z}$, $C_\mathrm{n}$ to składowe
+czerwona, zielona i~niebieska koloru (0--255).}
+\begin{zmianaP}
+\begin{gdzie}
+  \sym{$\Delta$}{nadmiar składowej niebieskiej piksela,}
+  \sym{$C_\mathrm{c}$, $C_\mathrm{z}$, $C_\mathrm{n}$}{składowe czerwona, zielona
+    i~niebieska koloru piksela (0--255).}
+\end{gdzie}
+\end{zmianaP}\kP{P4}{Opis symboli pod wzorem.}
+Za obszar plamki uznano
 piksele z~$\Delta > 40$. Obliczono jasność świecenia $L = \frac{1}{N}\sum \Delta$
 w~jednostkach umownych (j.u.)
 oraz pole plamki $A$ [\si{\milli\metre\squared}] i~jej średnicę równoważną
