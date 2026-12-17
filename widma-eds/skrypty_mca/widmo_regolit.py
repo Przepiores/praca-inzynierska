@@ -9,7 +9,8 @@ i = L.index('8192'); y = np.array([float(x) for x in L[i+1:i+8193]])
 lt = float([l for l in L if l.startswith('Live Time')][0].split('=')[1].split()[0])
 E = np.arange(8192)*80/8192*1.02156 - 0.0184
 r = y/lt
-plt.rcParams['font.family'] = 'DejaVu Sans'
+plt.rcParams.update({'font.family': ['TeX Gyre Heros', 'DejaVu Sans'], 'mathtext.fontset': 'custom', 'mathtext.rm': 'TeX Gyre Heros',
+                     'mathtext.it': 'TeX Gyre Heros:italic', 'mathtext.bf': 'TeX Gyre Heros:bold', 'pdf.fonttype': 42})
 C, R, GR = '#1f4e9c', '#c0392b', '#888888'
 fig, ax = plt.subplots(figsize=(6.3, 3.4))
 ax.fill_between(E, np.where(r > 0, r, np.nan), 1e-3, color=C, alpha=0.10, lw=0)
