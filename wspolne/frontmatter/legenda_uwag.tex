@@ -1,12 +1,15 @@
 % Legenda wersji z zaznaczonymi poprawkami po uwagach promotora (08.12.2026)
+% main-uwagi.tex: z komentarzami na marginesie; main-zmiany.tex: bez komentarzy
 \chapter*{Poprawki po uwagach promotora do wersji V2 z~08.12.2026}
 \begin{itemize}
   \item \zmP{Tekst niebieski} -- tekst nowy lub zmieniony.
   \item \usP{Tekst czerwony przekreślony} -- tekst usunięty.
+\ifdefined\wersjaZmiany\else
   \item Komentarz na marginesie (niebieskie tło) -- numer uwagi promotora
     (P1--P44, w~kolejności stron wersji V2) i~opis zmiany.
   \item Komentarz na marginesie (pomarańczowe tło) -- fakt przyjęty za
     uwagą promotora, który autor musi jeszcze potwierdzić.
+\fi
 \end{itemize}
 Wersja czysta, z~tymi samymi zmianami bez oznaczeń, jest w~osobnym pliku PDF.
 \clearpage

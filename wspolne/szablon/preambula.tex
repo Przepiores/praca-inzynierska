@@ -231,6 +231,10 @@
   \usepackage[textwidth=62mm, colorinlistoftodos]{todonotes}
   \geometry{paperwidth=280mm, right=95mm, marginparwidth=62mm, marginparsep=5mm}
 \fi
+% Wersja ze zmianami kolorem bez komentarzy (main-zmiany.tex): zwykła strona A4
+\ifdefined\wersjaZmiany
+  \usepackage{lua-ul}
+\fi
 \usepackage[hidelinks, unicode, bookmarksnumbered, pdfusetitle]{hyperref}
 \usepackage{bookmark}
 % tylda i twarda spacja w zakładkach PDF (tytuły z „i~”, „w~”)
