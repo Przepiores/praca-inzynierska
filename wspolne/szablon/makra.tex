@@ -83,6 +83,9 @@
 % ---------------------------------------------------------------------
 \newif\ifwersjaUwagi
 \ifdefined\wersjaUwagi \wersjaUwagitrue \fi
+% main-zmiany.tex (\wersjaZmiany): zmiany kolorem jak w main-uwagi.tex,
+% ale bez komentarzy na marginesie i na zwykłej stronie A4
+\ifdefined\wersjaZmiany \wersjaUwagitrue \fi
 \definecolor{kolorZmP}{RGB}{0,60,200}
 \definecolor{kolorKomP}{RGB}{225,235,250}
 \definecolor{kolorPotwP}{RGB}{255,222,170}
@@ -94,6 +97,12 @@
     linecolor=kolorZmP!60, size=\scriptsize]{\sffamily\textbf{#1:} #2}}
   \newcommand{\kPpotw}[2]{\todo[color=kolorPotwP, bordercolor=orange!70!black,
     linecolor=orange!70!black, size=\scriptsize]{\sffamily\textbf{#1 -- DO POTWIERDZENIA:} #2}}
+  \ifdefined\wersjaZmiany
+    \makeatletter
+    \renewcommand{\kP}[2]{\@bsphack\@esphack}
+    \renewcommand{\kPpotw}[2]{\@bsphack\@esphack}
+    \makeatother
+  \fi
 \else
   \DeclareRobustCommand{\zmP}[1]{#1}
   \newenvironment{zmianaP}{}{}
