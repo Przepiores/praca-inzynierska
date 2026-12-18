@@ -136,8 +136,14 @@
   \fi
 \else
   \makeatletter\newcommand{\kR}[2]{\@bsphack\@esphack}\makeatother
+  \ifdefined\wersjaKolorR
+  % main-v33-promotor.tex: nowy tekst kolorem, usunięty niewidoczny
+  \DeclareRobustCommand{\zmR}[1]{{\color{kolorZmP}#1}}
+  \newenvironment{zmianaR}{\color{kolorZmP}}{}
+  \else
   \DeclareRobustCommand{\zmR}[1]{#1}
   \newenvironment{zmianaR}{}{}
+  \fi
   \makeatletter
   \DeclareRobustCommand{\usR}[1]{\@bsphack\@esphack}
   \makeatother
