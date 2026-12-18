@@ -59,7 +59,7 @@ a~obwód bramki musi być wtedy odniesiony do potencjału emitera.}
   \caption{Schemat układu do pomiaru emisji polowej w~prototypie analizatora EDS:
     E -- emiter, B -- bramka (elektroda ekstrakcyjna), T -- target;
     $\UT$ -- zasilacz obwodu targetu, $\UB$ -- zasilacz bramki;
-    $\RT$, $\RB$ -- rezystory ograniczające, \zmR{$\RE$ -- rezystor pomiarowy prądu emisji, }V -- woltomierze
+    $\RT$\usR{, $\RB$} -- \usR{rezystory ograniczające}\zmR{rezystor ograniczający, $\RE$ -- rezystor pomiarowy prądu emisji}, V -- woltomierze
 }
   \label{fig:uklad-pomiarowy}
 \end{figure}
@@ -73,8 +73,9 @@ a~obwód bramki musi być wtedy odniesiony do potencjału emitera.}
   \label{fig:stanowisko-zdjecie}
 \end{figure}
 
-W~każdym obwodzie znajduje się rezystor ograniczający
-$\RT = \RB = \SI{100}{\kilo\ohm}$. Rezystory ograniczają prąd w~razie
+\usR{W~każdym obwodzie znajduje się rezystor ograniczający
+$\RT = \RB = \SI{100}{\kilo\ohm}$. Rezystory ograniczają}\zmR{W~obwodzie targetu znajduje się rezystor ograniczający
+$\RT = \SI{100}{\kilo\ohm}$, który ogranicza} prąd w~razie
 wyładowania między elektrodami, a~\usR{jednocześnie służą do pomiaru prądu}\zmR{prąd mierzy się na rezystorze $\RE$}:
 woltomierz mierzy spadek napięcia na rezystorze, a~prąd oblicza się
 z~prawa Ohma\usP{ (\SI{1}{\volt} na rezystorze odpowiada

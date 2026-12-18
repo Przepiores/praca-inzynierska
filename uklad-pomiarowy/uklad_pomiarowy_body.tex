@@ -42,8 +42,8 @@
   \draw[-latex, densely dotted] (8,2.35) -- (8,4.85);
   \node[font=\scriptsize, rotate=90] at (7.75,4.1) {$e^-$};
 
-  % --- Zasilacz 2 (bramka) z rezystorem ograniczającym R_B ---
-  \draw (9.0,3.3) -- (10.6,3.3) to[R, l_={$R_\mathrm{B}=\SI{100}{\kilo\ohm}$}] (10.6,6) -- (12,6);
+  % --- Zasilacz 2 (bramka) ---
+  \draw (9.0,3.3) -- (10.6,3.3) -- (10.6,6) -- (12,6);
   \draw (12,0) to[battery1, invert, l_={$U_\mathrm{B}$}] (12,6);
   \node[right, align=left, font=\small] at (12.9,3) {zasilacz 2\\(bramka)};
   \node[right] at (12.25,5.4) {$+$};
