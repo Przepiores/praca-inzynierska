@@ -27,30 +27,6 @@ korekty użyto pięciu linii o~pewnej identyfikacji (Al~\Ka, Pb~M$\alpha$, Cr~\K
 Fe~\Ka, Cu~\Ka). Po korekcie położenia wszystkich linii różnią się od wartości
 tabelarycznych~\cite{goldstein2018sem} najwyżej o~\SI{12}{\electronvolt}.
 
-\rysunek[0.95\linewidth]{widma-eds/widma_materialy.pdf}{Widma EDS próbek A, B i~C
-  (skala logarytmiczna, zliczenia na sekundę czasu życia);
-  szare pole -- zakres energii poza czułością toru pomiarowego, linia przerywana --
-  położenie linii O~\Ka{}}{fig:widma-probki}
-
-\begin{table}[htbp]\centering\small
-  \caption{Linie zidentyfikowane w~widmach próbek A--D}\label{tab:widma-probki}
-  \begin{tabular}{@{}llll@{}}\toprule
-    Próbka & Pierwiastek & Linie i~energie po korekcji [\si{\kilo\electronvolt}] & Pochodzenie \\\midrule
-    A & Cu       & L$\alpha$ 0,92; \Ka{} 8,04; \Kb{} 8,90 & materiał próbki \\
-      & Te       & L$\alpha$ 3,76; L$\beta_1$ 4,04; L$\beta_2$ 4,30; L$\gamma_1$ 4,57 & dodatek stopowy \\
-      & P        & \Ka{} 2,01 & dodatek stopowy \\
-      & S, Cl, K & \Ka{} 2,30; 2,62; 3,32 & zanieczyszczenia \\
-      & Si, Al   & \Ka{} 1,73; 1,48 & zanieczyszczenia \\\midrule
-    B & Pb       & M$\zeta$ 1,83; M$\alpha$ 2,35; M$\gamma$ 2,65 & materiał próbki \\\midrule
-    C & Au       & M$\zeta$ 1,66; M$\alpha\beta$ 2,13; M$\gamma$ 2,41 & materiał próbki \\
-      & Cr       & \Ka{} 5,42; \Kb{} 5,95 & materiał próbki \\
-      & Cu       & L$\alpha$ 0,93; \Ka{} 8,04 & materiał próbki \\\midrule
-    D & Al       & \Ka{} 1,48 & osnowa stopu \\
-      & Mn, Fe   & \Ka{} 5,91; 6,40 & dodatki stopowe \\
-      & --       & pik sumacyjny 2,98 & artefakt detekcji \\\bottomrule
-  \end{tabular}
-\end{table}
-
 Widma przedstawiono na \rysref{fig:widma-probki}, a~zidentyfikowane linie
 zestawiono w~\tabref{tab:widma-probki}. W~próbce~A dominuje linia Cu~L$\alpha$.
 Linie Cu~K mają niskie natężenie, ponieważ przy $\Ezero\approx\SI{10}{\kilo\electronvolt}$
@@ -69,7 +45,35 @@ warstwie złota na podłożu miedzianym z~chromem jako warstwą pośrednią.
 Częstość zliczeń w~zakresie linii Au~M$\alpha$ w~dziesięciu kolejnych seriach
 malała niemal monotonicznie, łącznie o~ok.~\SI{6}{\percent}. Widmo próbki~D jest podobne do \rysref{fig:widmo-4kV},
 lecz nie zawiera linii Mg i~Si, a~zawiera linie Mn i~Fe o~niskim natężeniu, więc jest to
-inny stop aluminium.
+inny stop aluminium.\par\vfill
+
+\begin{figure}[H]\centering
+{\small
+  \captionof{table}{Linie zidentyfikowane w~widmach próbek A--D}\label{tab:widma-probki}
+  \begin{tabular}{@{}llll@{}}\toprule
+    Próbka & Pierwiastek & Linie i~energie po korekcji [\si{\kilo\electronvolt}] & Pochodzenie \\\midrule
+    A & Cu       & L$\alpha$ 0,92; \Ka{} 8,04; \Kb{} 8,90 & materiał próbki \\
+      & Te       & L$\alpha$ 3,76; L$\beta_1$ 4,04; L$\beta_2$ 4,30; L$\gamma_1$ 4,57 & dodatek stopowy \\
+      & P        & \Ka{} 2,01 & dodatek stopowy \\
+      & S, Cl, K & \Ka{} 2,30; 2,62; 3,32 & zanieczyszczenia \\
+      & Si, Al   & \Ka{} 1,73; 1,48 & zanieczyszczenia \\\midrule
+    B & Pb       & M$\zeta$ 1,83; M$\alpha$ 2,35; M$\gamma$ 2,65 & materiał próbki \\\midrule
+    C & Au       & M$\zeta$ 1,66; M$\alpha\beta$ 2,13; M$\gamma$ 2,41 & materiał próbki \\
+      & Cr       & \Ka{} 5,42; \Kb{} 5,95 & materiał próbki \\
+      & Cu       & L$\alpha$ 0,93; \Ka{} 8,04 & materiał próbki \\\midrule
+    D & Al       & \Ka{} 1,48 & osnowa stopu \\
+      & Mn, Fe   & \Ka{} 5,91; 6,40 & dodatki stopowe \\
+      & --       & pik sumacyjny 2,98 & artefakt detekcji \\\bottomrule
+  \end{tabular}
+}
+\vspace{1.2em}
+
+  \includegraphics[width=0.85\linewidth]{widma-eds/widma_materialy.pdf}
+  \caption{Widma EDS próbek A, B i~C
+  (skala logarytmiczna, zliczenia na sekundę czasu życia);
+  szare pole -- zakres energii poza czułością toru pomiarowego, linia przerywana --
+  położenie linii O~\Ka{}}\label{fig:widma-probki}
+\end{figure}
 
 \begin{zmianaP}
 \paragraph{Widmo symulantu regolitu księżycowego.}
