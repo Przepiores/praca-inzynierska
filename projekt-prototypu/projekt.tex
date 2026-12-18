@@ -133,6 +133,7 @@ na próbkę (lub warstwę luminoforu) na targecie.
 Sposób zasilania elektrod opisano w~\rozdzref{ch:stanowisko}.
 
 % ---------------------------------------------------------------------
+\FloatBarrier % rys. 3.1 przed p. 3.2 (komentarz promotora do v3.1)
 \section{Dobór materiałów i~grubości elementów}
 \label{sec:materialy}
 
@@ -166,11 +167,11 @@ Przyjęto, że \qtyproduct[product-units=single]{12 x 12}{\milli\metre} nie obej
 \SI{3}{\milli\metre}. Rys.~3.2 i~tab.~3.1 poprawiono tak samo.}
 Wymiary \zmP{katody} i~bramki przedstawiono na \rysref{fig:bramka-wymiary}.
 
-\begin{figure}[htbp]
+\begin{figure}[H]
   \centering
-  \input{../projekt-prototypu/figures/rys_wymiary_elektrod}
+  \scalebox{0.85}{\input{../projekt-prototypu/figures/rys_wymiary_elektrod}}
   \caption{Rysunek wykonawczy elektrod krzemowych (rzut z~góry i~przekrój,
-    skala 3:1, wymiary w~milimetrach): a)~\zmP{katoda} (E) z~wnęką, na której
+    \usR{skala 3:1, }wymiary w~milimetrach): a)~\zmP{katoda} (E) z~wnęką, na której
     dnie formowane jest ostrze CNT, b)~bramka (B) z~otworem na wiązkę;
     ściany wnęki i~otworu są nachylone pod kątem \ang{54.7} do powierzchni
     płytki, co wynika z~anizotropowego trawienia krzemu (100) w~KOH}
@@ -190,8 +191,8 @@ stoi na dnie wnęki o~głębokości
 wierzchołek wystaje ponad górną powierzchnię emitera, w~głąb szczeliny
 emiter--bramka. Odległość wierzchołek--bramka jest przez to mniejsza
 od~$d$, a~pole elektryczne skupia się na wierzchołku ostrza.}
-\zmP{Ostrze z~nanorurek ma wysokość ok.~\SI{1.4}{\milli\metre}
-(\rysref{fig:wieza-cnt}).}\kP{P11}{Usunięto zawiłe wyliczenie położenia wierzchołka i~odwołania do p.~3.5 i~2.1; zostaje wysokość ostrza.}
+\usR{\zmP{Ostrze z~nanorurek ma wysokość ok.~\SI{1.4}{\milli\metre}
+(\rysref{fig:wieza-cnt}).}}\kP{P11}{Usunięto zawiłe wyliczenie położenia wierzchołka i~odwołania do p.~3.5 i~2.1; zostaje wysokość ostrza.}
 
 Drugim zadaniem szkła jest izolacja emitera od bramki. W~próżni
 ograniczeniem jest przede wszystkim przeskok wzdłuż powierzchni szkła
@@ -241,7 +242,7 @@ anodowym, którym następnie połączono emiter, szkło i~bramkę
 
 \begin{figure}[!htb]
   \centering
-  \begin{tikzpicture}[font=\small, >={Stealth[length=2.2mm]},
+  \scalebox{0.85}{\begin{tikzpicture}[font=\small, >={Stealth[length=2.2mm]},
       krok/.style={draw=#1!50!black, fill=#1!8, rounded corners=3pt, line width=0.6pt,
                    align=center, text width=46mm, minimum height=8mm, inner xsep=5pt, inner ysep=2pt, font=\footnotesize,
                    execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
@@ -274,13 +275,13 @@ anodowym, którym następnie połączono emiter, szkło i~bramkę
       \draw[strz] (\a) -- (\b);
     \draw[strz] (s6.south) -- (s6.south |- b.north);
     \draw[strz] (g4.south) -- (g4.south |- b.north);
-  \end{tikzpicture}
+  \end{tikzpicture}}
   \caption{Schemat blokowy wytwarzania struktury prototypu}
   \label{fig:proces}
 \end{figure}
 \kP{P17--P19}{Rys.~3.3 uproszczony: przygotowanie maski, fotolitografia, trawienie w~KOH; usunięto „wnęka w~E, otwór w~B” i~„E--szkło--B w~atmosferze”.}
 
-\section{Wykonanie elementów szklanych}
+\paragraph{\zmR{Elementy szklane.}}
 \label{sec:szklo}
 
 Dystansowniki wykonano z~płytki szkła borokrzemowego o~grubości
@@ -290,13 +291,17 @@ Maską była folia ochronna naklejona na szkło. Następnie płytkę pocięto
 piłą na pojedyncze elementy, \zm{które oczyszczono przed bondingiem.}
 \usun{uzasadnienia kolejności i~czyszczenia (U36)}
 
-\rysunek[0.75\linewidth]{projekt-prototypu/figures/szklo_otwory_HF.jpg}{Płytka
-  szkła borokrzemowego z~dwoma rzędami otworów
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.55\linewidth]{projekt-prototypu/figures/szklo_otwory_HF.jpg}
+  \caption{Płytka szkła borokrzemowego z~dwoma rzędami otworów
   $\varnothing\,\SI{6}{\milli\metre}$ wytrawionych w~HF, przed cięciem
   na dystansowniki; na powierzchni widoczna folia ochronna pełniąca rolę
-  maski}{fig:szklo-otwory}
+  maski}
+  \label{fig:szklo-otwory}
+\end{figure}
 
-\section{Formowanie emitera CNT}
+\paragraph{\zmR{Formowanie ostrza CNT.}}
 \label{sec:nanoszenie-cnt}
 
 \zm{Ostrze \usP{(wieżę)} z~nanorurek węglowych formowano na dnie wnęki
@@ -310,17 +315,18 @@ pomocniczy, który przykładano do emitera nagrzanego na płycie grzejnej
 do \SI{240}{\celsius}. Element pomocniczy odciągano następnie szybkim
 ruchem od powierzchni emitera. Zawiesina rozciągała się między oboma
 elementami i~zasychała w~kontakcie z~gorącym podłożem, tworząc \usP{wieżę
-nanorurek wydłużoną}\zmP{ostrze z~nanorurek wydłużone} w~kierunku \usP{przyszłej} bramki. Wysokość \usP{wieży}\zmP{ostrza},
+nanorurek wydłużoną}\zmP{ostrze z~nanorurek wydłużone} w~kierunku \usP{przyszłej} bramki. \usR{Wysokość \usP{wieży}\zmP{ostrza},
 wyznaczona z~obrazu SEM, wynosiła ok.~\SI{1.4}{\milli\metre}
-\zm{(\rysref{fig:wieza-cnt})}.
+\zm{(\rysref{fig:wieza-cnt})}.}\zmR{Obraz SEM uformowanego ostrza
+przedstawiono na \rysref{fig:wieza-cnt}.}
 \usun{zdanie o~polu na wierzchołku (U37)}
-\begin{figure}[htbp]
+\begin{figure}[H]
   \centering
-  \begin{subfigure}[t]{0.49\textwidth}\centering
+  \begin{subfigure}[t]{0.36\textwidth}\centering
     \includegraphics[width=\linewidth]{projekt-prototypu/figures/sem_wieza_cnt_a.jpg}
     \caption{}
-  \end{subfigure}\hfill
-  \begin{subfigure}[t]{0.49\textwidth}\centering
+  \end{subfigure}\hspace{0.06\textwidth}%
+  \begin{subfigure}[t]{0.36\textwidth}\centering
     \includegraphics[width=\linewidth]{projekt-prototypu/figures/sem_wieza_cnt_b.jpg}
     \caption{}
   \end{subfigure}
@@ -329,7 +335,7 @@ wyznaczona z~obrazu SEM, wynosiła ok.~\SI{1.4}{\milli\metre}
   \label{fig:wieza-cnt}
 \end{figure}
 
-\section{Bonding anodowy i~montaż prototypu}
+\paragraph{\zmR{Bonding anodowy i~montaż.}}
 \label{sec:bonding-montaz}
 
 \zm{\zmP{Katodę}, szkło i~bramkę połączono bondingiem anodowym w~atmosferze

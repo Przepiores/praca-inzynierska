@@ -115,6 +115,28 @@
 \fi
 
 % ---------------------------------------------------------------------
+%  Poprawki po komentarzach promotora do wersji v3.1 (18.12.2026).
+%  main-zmiany-v31.tex definiuje \wersjaZmianyR: wtedy kolorem widać tylko
+%  zmiany z tej rundy (\zmR, zmianaR, \usR), a znaczniki z poprzedniej
+%  rundy (\zmP, \usP, \kP) działają jak w wersji czystej.
+%   \zmR{tekst} / \begin{zmianaR}...\end{zmianaR} — nowy tekst (niebieski)
+%   \usR{tekst} — usunięty tekst (czerwony, przekreślony)
+% ---------------------------------------------------------------------
+\newif\ifwersjaZmianyR
+\ifdefined\wersjaZmianyR \wersjaZmianyRtrue \fi
+\ifwersjaZmianyR
+  \DeclareRobustCommand{\zmR}[1]{{\color{kolorZmP}#1}}
+  \newenvironment{zmianaR}{\color{kolorZmP}}{}
+  \DeclareRobustCommand{\usR}[1]{{\color{red!75!black}\strikeThrough{#1}}}
+\else
+  \DeclareRobustCommand{\zmR}[1]{#1}
+  \newenvironment{zmianaR}{}{}
+  \makeatletter
+  \DeclareRobustCommand{\usR}[1]{\@bsphack\@esphack}
+  \makeatother
+\fi
+
+% ---------------------------------------------------------------------
 %  Odwołania (słownik, p. 5.5): małą literą, z tyldą
 % ---------------------------------------------------------------------
 \newcommand{\rysref}[1]{rys.~\ref{#1}}
