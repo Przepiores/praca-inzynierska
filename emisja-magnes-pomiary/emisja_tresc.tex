@@ -30,12 +30,12 @@ $\Ie$ oraz zdjęcie ekranu luminescencyjnego (\rozdzref{ch:stanowisko}):
         do \SI{1100}{V}}; przed tą sesją źródło odgazowano
         przez wygrzanie w~temperaturze ok.~\SI{200}{\celsius},
   \item \textbf{sesja z~magnesem} -- $\UT=\SI{1500}{V}$,
-        $\UB$ od \SI{500}{V} do \SI{1700}{V}\usP{, prąd od \SI{14}{\micro A}
+        $\UB$ od \SI{500}{V} do \usR{\SI{1700}{V}}\zmR{\SI{1200}{V}}\usP{, prąd od \SI{14}{\micro A}
         do \SI{200}{\micro A}, zdjęcia dla $\UB$ od \SI{500}{V}
         do \SI{1600}{V}}; źródło nie było przed tą sesją
         ponownie odgazowane,
   \item \textbf{\zmP{sesja} z~magnesem przy $\UT=\SI{10}{kV}$} --
-        $\UB$ od \SI{600}{V} do \SI{1400}{V}, \usP{prąd od \SI{4}{\micro A}
+        $\UB$ od \SI{600}{V} do \usR{\SI{1400}{V}}\zmR{\SI{1200}{V}}, \usP{prąd od \SI{4}{\micro A}
         do \SI{127}{\micro A}, }bez zdjęć ekranu.
 \end{itemize}
 \kP{P34, P38}{Ograniczono liczby w~opisie sesji; każda sesja nazywana jednolicie: z~magnesem/bez magnesu i~napięcie $U_\mathrm{T}$, a~na osiach i~w~tekście $U_\mathrm{B}$ to zawsze napięcie bramki.}
@@ -56,8 +56,10 @@ przy 1200~V, po czym nasyca się na poziomie
 190--200~µA.}
 \begin{zmianaP}
 We wszystkich sesjach prąd emisji pojawia się powyżej napięcia progowego
-ok.~\SIrange{700}{800}{V}, rośnie z~napięciem $\UB$, a~przy najwyższych
-napięciach przestaje rosnąć. Przy tym samym napięciu bramki \usR{prąd
+ok.~\SIrange{700}{800}{V}, rośnie z~napięciem $\UB$\usR{, a~przy najwyższych
+napięciach przestaje rosnąć}. \zmR{W~sesjach z~magnesem pomiarów przy
+$\UB$ powyżej \SI{1200}{V} nie wykonywano, ponieważ załączało się
+ograniczenie prądowe zasilacza.}\kR{13}{Krzywe z~magnesem obcięte przy 1200~V; dalszych pomiarów nie wykonywano ze względu na ograniczenie prądowe zasilacza (także rys.~5.2, 5.5, 5.6, tab.~5.1).} Przy tym samym napięciu bramki \usR{prąd
 w~obwodzie targetu}\zmR{prąd emisji} był\kR{7}{„Mierzyliśmy prąd emisji, nie na targecie” – poprawiono tu i~w~p.~4.1 (pomiar na $R_\mathrm{E}$ między emiterem a~masą, rys.~4.1).} w~sesji z~magnesem kilkanaście razy większy niż bez
 magnesu, mimo niższego napięcia $\UT$. \usR{Pole magnetyczne prowadzi elektrony
 wzdłuż linii pola przez otwór bramki (\pref{sec:wiazka}), więc do targetu
@@ -94,8 +96,8 @@ $\UT=\SI{10}{kV}$ prąd nasyca się jednak na niższym poziomie niż przy
 nasyca się na poziomie 125--127~µA i~nieznacznie
 maleje.} \usR{Nasycenie może wynikać z~ograniczenia emisji przez stan
 powierzchni CNT lub ładunek przestrzenny (\pref{sec:emisja}).}\zmR{Przy
-$\UT=\SI{10}{kV}$ prąd przestaje rosnąć na niższym poziomie niż przy
-\SI{1.5}{kV}. Część prądu płynie prawdopodobnie inną drogą niż przez
+$\UT=\SI{10}{kV}$ prąd przy \SIrange{1100}{1200}{V} przestaje rosnąć
+i~jest niższy niż przy \SI{1.5}{kV}. Część prądu płynie prawdopodobnie inną drogą niż przez
 wiązkę, np.~po zanieczyszczonej powierzchni szkła między elektrodami,
 dlatego charakterystyki różnią się poziomem prądu. Przepływ ten można
 ograniczyć, zwiększając odstęp między katodą a~bramką, np.~przez grubszy
@@ -112,7 +114,7 @@ rowki.}\kR{10}{Zamiast „nasycenia” – prąd przestaje rosnąć; dodano dysk
     \begin{semilogyaxis}[
       width=0.85\textwidth, height=7cm,
       xlabel={napięcie $\UB$ [V]}, ylabel={prąd emisji $\Ie$ [µA]},
-      xmin=450, xmax=1750, ymin=1, ymax=1000, xtick distance=200,
+      xmin=450, xmax=1550, ymin=1, ymax=1000, xtick distance=200,
       grid=major, grid style={gray!25},
       legend pos=north west, legend cell align=left,
       legend style={font=\footnotesize, inner sep=1pt},
@@ -121,9 +123,9 @@ rowki.}\kR{10}{Zamiast „nasycenia” – prąd przestaje rosnąć; dodano dysk
     ]
       \addplot[red!60!black, mark=triangle*] table[x=U,y=I_uA,col sep=comma]{\datadir/iv_bez.csv};
       \addlegendentry{\sesjaB\ ($\UT=\SI{2000}{V}$)}
-      \addplot[blue!70!black, mark=*] table[x=U,y=I_uA,col sep=comma]{\datadir/iv_mag.csv};
+      \addplot[blue!70!black, mark=*, restrict x to domain=0:1200] table[x=U,y=I_uA,col sep=comma]{\datadir/iv_mag.csv};
       \addlegendentry{\sesjaM\ ($\UT=\SI{1500}{V}$)}
-      \addplot[black, mark=diamond*, mark size=2.6pt] table[x=U,y=I_uA,col sep=comma]{\datadir/iv_10kV.csv};
+      \addplot[black, mark=diamond*, mark size=2.6pt, restrict x to domain=0:1200] table[x=U,y=I_uA,col sep=comma]{\datadir/iv_10kV.csv};
       \addlegendentry{\sesjaM\ ($\UT=\SI{10}{kV}$)}
     \end{semilogyaxis}
   \end{tikzpicture}
@@ -146,11 +148,7 @@ Jasność świecenia ekranu $L$ wyznaczono ze zdjęć metodą opisaną
 w~\pref{sec:analiza-zdjec}. Jej zależność od napięcia przedstawiono
 na rys.~\ref{fig:emisja-I}\usP{, a~prąd emisji w~tab.~5.1}. W~\zmP{obu sesjach}\usP{sesji bez magnesu} jasność ekranu
 rośnie razem z~prądem\usP{ ($r_\mathrm{P}=0{,}99$ dla 800--1100~V).
-W~sesji z~magnesem $r_\mathrm{P}=0{,}95$ dla 800--1200~V}\zmP{ (współczynnik korelacji $r_\mathrm{P}=0{,}95$--$0{,}99$)}, a~\zmP{w~sesji z~magnesem} powyżej
-\SI{1200}{V} zarówno prąd, jak i~jasność przestają rosnąć\usR{ -- nasycenie
-prądu jest więc rzeczywiste, a~nie wynika tylko z~prześwietlenia
-kamery}\zmR{, co potwierdza, że jasność ekranu odzwierciedla zmiany prądu
-wiązki}. W~sesji z~magnesem plamka o~niskiej jasności jest widoczna już
+W~sesji z~magnesem $r_\mathrm{P}=0{,}95$ dla 800--1200~V}\zmP{ (współczynnik korelacji $r_\mathrm{P}=0{,}95$--$0{,}99$)}\usR{, a~w~sesji z~magnesem powyżej \SI{1200}{V} zarówno prąd, jak i~jasność przestają rosnąć}. W~sesji z~magnesem plamka o~niskiej jasności jest widoczna już
 przy \SI{700}{V}\usP{, gdy mierzony prąd nie odbiega jeszcze od
 poziomu upływu} -- magnes skupia \usP{prąd emisji}\zmP{wiązkę elektronów} na obszarze ekranu o~polu
 ok.~\SI{0.4}{\milli\metre\squared} (średnica równoważna ok.~\SI{0.7}{\milli\metre}), przez co staje się \usP{on}\zmP{ona} widoczna wcześniej niż bez
@@ -163,12 +161,12 @@ z~odczytem prądu wynosi $r_\mathrm{P}=0{,}98$}\zmP{jasność ekranu również r
     \begin{axis}[
       width=\linewidth, height=5.5cm, legend style={font=\footnotesize},
       xlabel={napięcie $\UB$ [V]}, ylabel={jasność $L$ [j.u.]},
-      xmin=450, xmax=1650, ymin=0, ymax=3.5, xtick distance=200,
+      xmin=450, xmax=1250, ymin=0, ymax=3.5, xtick distance=200,
       grid=major, grid style={gray!25},
       legend pos=north west, legend cell align=left,
       every axis plot/.append style={thick, mark size=2pt},
     ]
-      \addplot[blue!70!black, mark=*] table[x=U,y=I,col sep=comma]{\datadir/mg.csv};
+      \addplot[blue!70!black, mark=*, restrict x to domain=0:1200] table[x=U,y=I,col sep=comma]{\datadir/mg.csv};
       \addlegendentry{jasność, \sesjaM}
       \addplot[red!60!black, mark=triangle*] table[x=U,y=I,col sep=comma]{\datadir/s1.csv};
       \addlegendentry{jasność, \sesjaB}
@@ -212,7 +210,7 @@ ostre krawędzie, odtwarza kształt otworu, a~przy \SI{1100}{V} jej pole,
 ok.~\SI{5}{\milli\metre\squared}, odpowiada w~granicach niepewności skali
 polu otworu (\SI{4}{\milli\metre\squared}). Wiązka jest więc szersza niż
 otwór i~równomiernie go oświetla. Z~magnesem świeci zwarty, wydłużony
-rdzeń zajmujący tylko część okna, o~polu ok.~\SIrange{0.7}{1.7}{\milli\metre\squared},
+rdzeń zajmujący tylko część okna, o~polu ok.~\usR{\SIrange{0.7}{1.7}{\milli\metre\squared}}\zmR{\SIrange{0.7}{1.5}{\milli\metre\squared}},
 otoczony rozległą poświatą ze smugami, która łącznie z~rdzeniem obejmuje
 obszar większy niż okno.
 \end{zmianaP}
@@ -251,8 +249,8 @@ gazu resztkowego w~nieodgazowanym źródle.\kP{P37}{Wpływ magnesu opisany wielk
     Napięcie $\UT$ & \SI{2000}{V} & \SI{1500}{V} & \SI{2000}{V} \\
     Pierwsza widoczna plamka \zmP{przy $\UB$} & \SI{800}{V} & \SI{700}{V} & \SI{700}{V} \\
     \zmP{Kształt plamki} & \zmP{całe okno} & \zmP{rdzeń i~poświata} & \zmP{rdzeń i~poświata} \\
-    \zmP{Pole rdzenia plamki [\si{\milli\metre\squared}]} & \zmP{ok.~5 (okno)} & \zmP{0,7--1,7} & \zmP{ok.~0,5--1,8} \\
-    Maks. pole plamki z~poświatą [\si{\milli\metre\squared}] & 4,9 & 12,8 & 7,0 \\
+    \zmP{Pole rdzenia plamki [\si{\milli\metre\squared}]} & \zmP{ok.~5 (okno)} & \zmP{\usR{0,7--1,7}\zmR{0,7--1,5}} & \zmP{ok.~0,5--1,8} \\
+    Maks. pole plamki z~poświatą [\si{\milli\metre\squared}] & 4,9 & \usR{12,8}\zmR{11,3} & 7,0 \\
     \bottomrule
   \end{tabular}
 \end{table}
@@ -286,18 +284,16 @@ gazu resztkowego w~nieodgazowanym źródle.\kP{P37}{Wpływ magnesu opisany wielk
   \begin{subfigure}[t]{0.28\textwidth}\centering
     \includegraphics[width=\linewidth]{\figdir/mg_02.jpg}\caption{\SI{700}{V}}\end{subfigure}\hspace{1.5em}
   \begin{subfigure}[t]{0.28\textwidth}\centering
-    \includegraphics[width=\linewidth]{\figdir/mg_09.jpg}\caption{\SI{1400}{V}}\end{subfigure}\hspace{1.5em}
-  \begin{subfigure}[t]{0.28\textwidth}\centering
-    \includegraphics[width=\linewidth]{\figdir/mg_11.jpg}\caption{\SI{1600}{V}}\end{subfigure}
-  \caption[Sesja \sesjaM: plamka przy progu emisji i~przy najwyższych napięciach]{Sesja \sesjaM: plamka widoczna \usP{przy prądzie na poziomie upływu}\zmP{przy progu emisji}
-    (\SI{700}{V}) oraz \usR{w~zakresie nasycenia prądu}\zmR{w~zakresie, w~którym prąd przestaje rosnąć} (\SIrange{1400}{1600}{V})}
+    \includegraphics[width=\linewidth]{\figdir/mg_07.jpg}\caption{\SI{1200}{V}}\end{subfigure}
+  \caption[Sesja \sesjaM: plamka przy progu emisji i~przy najwyższym napięciu]{Sesja \sesjaM: plamka widoczna \usP{przy prądzie na poziomie upływu}\zmP{przy progu emisji}
+    (\SI{700}{V}) oraz przy najwyższym napięciu (\zmR{\SI{1200}{V}})}
   \label{fig:emisja-mg-skrajne}
 \end{figure}
 
 \begin{figure}[!htb]
   \centering
   \begin{subfigure}[t]{0.32\textwidth}\centering
-    \includegraphics[width=\linewidth]{\figdir/mg_pelny.jpg}\caption{\sesjaM, \SI{1400}{V}}\end{subfigure}\hfill
+    \includegraphics[width=\linewidth]{\figdir/mg_pelny_1200.jpg}\caption{\sesjaM, \SI{1200}{V}}\end{subfigure}\hfill
   \begin{subfigure}[t]{0.32\textwidth}\centering
     \includegraphics[width=\linewidth]{\figdir/s1_pelny.jpg}\caption{\sesjaB, \SI{1100}{V}}\end{subfigure}\hfill
   \begin{subfigure}[t]{0.32\textwidth}\centering
