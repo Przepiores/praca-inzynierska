@@ -40,7 +40,7 @@ padających na próbkę.
 
 Schemat obwodu elektrycznego przedstawiono na \rysref{fig:uklad-pomiarowy}, a~prototyp zamocowany w~komorze na \rysref{fig:stanowisko-zdjecie}.
 Uchwyt prototypu zaprojektowano samodzielnie i~wykonano metodą druku 3D.
-\zmP{Emiter jest uziemiony, a~dodatnie napięcia $\UT$ i~$\UB$
+\zmP{Emiter jest \usR{uziemiony}\zmR{połączony z~masą przez rezystor pomiarowy $\RE$}, a~dodatnie napięcia $\UT$ i~$\UB$
 doprowadzają do targetu i~bramki dwa osobne zasilacze.}\kP{P29}{Opis obwodu skrócony do jednego zdania, bo pokazuje go schemat (rys.~4.1). Usunięto też wariant z~ujemnym zasilaczem (\(-U_\mathrm{T}\) na emiterze).}
 \usP{Emiter (E) jest wspólnym punktem obu obwodów i~znajduje się na
 potencjale masy. Zasilacz~1 doprowadza do targetu (T) dodatnie napięcie
@@ -59,7 +59,7 @@ a~obwód bramki musi być wtedy odniesiony do potencjału emitera.}
   \caption{Schemat układu do pomiaru emisji polowej w~prototypie analizatora EDS:
     E -- emiter, B -- bramka (elektroda ekstrakcyjna), T -- target;
     $\UT$ -- zasilacz obwodu targetu, $\UB$ -- zasilacz bramki;
-    $\RT$, $\RB$ -- rezystory ograniczające, V -- woltomierze
+    $\RT$, $\RB$ -- rezystory ograniczające, \zmR{$\RE$ -- rezystor pomiarowy prądu emisji, }V -- woltomierze
 }
   \label{fig:uklad-pomiarowy}
 \end{figure}
@@ -75,11 +75,11 @@ a~obwód bramki musi być wtedy odniesiony do potencjału emitera.}
 
 W~każdym obwodzie znajduje się rezystor ograniczający
 $\RT = \RB = \SI{100}{\kilo\ohm}$. Rezystory ograniczają prąd w~razie
-wyładowania między elektrodami, a~jednocześnie służą do pomiaru prądu:
+wyładowania między elektrodami, a~\usR{jednocześnie służą do pomiaru prądu}\zmR{prąd mierzy się na rezystorze $\RE$}:
 woltomierz mierzy spadek napięcia na rezystorze, a~prąd oblicza się
 z~prawa Ohma\usP{ (\SI{1}{\volt} na rezystorze odpowiada
 \SI{10}{\micro\ampere})}.\kP{P30}{Usunięto przelicznik 1\,V\,=\,10\,µA.} Prąd emisji $\Ie$ podawany w~\rozdzref{ch:badania}
-\usR{jest prądem w~obwodzie targetu, obliczonym z~napięcia na $\RT$}\zmR{obliczano z~napięcia na $\RB$}.
+\usR{jest prądem w~obwodzie targetu, obliczonym z~napięcia na $\RT$}\zmR{obliczano z~napięcia na $\RE$. Przez ten rezystor płynie cały prąd opuszczający emiter, zarówno do targetu, jak i~do bramki}.
 Niepewność pomiaru prądu wynika z~klasy woltomierza i~tolerancji
 rezystora, a~niepewność napięć z~dokładności nastaw zasilaczy.
 

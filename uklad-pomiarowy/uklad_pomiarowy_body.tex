@@ -42,21 +42,18 @@
   \draw[-latex, densely dotted] (8,2.35) -- (8,4.85);
   \node[font=\scriptsize, rotate=90] at (7.75,4.1) {$e^-$};
 
-  % --- Zasilacz 2 (bramka) ---
-  \draw (9.0,3.3) -- (10.6,3.3) -- (10.6,6) -- (12,6);
+  % --- Zasilacz 2 (bramka) z rezystorem ograniczającym R_B ---
+  \draw (9.0,3.3) -- (10.6,3.3) to[R, l_={$R_\mathrm{B}=\SI{100}{\kilo\ohm}$}] (10.6,6) -- (12,6);
   \draw (12,0) to[battery1, invert, l_={$U_\mathrm{B}$}] (12,6);
   \node[right, align=left, font=\small] at (12.9,3) {zasilacz 2\\(bramka)};
   \node[right] at (12.25,5.4) {$+$};
   \node[right] at (12.25,0.6) {$-$};
 
-  % --- Wspólna szyna (emiter) ---
-  \draw (8,1.6) -- (8,0) node[circ]{};
-  % uziemienie wspólnego punktu (emiter na potencjale masy)
-  \draw (8,0) -- (8,-0.5) node[ground]{};
-  \draw (0,0) -- (8,0);
-  % gałąź powrotna zasilacza 2: rezystor R i amperomierz
-  \draw (8,0) -- (8.6,0) to[R, l={$R_\mathrm{B}=\SI{100}{\kilo\ohm}$}, *-*] (10.4,0)
-        -- (12,0);
-  % woltomierz mierzący napięcie na R_B
-  \draw (8.6,0) -- (8.6,-1.4) to[rmeter, t=V, l_={$U_{R_\mathrm{B}}$}] (10.4,-1.4) -- (10.4,0);
+  % --- Masa: ujemne bieguny obu zasilaczy ---
+  \draw (0,0) -- (0,-1.8) -- (12,-1.8) -- (12,0);
+  \draw (4,-1.8) node[circ]{} -- (4,-2.3) node[ground]{};
+  % emiter połączony z masą przez rezystor pomiarowy R_E (prąd emisji)
+  \draw (8,1.6) -- (8,0.6) to[R, l_={$R_\mathrm{E}$}, *-*] (8,-1.2) -- (8,-1.8) node[circ]{};
+  % woltomierz mierzący napięcie na R_E
+  \draw (8,0.6) -- (9.8,0.6) to[rmeter, t=V, l={$U_{R_\mathrm{E}}$}] (9.8,-1.2) -- (8,-1.2);
 \end{circuitikz}
