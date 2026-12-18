@@ -238,6 +238,10 @@
 % Wersja ze zmianami po komentarzach do v3.1 (main-zmiany-v31.tex)
 \ifdefined\wersjaZmianyR
   \usepackage{lua-ul}
+  \ifdefined\wersjaUwagiR
+    \usepackage[textwidth=62mm, colorinlistoftodos]{todonotes}
+    \geometry{paperwidth=280mm, right=95mm, marginparwidth=62mm, marginparsep=5mm}
+  \fi
 \fi
 \usepackage[hidelinks, unicode, bookmarksnumbered, pdfusetitle]{hyperref}
 \usepackage{bookmark}
