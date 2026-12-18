@@ -9,7 +9,7 @@
 \paragraph{\zm{Widma próbek o~różnym składzie.}}
 \label{sec:widma-probki}
 
-Kolejne widma zarejestrowano dla czterech próbek: A~(miedź o~nieznanym
+\looseness=-1 Kolejne widma zarejestrowano dla czterech próbek: A~(miedź o~nieznanym
 składzie i~zanieczyszczonej powierzchni), B~(ołów), C~(złoto, chrom i~miedź) i~D~(aluminium).
 Dla próbek A--C wykonano po 6--10 serii o~czasie życia
 ok.~\SIrange{40}{250}{\second}, które zsumowano. Dla próbki~D użyto serii
@@ -27,31 +27,7 @@ korekty użyto pięciu linii o~pewnej identyfikacji (Al~\Ka, Pb~M$\alpha$, Cr~\K
 Fe~\Ka, Cu~\Ka). Po korekcie położenia wszystkich linii różnią się od wartości
 tabelarycznych~\cite{goldstein2018sem} najwyżej o~\SI{12}{\electronvolt}.
 
-\rysunek[0.95\linewidth]{widma-eds/widma_materialy.pdf}{Widma EDS próbek A, B i~C
-  (skala logarytmiczna, zliczenia na sekundę czasu życia);
-  szare pole -- zakres energii poza czułością toru pomiarowego, linia przerywana --
-  położenie linii O~\Ka{}}{fig:widma-probki}
-
-\begin{table}[htbp]\centering\small
-  \caption{Linie zidentyfikowane w~widmach próbek A--D}\label{tab:widma-probki}
-  \begin{tabular}{@{}llll@{}}\toprule
-    Próbka & Pierwiastek & Linie i~energie po korekcji [\si{\kilo\electronvolt}] & Pochodzenie \\\midrule
-    A & Cu       & L$\alpha$ 0,92; \Ka{} 8,04; \Kb{} 8,90 & materiał próbki \\
-      & Te       & L$\alpha$ 3,76; L$\beta_1$ 4,04; L$\beta_2$ 4,30; L$\gamma_1$ 4,57 & dodatek stopowy \\
-      & P        & \Ka{} 2,01 & dodatek stopowy \\
-      & S, Cl, K & \Ka{} 2,30; 2,62; 3,32 & zanieczyszczenia \\
-      & Si, Al   & \Ka{} 1,73; 1,48 & zanieczyszczenia \\\midrule
-    B & Pb       & M$\zeta$ 1,83; M$\alpha$ 2,35; M$\gamma$ 2,65 & materiał próbki \\\midrule
-    C & Au       & M$\zeta$ 1,66; M$\alpha\beta$ 2,13; M$\gamma$ 2,41 & materiał próbki \\
-      & Cr       & \Ka{} 5,42; \Kb{} 5,95 & materiał próbki \\
-      & Cu       & L$\alpha$ 0,93; \Ka{} 8,04 & materiał próbki \\\midrule
-    D & Al       & \Ka{} 1,48 & osnowa stopu \\
-      & Mn, Fe   & \Ka{} 5,91; 6,40 & dodatki stopowe \\
-      & --       & pik sumacyjny 2,98 & artefakt detekcji \\\bottomrule
-  \end{tabular}
-\end{table}
-
-Widma przedstawiono na \rysref{fig:widma-probki}, a~zidentyfikowane linie
+\looseness=-1 Widma przedstawiono na \rysref{fig:widma-probki}, a~zidentyfikowane linie
 zestawiono w~\tabref{tab:widma-probki}. W~próbce~A dominuje linia Cu~L$\alpha$.
 Linie Cu~K mają niskie natężenie, ponieważ przy $\Ezero\approx\SI{10}{\kilo\electronvolt}$
 współczynnik nadnapięcia dla krawędzi Cu~K (\SI{8.98}{\kilo\electronvolt})
@@ -71,11 +47,13 @@ malała niemal monotonicznie, łącznie o~ok.~\SI{6}{\percent}. Widmo próbki~D 
 lecz nie zawiera linii Mg i~Si, a~zawiera linie Mn i~Fe o~niskim natężeniu, więc jest to
 inny stop aluminium.
 
+
+
 \begin{zmianaP}
 \paragraph{Widmo symulantu regolitu księżycowego.}
 \label{sec:widma-regolit}
 
-Jako próbkę o~składzie zbliżonym do materiału, który analizator miałby badać
+\looseness=-1 Jako próbkę o~składzie zbliżonym do materiału, który analizator miałby badać
 na powierzchni Księżyca, zmierzono symulant regolitu wyżynnego LHS-1 firmy
 Space Resource Technologies~\cite{srt2026simulants}. Według danych producenta
 symulant zawiera ok.~\SI{51}{\percent} SiO$_2$, \SI{27}{\percent} Al$_2$O$_3$
@@ -93,8 +71,49 @@ o~zawartości poniżej ok.~\SI{0.2}{\percent}, takich jak P i~Mn.
 Analizator rozróżnia zatem główne pierwiastki skałotwórcze regolitu w~zakresie
 od sodu do żelaza.
 
-\begin{figure}[!htbp]\centering
-  \includegraphics[width=0.95\linewidth]{widma-eds/widmo_regolit_10kV.pdf}
+\begin{figure}[H]\centering
+{\small
+  \captionof{table}{Linie zidentyfikowane w~widmach próbek A--D}\label{tab:widma-probki}
+  \begin{tabular}{@{}llll@{}}\toprule
+    Próbka & Pierwiastek & Linie i~energie po korekcji [\si{\kilo\electronvolt}] & Pochodzenie \\\midrule
+    A & Cu       & L$\alpha$ 0,92; \Ka{} 8,04; \Kb{} 8,90 & materiał próbki \\
+      & Te       & L$\alpha$ 3,76; L$\beta_1$ 4,04; L$\beta_2$ 4,30; L$\gamma_1$ 4,57 & dodatek stopowy \\
+      & P        & \Ka{} 2,01 & dodatek stopowy \\
+      & S, Cl, K & \Ka{} 2,30; 2,62; 3,32 & zanieczyszczenia \\
+      & Si, Al   & \Ka{} 1,73; 1,48 & zanieczyszczenia \\\midrule
+    B & Pb       & M$\zeta$ 1,83; M$\alpha$ 2,35; M$\gamma$ 2,65 & materiał próbki \\\midrule
+    C & Au       & M$\zeta$ 1,66; M$\alpha\beta$ 2,13; M$\gamma$ 2,41 & materiał próbki \\
+      & Cr       & \Ka{} 5,42; \Kb{} 5,95 & materiał próbki \\
+      & Cu       & L$\alpha$ 0,93; \Ka{} 8,04 & materiał próbki \\\midrule
+    D & Al       & \Ka{} 1,48 & osnowa stopu \\
+      & Mn, Fe   & \Ka{} 5,91; 6,40 & dodatki stopowe \\
+      & --       & pik sumacyjny 2,98 & artefakt detekcji \\\bottomrule
+  \end{tabular}
+}
+\vspace{1.2em}
+
+  \includegraphics[width=0.69\linewidth]{widma-eds/widma_materialy.pdf}
+  \caption{Widma EDS próbek A, B i~C
+  (skala logarytmiczna, zliczenia na sekundę czasu życia);
+  szare pole -- zakres energii poza czułością toru pomiarowego, linia przerywana --
+  położenie linii O~\Ka{}}\label{fig:widma-probki}
+\end{figure}
+
+\zmR{\looseness=-1 Symulant regolitu jest dielektrykiem, dlatego ładunek wprowadzany
+przez wiązkę nie odpływa z~próbki, a~ładowanie powierzchni może obniżać
+energię elektronów docierających do próbki. W~badaniach target z~próbką
+miał potencjał $+\UT$. Zasilenie emitera napięciem $-\UT$ przy targecie
+na potencjale masy dałoby tę samą energię elektronów, a~próbka, uchwyt
+i~komora pozostałyby na potencjale masy.
+Target i~uchwyt nie musiałyby być izolowane od wysokiego napięcia, co
+upraszcza ich konstrukcję i~zmniejsza masę, a~próbkę można by
+przemieszczać względem przyrządu bez przewodów wysokonapięciowych.
+W~warunkach misji umożliwiłoby to analizę gruntu bezpośrednio
+pod przyrządem. Ładowania samej próbki dielektrycznej układ ten jednak
+nie usuwa.}
+
+\begin{figure}[H]\centering
+  \includegraphics[width=0.75\linewidth]{widma-eds/widmo_regolit_10kV.pdf}
   \caption{Widmo EDS symulantu regolitu księżycowego LHS-1 przy $\UT=\SI{10}{\kilo\volt}$
     (skala logarytmiczna); szare pole -- zakres energii poza czułością toru pomiarowego,
     linia przerywana -- położenie linii O~\Ka{}}\label{fig:widmo-regolit}
@@ -105,7 +124,7 @@ od sodu do żelaza.
 \paragraph{\zm{Zakres niskich energii i~linia tlenu.}}
 \label{sec:widma-tlen}
 
-We wszystkich widmach liczba zliczeń spada poniżej ok.~\SI{0.65}{\kilo\electronvolt}
+\looseness=-1 We wszystkich widmach liczba zliczeń spada poniżej ok.~\SI{0.65}{\kilo\electronvolt}
 o~kilka rzędów wielkości, niemal do zera
 (szare pole na \rysref{fig:widma-probki}). Linia O~\Ka{} (\SI{0.525}{\kilo\electronvolt})
 leży poniżej tej granicy, dlatego tlen nie jest rejestrowany, mimo że powierzchnia
@@ -116,7 +135,7 @@ z~powierzchni. Dolną granicę wyznacza najpewniej absorpcja fotonów w~oknie we
 i~warstwie nieczułej detektora oraz próg dyskryminacji impulsów toru
 akwizycji~\cite{goldstein2018sem}.
 
-Najsilniejszy pik w~zakresie niskich energii, przy \SI{0.92}{\kilo\electronvolt},
+\looseness=-1 Najsilniejszy pik w~zakresie niskich energii, przy \SI{0.92}{\kilo\electronvolt},
 nie pochodzi od tlenu, lecz jest linią Cu~L$\alpha$ (\SI{0.930}{\kilo\electronvolt}).
 Potwierdzają to linie Cu~\Ka{} i~Cu~\Kb{} w~tym samym widmie, obecność tego piku
 w~próbce~C z~podłożem miedzianym i~jego brak w~próbkach B i~D. Odległość od

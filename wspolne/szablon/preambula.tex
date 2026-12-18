@@ -235,7 +235,15 @@
 \ifdefined\wersjaZmiany
   \usepackage{lua-ul}
 \fi
+% Wersja ze zmianami po komentarzach do v3.1 (main-zmiany-v31.tex)
+\ifdefined\wersjaZmianyR
+  \usepackage{lua-ul}
+  \ifdefined\wersjaUwagiR
+    \usepackage[textwidth=62mm, colorinlistoftodos]{todonotes}
+    \geometry{paperwidth=280mm, right=95mm, marginparwidth=62mm, marginparsep=5mm}
+  \fi
+\fi
 \usepackage[hidelinks, unicode, bookmarksnumbered, pdfusetitle]{hyperref}
 \usepackage{bookmark}
 % tylda i twarda spacja w zakładkach PDF (tytuły z „i~”, „w~”)
-\pdfstringdefDisableCommands{\def~{ }\def\nobreakspace{ }\def\TODO#1{}\def\zm#1{#1}\def\usun#1{}\def\przen#1{}\def\otwarte#1{}}
+\pdfstringdefDisableCommands{\def~{ }\def\nobreakspace{ }\def\TODO#1{}\def\zm#1{#1}\def\zmR#1{#1}\def\usR#1{}\def\usun#1{}\def\przen#1{}\def\otwarte#1{}}

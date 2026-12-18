@@ -115,6 +115,41 @@
 \fi
 
 % ---------------------------------------------------------------------
+%  Poprawki po komentarzach promotora do wersji v3.1 (18.12.2026).
+%  main-zmiany-v31.tex definiuje \wersjaZmianyR: wtedy kolorem widać tylko
+%  zmiany z tej rundy (\zmR, zmianaR, \usR), a znaczniki z poprzedniej
+%  rundy (\zmP, \usP, \kP) działają jak w wersji czystej.
+%   \zmR{tekst} / \begin{zmianaR}...\end{zmianaR} — nowy tekst (niebieski)
+%   \usR{tekst} — usunięty tekst (czerwony, przekreślony)
+% ---------------------------------------------------------------------
+\newif\ifwersjaZmianyR
+\ifdefined\wersjaZmianyR \wersjaZmianyRtrue \fi
+\ifwersjaZmianyR
+  \DeclareRobustCommand{\zmR}[1]{{\color{kolorZmP}#1}}
+  \newenvironment{zmianaR}{\color{kolorZmP}}{}
+  \DeclareRobustCommand{\usR}[1]{{\color{red!75!black}\strikeThrough{#1}}}
+  \ifdefined\wersjaUwagiR
+    \newcommand{\kR}[2]{\todo[color=kolorKomP, bordercolor=kolorZmP!60,
+      linecolor=kolorZmP!60, size=\scriptsize]{\sffamily\textbf{#1:} #2}}
+  \else
+    \makeatletter\newcommand{\kR}[2]{\@bsphack\@esphack}\makeatother
+  \fi
+\else
+  \makeatletter\newcommand{\kR}[2]{\@bsphack\@esphack}\makeatother
+  \ifdefined\wersjaKolorR
+  % main-v33-promotor.tex: nowy tekst kolorem, usunięty niewidoczny
+  \DeclareRobustCommand{\zmR}[1]{{\color{kolorZmP}#1}}
+  \newenvironment{zmianaR}{\color{kolorZmP}}{}
+  \else
+  \DeclareRobustCommand{\zmR}[1]{#1}
+  \newenvironment{zmianaR}{}{}
+  \fi
+  \makeatletter
+  \DeclareRobustCommand{\usR}[1]{\@bsphack\@esphack}
+  \makeatother
+\fi
+
+% ---------------------------------------------------------------------
 %  Odwołania (słownik, p. 5.5): małą literą, z tyldą
 % ---------------------------------------------------------------------
 \newcommand{\rysref}[1]{rys.~\ref{#1}}
@@ -187,6 +222,7 @@
 \newcommand{\IT}{I_\mathrm{T}}          % prąd targetu
 \newcommand{\RT}{R_\mathrm{T}}          % rezystor w obwodzie targetu
 \newcommand{\RB}{R_\mathrm{B}}          % rezystor w obwodzie bramki
+\newcommand{\RE}{R_\mathrm{E}}          % rezystor pomiarowy prądu emisji (emiter–masa)
 \newcommand{\Ezero}{E_0}                % energia elektronów wiązki
 \newcommand{\Ec}{E_\mathrm{c}}          % energia krytyczna
 \newcommand{\me}{m_\mathrm{e}}          % masa elektronu

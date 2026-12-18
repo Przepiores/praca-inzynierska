@@ -127,7 +127,7 @@ otrzymuje się linię prostą o~nachyleniu $-b\,\varphi^{3/2}d/\beta$
 sprawdzenia, czy mierzony prąd jest prądem emisji polowej, a~z~nachylenia
 prostej przy znanym $\varphi$ można wyznaczyć $\beta$.
 
-\begin{figure}[htbp]
+\begin{figure}[H]
   \centering
   \begin{tikzpicture}
     \begin{axis}[name=iu,
@@ -381,7 +381,7 @@ są linie charakterystyczne. Pomiar granicy Duane'a--Hunta w~widmie pozwala
 sprawdzić rzeczywistą energię elektronów docierających do próbki. Kształt widma dla dwóch energii elektronów przedstawiono na
 rys.~\ref{fig:kramers}.
 
-\begin{figure}[htbp]
+\begin{figure}[H]
   \centering
   \begin{tikzpicture}
     \begin{axis}[
@@ -691,7 +691,30 @@ rozważano dla miniaturowych mikroskopów ze zmiennym ciśnieniem
 \cite{gaskin2012mvpsem,thaisen2010minisem}.
 Przyrząd musi ponadto znosić promieniowanie kosmiczne, zmiany
 temperatury i~przeciążenia przy starcie, a~jego masa i~pobór mocy są
-ograniczone budżetem misji. Przyrządy stosowane dotąd w~misjach
+ograniczone budżetem misji.
+\zmR{Emiter polowy dobrze odpowiada tym ograniczeniom: w~odróżnieniu
+od katody termoemisyjnej nie wymaga grzania (\pref{sec:emisja}),
+dlatego źródło elektronów pobiera mniej mocy, a~wiązkę można
+włączyć bez czasu nagrzewania.
+Promieniowanie kosmiczne i~cząstki wiatru słonecznego wytwarzają
+defekty w~krzemie detektora i~w~elementach elektroniki, co z~czasem
+zwiększa szumy i~może prowadzić do uszkodzenia układów sterujących. Analizator EDS musi ponadto znaleźć się
+w~odległości rzędu milimetrów od badanej powierzchni, tak aby wiązka
+padała na próbkę, a~detektor obejmował miejsce jej padania, dlatego
+przyrząd tego typu umieszcza się na ramieniu łazika lub lądownika, które
+przykłada go do gruntu.}
+
+\zmR{Analiza składu na miejscu daje wynik w~ciągu minut, bez transportu
+próbki na Ziemię. Pozwala to na bieżąco wybierać miejsca dalszych badań
+oraz próbki, które warto zbadać dokładniej lub pobrać do zwrotu na Ziemię,
+gdy liczba zwracanych próbek jest ograniczona masą ładunku powrotnego.
+Pomiar w~wielu punktach wzdłuż trasy łazika lub w~otoczeniu lądownika
+pokazuje zmienność składu gruntu, której nie odzwierciedla kilka próbek
+zwróconych na Ziemię. Analiza na miejscu nie zastępuje badań
+laboratoryjnych, lecz pozwala ograniczyć je do próbek wybranych na
+podstawie jej wyników.}
+
+Przyrządy stosowane dotąd w~misjach
 (APXS, PIXL) wzbudzają próbkę cząstkami alfa lub promieniowaniem~X
 (\rozdzref{ch:wstep}).
 \usun{p.~„Zasilanie i~sterowanie” (U32)}
